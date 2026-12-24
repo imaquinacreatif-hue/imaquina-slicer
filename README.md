@@ -233,6 +233,16 @@ The installer is **all-in-one and works offline** — you don't need to download
 
 > ℹ️ If your PC is installing **.NET** for the first time, Windows may ask you to restart. Run the installer again afterwards and it will continue.
 
+## Credits & acknowledgements
+
+Alebrije Slicer builds on and interoperates with great open-source work:
+
+- **[Snapmaker Orca](https://github.com/Snapmaker/OrcaSlicer)** / **[OrcaSlicer](https://github.com/SoftFever/OrcaSlicer)** — the slicing engine (AGPL-3.0).
+- **[Klipper](https://github.com/Klipper3d/klipper)** and **[Moonraker](https://github.com/Arksine/moonraker)** — printer firmware and API used for live monitoring.
+- **[mUlt1ACE+](https://github.com/decay71/multiACE)** by **decay71** — Alebrije Slicer's extended multi-material feature generates **G-code compatible** with mUlt1ACE+ (which you install separately on the printer). Alebrije Slicer does **not** bundle or redistribute its code or firmware. Thanks to decay71 for their work in the Snapmaker U1 ecosystem.
+
+Trademarks and brand names (Snapmaker, Flashforge, Creality, MultiACE+, Panda Breath, and others) belong to their respective owners. Alebrije Slicer is not affiliated with or endorsed by them. See [`NOTICE.md`](NOTICE.md) and [`LICENSE`](LICENSE).
+
 ---
 
 <p align="center"><sub>Alebrije Slicer · Snapmaker U1 · Windows · AGPL-3.0</sub></p>

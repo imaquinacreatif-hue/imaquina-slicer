@@ -44,3 +44,12 @@ Este programa incorpora o interopera con software de terceros bajo sus propias l
 (OrcaSlicer/Snapmaker Orca, Klipper, Moonraker, y otros). Alebrije Slicer no está afiliado
 ni respaldado por Snapmaker, Flashforge, Creality ni por los proyectos de terceros con los
 que es compatible; las marcas de impresoras pertenecen a sus respectivos dueños.
+
+### Compatibilidad con MultiACE+ (mUlt1ACE+)
+
+El soporte multimaterial ampliado de Alebrije Slicer **genera G-code compatible** con
+**mUlt1ACE+**, de **decay71** — https://github.com/decay71/multiACE — que el usuario debe
+instalar por separado en su impresora. Alebrije Slicer **no incluye ni redistribuye** código,
+firmware ni perfiles de ese proyecto: solo produce salida compatible. mUlt1ACE+ es obra de
+decay71 (a su vez basada en SnapACE y Klipper, GPL-3.0) y Alebrije Slicer no está afiliado ni
+avalado por sus autores. Gracias a decay71 por su trabajo en el ecosistema de la Snapmaker U1.
