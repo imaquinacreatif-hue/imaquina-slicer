@@ -1,0 +1,297 @@
+/* 059 (render P aprobado): lo que se está revisando destaca y lo demás se aparta, en todos los módulos.
+   Regla común: el grupo o elemento abierto se levanta (fondo más claro, borde rosa, sombra, encabezado en blanco);
+   lo cerrado baja de tono mientras haya algo abierto a su lado; la fila bajo el ratón se ilumina.
+   Solo cambia cómo se ve: ningún acomodo aprobado se mueve. */
+:root{--e-focus:#e2187c;--e-focus-ring:#e2187c2e;--e-focus-bg:#1d2a38;--e-focus-head:linear-gradient(90deg,#3a1630,#1d2a38 65%);--e-focus-ink:#fff;--e-focus-row:#1d2a38;--e-focus-hover:#2a3c50;--e-dim:.62}
+html body.light{--e-focus:#c2126a;--e-focus-ring:#c2126a26;--e-focus-bg:#fff;--e-focus-head:linear-gradient(90deg,#fbe1ee,#fff 65%);--e-focus-ink:#1c2633;--e-focus-row:#fff;--e-focus-hover:#eef2f6;--e-dim:.6}
+
+/* Bobinas: grupos del inventario, de precios y del consumo por máquina */
+html body .sp-group.open{border-color:var(--e-focus);background:var(--e-focus-bg);box-shadow:0 0 0 3px var(--e-focus-ring),0 12px 26px #0008}
+html body .sp-group.open>.sp-ghead,html body .sp-group.open>.sp-ghead-row{background:var(--e-focus-head);color:var(--e-focus-ink)}
+html body .sp-group.open>.sp-ghead-row .sp-ghead,html body .sp-group.open>.sp-ghead b,html body .sp-group.open>.sp-ghead-row .sp-ghead b{color:var(--e-focus-ink)}
+html body .sp-group.open>.sp-ghead .sp-caret,html body .sp-group.open>.sp-ghead-row .sp-caret{color:var(--e-focus)}
+html body :has(>.sp-group.open)>.sp-group:not(.open){opacity:var(--e-dim);transition:opacity .15s}
+html body :has(>.sp-group.open)>.sp-group:not(.open):hover{opacity:.95}
+
+/* Bobinas › Consumo: el día abierto */
+html body .led-table tbody:has(.led-day-btn[aria-expanded="true"]) .led-day td{background:var(--e-focus-head);box-shadow:inset 3px 0 0 var(--e-focus)}
+html body .led-table tbody:has(.led-day-btn[aria-expanded="true"]) .led-day-btn{color:var(--e-focus-ink);font-size:13.5px}
+html body .led-table tbody:has(.led-day-btn[aria-expanded="true"]) tr:not(.led-day) td{background:var(--e-focus-row);color:var(--e-ink)}
+html body .led-table tbody:has(.led-day-btn[aria-expanded="true"]) tr:not(.led-day) td:first-child{box-shadow:inset 3px 0 0 color-mix(in srgb,var(--e-focus) 45%,transparent)}
+html body .led-table tbody:has(.led-day-btn[aria-expanded="true"]) tr:not(.led-day) td:first-child b{color:var(--e-focus-ink)}
+html body .led-table:has(.led-day-btn[aria-expanded="true"]) tbody:not(:has(.led-day-btn[aria-expanded="true"])) .led-day-btn{opacity:var(--e-dim)}
+html body .led-table tbody:has(.led-day-btn[aria-expanded="true"]) tr:not(.led-day):hover td{background:var(--e-focus-hover)}
+html body .led-table tbody:has(.led-day-btn[aria-expanded="true"]) tr:not(.led-day):hover td:first-child{box-shadow:inset 3px 0 0 var(--e-focus)}
+
+/* Costos: máquina abierta en grande, fila del historial abierta, máquina elegida en el historial */
+html body :has(>.cost-mach.on)>.cost-mach:not(.on){opacity:.72}
+html body :has(>.cost-mach.on)>.cost-mach:not(.on):hover{opacity:1}
+html body .hist-row.open td{background:var(--e-focus-head);border-top:2px solid var(--e-focus);color:var(--e-focus-ink)}
+html body .hist-row.open td:first-child{box-shadow:inset 4px 0 0 var(--e-focus)}
+html body .hist-mq.on{border-color:var(--e-focus);box-shadow:0 0 0 3px var(--e-focus-ring)}
+html body .hist-mqs:has(.hist-mq.on) .hist-mq:not(.on){opacity:.72}
+
+/* Laminador: objeto elegido en la lista de objetos y zona elegida en «Colores por pieza» */
+html body .viewport-rail .object-tree .tree-object.selected>button{box-shadow:0 0 0 2px var(--e-focus),0 6px 14px #0007}
+html body .viewport-rail .object-tree .tree-list:has(.tree-object.selected) .tree-object:not(.selected)>button{opacity:.66}
+html body .viewport-rail .object-tree .tree-list:has(.tree-object.selected) .tree-object:not(.selected)>button:hover{opacity:1}
+/* la fila elegida conserva el rosa sólido aprobado en la 053 (estudio.css); aquí solo el anillo */
+html body .inspect-part.active>button,html body .inspect-zone.active{box-shadow:0 0 0 3px var(--e-focus-ring),0 10px 22px #0007}
+html body :has(>:is(.inspect-part,.inspect-zone).active)>:is(.inspect-part,.inspect-zone):not(.active){opacity:.7}
+
+/* Placas: la placa activa */
+html body .plate-card.active{box-shadow:0 0 0 2px var(--e-focus),0 8px 18px #0007}
+
+/* 059 (render Q aprobado): Costos › accesos a cada sección y «Ajustes de costos» */
+html body .cost-jump{display:flex;gap:4px;width:max-content;max-width:100%;flex-wrap:wrap;background:var(--e-input,#101a24);border:1px solid var(--e-line);border-radius:12px;padding:4px;margin:6px 0 14px;position:sticky;top:8px;z-index:5}
+html body .cost-jump button{border:0;background:transparent;color:var(--e-mute);font-weight:600;padding:8px 16px;border-radius:9px;min-height:0}
+html body .cost-jump button:hover{color:var(--e-ink)}
+html body .cost-jump button.on{background:var(--e-card2);color:var(--e-ink);box-shadow:0 2px 8px #0005}
+html body [data-cost-settings]{scroll-margin-top:64px}html body [data-cost-month-box],html body [data-cost-hist],html body [data-cost-now]{scroll-margin-top:64px}
+html body .cost-set-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px;align-items:start}
+html body .cost-set{padding:16px}
+html body .cost-set:focus-within{border-color:var(--e-focus);box-shadow:0 0 0 3px var(--e-focus-ring),0 12px 26px #0008}
+html body .cost-set>header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+html body .cost-set>header h3{margin:0;font-size:16px}
+html body .cost-set-err{color:#ff9a9a}
+html body .cost-set-f{display:grid;grid-template-columns:1fr 130px;gap:4px 12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--e-line);font-size:13px;margin:0}
+html body .cost-set-f>span{display:flex;flex-direction:column;gap:2px}
+html body .cost-set-f small{font-size:11.5px}
+html body .cost-set-f input{width:100%;text-align:right;font-weight:600;padding:7px 10px;border-radius:8px}
+html body .cost-set-f.warn input{border-color:#e69c26;color:#ffd38a}
+html body .cost-set-f.warn small{color:#ffd38a}
+html body.light .cost-set-f.warn input,html body.light .cost-set-f.warn small{color:#8a5300}
+html body .cost-set-res{margin-top:12px;background:var(--e-input,#101a24);border:1px solid var(--e-line);border-radius:12px;padding:12px}
+html body .cost-set-big{font-size:26px;font-weight:700;color:var(--e-ink)}
+html body .cost-set-meter{height:9px;border-radius:9px;background:var(--e-soft);overflow:hidden;display:flex;margin:8px 0}
+html body .cost-set-meter i{display:block;height:100%}
+html body .cost-set-leg{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--e-mute)}
+html body .cost-set-leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+html body .cost-set-leg b{color:var(--e-ink)}
+html body .cost-set-res p{margin:8px 0 0}
+html body .cost-set-shop{padding:16px}
+html body .cost-set-shop h3{margin:0 0 8px}
+html body .cost-set-kv{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--e-line);font-size:13px}
+html body .cost-set-kv b{font-size:15px}
+html body .cost-wait{background:var(--e-soft);border:1px solid var(--e-line);border-radius:99px;padding:2px 8px;color:var(--e-ink);white-space:nowrap}
+html body .hist-est{background:#3b2a0e;color:#ffd38a;border-color:#e69c26}
+html body.light .hist-est{background:#fff3dc;color:#7a4a00}
+
+/* 059 (render N2 aprobado): «Piezas y colores» bajo el visor del Laminador */
+html body .lam .model-workspace>.piece-strip{flex:0 0 auto;margin:var(--lam-gap) 0 0 calc(var(--tw) + var(--lam-gap));background:var(--e-card);border:1px solid var(--e-line);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;min-height:0;height:clamp(150px,24vh,250px)}
+html body .lam .model-workspace>.piece-strip.folded{padding:6px 12px;height:auto}
+html body .piece-strip .ps-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+html body .piece-strip .ps-head h3{margin:0;font-size:15px}
+html body .piece-strip .ps-grow{flex:1}
+html body .piece-strip .ps-grams{display:inline-flex;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--e-mute)}
+html body .piece-strip .ps-grams b{color:var(--e-ink)}
+html body .piece-strip .ps-filter{display:inline-flex;gap:3px;background:var(--e-input,#101a24);border:1px solid var(--e-line);border-radius:9px;padding:3px}
+html body .piece-strip .ps-filter button{border:0;background:transparent;color:var(--e-mute);padding:4px 10px;border-radius:7px;font-size:12px;min-height:0}
+html body .piece-strip .ps-filter button[aria-pressed=true]{background:var(--e-card2);color:var(--e-ink)}
+html body .piece-strip .ps-fold{padding:4px 12px;min-height:0;font-size:12.5px}
+html body .piece-strip .ps-grid{margin-top:10px;overflow:auto;min-height:0;display:grid;grid-auto-rows:max-content;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:10px;align-items:start}
+html body .piece-strip .ps-piece{background:var(--e-soft);border:1px solid var(--e-line);border-radius:12px;overflow:hidden}
+html body .piece-strip .ps-piece.on{border-color:var(--e-focus);background:var(--e-focus-bg);box-shadow:0 0 0 3px var(--e-focus-ring),0 10px 22px #0007}
+html body .piece-strip .ps-ph{display:flex;align-items:center;gap:10px;padding:8px 12px;cursor:pointer;font-size:13.5px}
+html body .piece-strip .ps-piece.on>.ps-ph{background:var(--e-focus-head);color:var(--e-focus-ink)}
+html body .piece-strip .ps-ph:focus-visible{outline:2px solid var(--e-focus);outline-offset:-2px}
+html body .piece-strip .ps-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:4px 10px;align-items:center;padding:6px 12px;border:0;border-top:1px solid var(--e-line);border-radius:0;margin:0;background:transparent;cursor:pointer;font-size:12.5px}
+html body .piece-strip .ps-single>.ps-row{border-top:0}
+html body .piece-strip .ps-row strong{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis}
+html body .piece-strip .ps-row strong small{display:block;color:var(--e-mute);font-weight:400;font-size:11px}
+html body .piece-strip .ps-row:hover{background:var(--e-focus-hover)}
+html body .piece-strip .ps-row.active{background:var(--e-focus-hover);box-shadow:inset 3px 0 0 var(--e-focus)}
+html body .piece-strip .ps-row>span{display:inline-flex;align-items:center;gap:6px;color:var(--e-mute);font-size:12px}
+html body .piece-strip .ps-row select{min-width:170px;max-width:240px;font-weight:700;font-size:12px;padding:4px 8px}
+html body .piece-strip .ps-row.ps-miss select{border-color:#e69c26;color:#ffd38a}
+html body.light .piece-strip .ps-row.ps-miss select{color:#7a4a00}
+html body .piece-strip .swatch{width:18px;height:18px;border-radius:50%;flex:none}
+html body .piece-strip:has(.ps-piece.on) .ps-piece:not(.on){opacity:.75}
+
+/* 059 (render R aprobado): panel de Texto / SVG dentro de los ajustes de la parte añadida */
+html body #added-panel .ap-gen{display:flex;flex-direction:column;gap:8px;margin:4px 0 8px}
+html body #added-panel .ap-gen .ap-wide{display:flex;flex-direction:column;gap:4px;grid-column:1/-1}
+html body #added-panel .ap-gen input[type=text]{width:100%;font-weight:700;font-size:14px}
+html body #added-panel .ap-gen select{width:100%}
+html body #added-panel .ap-file{display:block;padding:6px 10px;border:1px solid var(--e-line);border-radius:8px;background:var(--e-input,#101a24);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body #added-panel .ap-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+html body #added-panel .ap-seg{display:inline-flex;gap:3px;background:var(--e-input,#101a24);border:1px solid var(--e-line);border-radius:9px;padding:3px}
+html body #added-panel .ap-seg button{border:0;background:transparent;color:var(--e-mute);padding:5px 10px;border-radius:7px;font-size:12px;min-height:0}
+html body #added-panel .ap-seg button[aria-pressed=true]{background:var(--e-card2);color:var(--e-ink);font-weight:700;box-shadow:0 2px 6px #0005}
+/* 059: en pantalla completa el visor ocupa toda la ventana (la tira vuelve al salir) */
+html body.stage-full .lam .model-workspace>.piece-strip{display:none}
+/* 059: la cabecera de la tira no hereda el relleno/fondo de los header genéricos (plegada ocupa una sola línea) */
+html body .lam .model-workspace>.piece-strip>.ps-head{height:auto;padding:0;margin:0;min-height:0;background:none;border:0;box-shadow:none;position:static}
+html body .lam .model-workspace>.piece-strip.folded{padding:5px 12px}
+html body .lam .model-workspace>.piece-strip>.ps-head>*{flex:0 0 auto;margin:0}
+html body .lam .model-workspace>.piece-strip>.ps-head>.ps-grow{flex:1 1 0;min-width:0}
+html body .lam .model-workspace>.piece-strip>.ps-head>.small{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body .lam .model-workspace>.piece-strip.folded>.ps-head{flex-wrap:nowrap}
+
+/* 060 (render S): en la franja el slot se elige por el color de la bobina; «Abrir colores» abre la ventana grande */
+html body .piece-strip .slot-choice-swatch,html body .piece-strip .ps-row .part-color{display:none}
+html body .piece-strip .ps-row{grid-template-columns:auto minmax(0,1fr) auto auto}
+html body .piece-strip .ps-pick{display:inline-flex;align-items:center}
+html body .piece-strip .ps-pick .slot-pick{min-width:140px;max-width:200px;height:34px;border-radius:9px;font-weight:700}
+html body .piece-strip .ps-pick .slot-pick .swatch{width:20px;height:20px;box-shadow:inset 0 0 0 4px #0005}
+html body .piece-strip .ps-pick .slot-pick.pend{border-color:#e69c26;color:#ffd38a;background:#2a2412}
+html body.light .piece-strip .ps-pick .slot-pick.pend{color:#7a4a00;background:#fff4dc}
+html body .piece-strip .ps-open{margin-left:8px;padding:4px 10px;min-height:0;border-radius:8px;font-size:12px;font-weight:700;color:#ffd0e6;background:#3a1630;border:1px solid var(--e-focus)}
+html body .piece-strip .ps-open:hover{background:#561f45}
+html body.light .piece-strip .ps-open{color:#8a0f4d;background:#fbe1ee}
+html body .piece-strip .ps-ph{cursor:pointer}
+html body .slot-menu .slot-opt small{margin-left:auto;padding-left:10px;font-size:11px;color:#b9c7d4;font-weight:400}
+html body .slot-menu .slot-opt .swatch{width:20px;height:20px}
+
+/* 060 (render S): mesas de trabajo por impresora encima de las placas */
+html body .lam .mesas{display:flex;gap:8px;align-items:stretch;overflow-x:auto;padding:2px 2px 6px;margin:0 0 6px;scrollbar-width:thin}
+html body .lam .mesas .mesa{flex:0 0 auto;display:flex;align-items:center;gap:10px;min-width:210px;max-width:300px;min-height:0;padding:7px 12px;border-radius:12px;background:var(--e-card);border:1px solid var(--e-line);color:var(--e-ink);text-align:left;font-weight:400}
+html body .lam .mesas .mesa:hover{background:var(--e-focus-hover)}
+html body .lam .mesas .mesa.on{border-color:var(--e-focus);background:var(--e-focus-bg);box-shadow:0 0 0 3px var(--e-focus-ring)}
+html body .lam .mesas .mesa-ic,html body .mesa-menu .mesa-ic{flex:none;min-width:34px;height:34px;padding:0 5px;border-radius:9px;background:var(--e-card2);display:grid;place-items:center;font-weight:800;font-size:11.5px;color:var(--e-ink)}
+html body .lam .mesas .mesa.on .mesa-ic{background:#3a1630;color:#ffd0e6}
+html body .lam .mesas .mesa-tx{min-width:0;flex:1}
+html body .lam .mesas .mesa-tx b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .lam .mesas .mesa-tx small{display:block;font-size:11.5px;color:var(--e-mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .lam .mesas .mesa-st{flex:none;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px;white-space:nowrap}
+html body .lam .mesas .mesa-st.ok{background:#12372a;color:#7ff0b8}
+html body .lam .mesas .mesa-st.pend{background:#3b2a0e;color:#ffd38a}
+html body .lam .mesas .mesa-st.none{background:var(--e-card2);color:var(--e-mute)}
+html body.light .lam .mesas .mesa-st.ok{background:#dcf5e9;color:#11613d}
+html body.light .lam .mesas .mesa-st.pend{background:#fff1d6;color:#7a4a00}
+html body.light .lam .mesas .mesa.on .mesa-ic{background:#fbe1ee;color:#8a0f4d}
+html body .lam .mesas .mesa-add{min-width:0;border-style:dashed;color:var(--e-mute);font-weight:700;justify-content:center}
+html body .mesa-menu{position:fixed;z-index:9999;min-width:280px;max-width:380px;background:#0f1822;border:1px solid #5a6f84;border-radius:12px;padding:6px;box-shadow:0 18px 40px #000a}
+html body .mesa-menu-h{font-size:11.5px;color:#b9c7d4;padding:5px 8px 6px}
+html body .mesa-menu button{display:flex;width:100%;align-items:center;gap:10px;padding:7px 8px;border:0;border-radius:8px;background:transparent;color:#f1f5f9;text-align:left;font-weight:600;min-height:0}
+html body .mesa-menu button:hover{background:#1f7a7433;outline:1px solid #1f7a74}
+html body .mesa-menu button small{margin-left:auto;color:#ffd38a;font-weight:400;font-size:11px}
+html body.light .mesa-menu{background:#fff;border-color:#c9d3dd}html body.light .mesa-menu button{color:#1c2633}html body.light .mesa-menu-h{color:#5b6b7a}
+html body.stage-full .lam .mesas{display:none}
+
+/* 061 (render U): hasta 3 camas por impresora, debajo de las pestañas de impresoras */
+html body .lam .mesas .mesa-st.prn,html body .lam .camas .mesa-st.prn{background:#0f3340;color:#7fe0f0}
+html body .lam .camas{margin:0 0 8px;background:#121b25;border:1px solid #33475b;border-radius:14px;padding:8px 10px}
+html body .lam .camas h4{margin:0 0 6px;font-size:12.5px;font-weight:600;color:var(--e-mute);display:flex;gap:6px;flex-wrap:wrap}
+html body .lam .camas h4 b{color:var(--e-ink)}
+html body .lam .camas-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}
+html body .lam .cama{flex:0 0 auto;display:flex;align-items:center;gap:10px;min-width:250px;max-width:360px;padding:7px 8px 7px 10px;border-radius:11px;background:var(--e-card);border:1px solid var(--e-line);color:var(--e-ink);cursor:pointer;text-align:left;font-weight:400;min-height:0}
+html body .lam .cama:hover{background:var(--e-focus-hover)}
+html body .lam .cama.on{border-color:#7fe0d4;box-shadow:0 0 0 3px #7fe0d433}
+html body .lam .cama:focus-visible{outline:2px solid #7fe0d4}
+html body .lam .cama-num{flex:none;width:30px;height:30px;border-radius:8px;background:var(--e-card2);display:grid;place-items:center;font-weight:800}
+html body .lam .cama.on .cama-num{background:#1f7a74;color:#fff}
+html body .lam .cama-tx{min-width:0;flex:1}
+html body .lam .cama-tx b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .lam .cama-tx small{display:block;font-size:11.5px;color:var(--e-mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .lam .cama-bar{display:block;height:4px;background:#26384c;border-radius:3px;margin-top:4px;overflow:hidden;max-width:170px}
+html body .lam .cama-bar i{display:block;height:100%;background:#3bddbb}
+html body .lam .cama-menu-btn{flex:none;min-height:0;width:26px;height:30px;padding:0;border:0;border-radius:7px;background:transparent;color:var(--e-mute);font-weight:800;font-size:16px}
+html body .lam .cama-menu-btn:hover{background:var(--e-card2);color:var(--e-ink)}
+html body .lam .cama-add{min-width:0;border-style:dashed;background:transparent}
+html body .lam .cama-add .cama-num{border:1px dashed var(--e-line);background:transparent;color:var(--e-mute)}
+html body .lam .cama-add:disabled{opacity:.55;cursor:not-allowed}
+html body .mesa-menu.cama-menu{min-width:220px}
+html body .mesa-menu button:disabled{opacity:.45;cursor:not-allowed}
+html body .mesa-menu .cama-rename{display:flex;flex-direction:column;gap:6px;padding:6px;font-size:12px;color:#b9c7d4}
+html body .mesa-menu .cama-rename input{padding:7px 9px;border-radius:8px;border:1px solid #5a6f84;background:#17212c;color:#f1f5f9}
+html body .cama-wait{margin:10px 0 0;background:#2a2412;border:1px solid #8a6420;border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#ffe2a8}
+html body.stage-full .lam .camas{display:none}
+html body .lam .lam-title .cama-of{display:inline-block;margin:0 0 2px;padding:2px 9px;border-radius:999px;background:#1f3b3a;color:#9ff0e4;font-size:12px;font-weight:700}
+/* 061: barra de camas en una sola fila (título a la izquierda) para no quitar alto al visor */
+html body .lam .camas{display:flex;align-items:center;gap:12px;padding:5px 8px}
+html body .lam .camas h4{margin:0;flex:0 1 190px;min-width:120px;flex-direction:column;gap:0;line-height:1.25}
+html body .lam .camas h4 .muted{font-size:11px;font-weight:400}
+html body .lam .camas-row{flex:1;min-width:0}
+html body .lam .cama{padding:4px 6px 4px 8px;min-width:230px}
+html body .lam .cama-num{width:26px;height:26px}
+html body .lam .cama-tx small{font-size:11px}
+html body .lam .cama-bar{margin-top:2px}
+
+/* 062: alertas de las impresoras en cualquier módulo (render W) */
+.printer-alerts{position:fixed;top:64px;right:16px;width:min(380px,calc(100vw - 32px));display:flex;flex-direction:column;gap:8px;z-index:220;pointer-events:none}
+.printer-alert{pointer-events:auto;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;padding:10px 12px;border-radius:10px;font-size:12.5px;color:#f1f5f9;box-shadow:0 8px 24px #0009;background:#2d1430;border:1px solid #c05bd0}
+.printer-alert[data-kind="ia"]{background:#3a1220;border-color:#ff4d7a}
+.printer-alert[data-kind="pausa"]{background:#3a2a0c;border-color:#e69c26}
+.printer-alert .pa-ic{grid-row:span 2;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:14px;background:#c05bd0;color:#fff}
+.printer-alert[data-kind="ia"] .pa-ic{background:#ff4d7a}
+.printer-alert[data-kind="pausa"] .pa-ic{background:#e69c26;color:#111}
+.printer-alert b{font-size:13px;display:block}.printer-alert small{display:block;color:#d7e0ea;margin-top:2px}
+.printer-alert .pa-photo{float:right;width:72px;height:46px;object-fit:cover;border-radius:5px;margin-left:8px}
+.printer-alert .pa-bt{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.printer-alert .pa-bt button{padding:5px 10px;border-radius:7px;font-weight:700;font-size:12px;color:#fff;background:#ffffff1c;border:1px solid #ffffff33;cursor:pointer}
+.printer-alert .pa-bt button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* 062: «✓ Laminado»: la cama ya está laminada con estos ajustes (render W) */
+.viewer-slice.is-done:disabled,.rail-slice.is-done:disabled{background:#1d3a35;color:#9fe8cf;border:1px solid #2d6b5f;opacity:1;cursor:default}
+
+/* 063: selector de slot con el color montado en cada cabezal (render X) */
+.slot-pick{position:relative;display:inline-block}
+.slot-pick-btn{display:inline-flex;align-items:center;gap:8px;background:#0f1822;color:#fff;border:1px solid #45b89c;border-radius:8px;padding:6px 10px;min-width:104px;font-weight:700;cursor:pointer}
+.slot-pick-btn .car{margin-left:auto;color:#b9c7d4}
+.slot-pick-btn:focus-visible,.slot-opt:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.slot-dot{width:18px;height:18px;border-radius:50%;display:inline-block;border:1px solid #ffffff59;flex:none}
+.slot-dot.slot-empty{border:1px dashed #b9c7d4;background:transparent;padding:0;min-height:0}
+.slot-pick-list{position:fixed;z-index:400;width:250px;max-height:70vh;overflow:auto;background:#0f1822;border:1px solid #45b89c;border-radius:10px;padding:6px;box-shadow:0 12px 30px #000a}
+.slot-pick-hd{font-size:11.5px;color:#b9c7d4;margin:2px 8px 6px}
+.slot-opt{display:grid;grid-template-columns:28px 22px 1fr;gap:9px;align-items:center;width:100%;text-align:left;padding:7px 8px;border-radius:7px;background:transparent;border:0;color:#fff;cursor:pointer;font:inherit}
+.slot-opt .slot-dot{width:20px;height:20px}
+.slot-opt small{display:block;color:#b9c7d4;font-size:11.5px}
+.slot-opt:hover{background:#ffffff10}.slot-opt.on{background:#1f7a7444;outline:1px solid #45b89c}
+
+/* 063: «Es parte de la máquina» (render Y) */
+.guard-photo{position:relative;width:fit-content;max-width:100%;margin:0 auto}
+.guard-photo .notice-photo{width:auto;max-width:100%;display:block}
+.guard-zone{position:absolute;border:3px solid #fde047;background:#fde04733;border-radius:6px;pointer-events:none}
+.guard-zone span{position:absolute;left:-3px;bottom:100%;margin-bottom:4px;background:#fde047;color:#111;font:700 11px 'Segoe UI',system-ui,sans-serif;font-style:normal;padding:2px 6px;border-radius:5px;white-space:nowrap}
+.guard-alarm [data-guard="machine"]{border:1px solid #fde047;color:#fde047;background:#2a2814}
+.guard-confirm{margin-top:12px;border:1px solid #fde047;background:#2a2814;border-radius:10px;padding:10px 12px;color:#fff6c2}
+.guard-confirm p{margin:0 0 8px}
+
+/* 063: accesorios (render Z) */
+.acc-grid{display:block}
+.acc-card{border:1px solid #46596d;border-radius:10px;padding:12px;margin-bottom:10px;background:#1a2532}
+.acc-card h4{margin:0;font-size:14.5px;display:flex;align-items:center;gap:8px}
+.acc-card h4 .acc-switch{margin-left:auto;width:20px;height:20px}
+.acc-chip{font-size:11px;padding:2px 7px;border-radius:5px;background:#12352c;color:#9fe8cf;font-weight:600}
+.acc-row{display:flex;gap:12px;flex-wrap:wrap}
+.acc-field{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:#b9c7d4;margin:6px 0}
+.acc-warn{color:#ffd28a;margin:6px 0 0}
+.acc-code{background:#0f1822;border:1px solid #46596d;border-radius:8px;padding:8px;font-size:11px;color:#c9d6e2;margin:8px 0 0;white-space:pre-wrap}
+.acc-save{display:flex;justify-content:flex-end;margin-top:6px}
+.material-row[data-ace-slot]>label::after{content:attr(title);display:block;font-size:10.5px;color:#9fe8cf;font-weight:400}
+.acc-row[hidden],.acc-field[hidden]{display:none}
+
+/* 064: panel de color simplificado (render AA) */
+.slot-picker .piece-head{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--border);margin-bottom:8px}
+.slot-picker .piece-head h3{margin:0;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slot-picker .piece-orig{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:#b9c7d4;flex:none}
+.color-map-row.active-row{outline:1px solid #e2187c;background:#2a1a28;border-radius:9px}
+.color-map-row{padding:5px 6px}
+.origin-swatch{cursor:pointer;padding:0;min-width:0}
+.origin-swatch.is-original{outline:3px solid #fde047;outline-offset:2px}
+.slot-chips.grouped{display:flex;flex-direction:column;gap:5px}
+.slot-chips .chip-group{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.slot-chips .chip-group-name{font-size:10.5px;color:#9fe8cf;min-width:64px;text-align:right}
+.slot-chips.folded{display:flex;align-items:center;gap:6px}
+.slot-chips.folded small{color:#b9c7d4;font-size:11px}
+.slot-chips .chip-more{border-style:dotted;color:#b9c7d4;font-weight:600}
+.row-filament{margin-top:10px;padding-top:10px;border-top:1px solid var(--border)}
+.row-filament label{display:flex;flex-direction:column;gap:5px;font-size:12px;color:#b9c7d4}
+.row-left{color:#ffd28a;margin:8px 0 0}
+.stat-tower{display:flex;align-items:center;gap:6px;font-size:12.5px;margin-top:4px}.stat-tower small{color:#9fb0bf}.tower-swatch{background:repeating-linear-gradient(45deg,#8f9aa6 0 3px,#3a4756 3px 6px)!important}
+
+/* 064: ranuras de los ACE y guardar por accesorio (render BB) */
+.acc-ace{border:1px solid #2f4a43;background:#132029;border-radius:10px;padding:10px;margin-top:10px}
+.acc-ace h5{margin:0 0 8px;font-size:13px}
+.acc-lanes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.acc-lane{background:#0f1822;border:1px solid #46596d;border-radius:9px;padding:8px;font-size:12px;display:flex;flex-direction:column;gap:6px}
+.acc-lane-top{display:flex;align-items:center;gap:7px}.acc-lane input[type=color]{width:30px;height:26px;padding:0;border:0;background:none}
+.acc-lane select{width:100%;font-size:11.5px}.acc-lane-to{color:#9fe8cf;font-size:11px}
+.acc-save-menu{position:relative}.acc-save-menu summary{list-style:none;cursor:pointer;display:inline-block;padding:8px 14px;border-radius:9px;background:#e2187c;color:#fff;font-weight:700}
+.acc-save-menu summary::-webkit-details-marker{display:none}
+.acc-save-opts{position:absolute;right:0;bottom:calc(100% + 6px);z-index:5;background:#0f1822;border:1px solid #46596d;border-radius:10px;padding:6px;display:flex;flex-direction:column;gap:4px;width:290px;box-shadow:0 8px 24px #0008}
+.acc-save-opts button{text-align:left;display:flex;flex-direction:column;gap:2px}.acc-save-opts small{color:#9fb0bf;font-weight:400}
+.acc-chip.once{background:#3a2f12;color:#ffd28a}
+.acc-legal{margin-top:6px}
+.spool-group{margin:8px 0 12px}.spool-group h4{margin:0 0 6px;font-size:13.5px}.spool-fed{opacity:.75;border-style:dashed!important}
+.hist-group td{font-weight:700;font-size:12px;color:#9fe8cf;padding-top:8px}.hist-tower td{color:#c6d0da}

@@ -1,0 +1,38 @@
+{
+  "base": "4.0.0-test",
+  "previous": "4.1.1-test",
+  "allowedChanged": [
+    "AGENTS.md",
+    "ImaquinaPrint.spec",
+    "bridge.py",
+    "creator_gcode.py",
+    "recovery_scan.py",
+    "large_gcode.py",
+    "pipeline.js",
+    "models.js",
+    "panel.js",
+    "panel.html",
+    "dashboard.css",
+    "translations.json",
+    "supervisor.py",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "offline_manifest.json",
+    "fleet_protocol_manifest.json",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "protocol_reference/models.js",
+    "protocol_reference/pipeline.js",
+    "protocol_reference/gcode_timing.js",
+    "protocol_reference/dashboard.css",
+    "protocol_reference/translations.json",
+    "gcode_timing.js",
+    "protocol_reference/panel.html",
+    "protocol_reference/panel.js",
+    "desktop.py"
+  ],
+  "deferred": [
+    "programming/repair agent"
+  ],
+  "newVisualHeadCorrection": true
+}

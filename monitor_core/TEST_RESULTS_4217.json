@@ -1,0 +1,350 @@
+[
+  {
+    "command": [
+      "python3",
+      "verify_baseline.py"
+    ],
+    "passed": true,
+    "seconds": 0.14,
+    "output": "Funciones aprobadas de base 2.2.28: verificadas\n"
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "models.js"
+    ],
+    "passed": true,
+    "seconds": 0.17,
+    "output": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "creator_inspection.js"
+    ],
+    "passed": true,
+    "seconds": 0.16,
+    "output": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "gcode_timing.js"
+    ],
+    "passed": true,
+    "seconds": 0.14,
+    "output": ""
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_recovery4214.cjs"
+    ],
+    "passed": true,
+    "seconds": 42.22,
+    "output": "{\"passed\":true,\"actualFileLayers\":395,\"exactReportedPhaseBlockReproduced\":true,\"uniqueReportedPointMatch\":52.00766197266873,\"controlledFutureSamples\":4,\"oldRemainsBlocked\":true,\"newRecoversThroughTwoOrderedReferences\":true,\"guardsPreserved\":true,\"healthyDisplayNotReset\":true,\"physicalSynchronizationVerified\":false}\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_calibration_guide_3214.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.13,
+    "output": "calibration preflight, seven steps, honest disabled reasons, review dialog and unchanged payload passed\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_stale4213.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.3,
+    "output": "PASS: actual prior fallback reproduces197/197; missing-reading stays4/197 at last display time,100 calls no clock mutation, new job starts empty, manual preview retained.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_gcode_animation.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.15,
+    "output": "PASS: travel, extrusion, interpolation, tool changes and arcs\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_multitool4213.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.26,
+    "output": "{\"passed\":true,\"actualReportGuardReproduced\":true,\"controlled55LayerTwoToolRecovery\":true,\"physicalHeadInferred\":false,\"physicalPrinterVerified\":false,\"exactUserJobAvailable\":false}\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_continuity4213.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.16,
+    "output": "{\"passed\":true,\"recordedReferences\":9,\"recordedCadenceMs\":3277,\"continuousFramesBetweenReports\":255,\"maxFileSecondsPer100ms\":0.23313950774172554,\"geometryAndClockPreserved\":true,\"physicalSynchronizationVerified\":false}\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_head_assignment_3215.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.18,
+    "output": "PASS3213 actual reported colours/temperatures/selector and335s bad anchor; correction needs distinct polls and subsequent verification;2/4/5/8heads, no AMS=head assumption, ambiguity/staleness/job isolation, mapped stationary pickup/thermal barrier, no Gcode/XY mutations. Physical hardware not verified.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_playback4210.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.19,
+    "output": "PASS428:1/2/4/6 heads, two unique command observations, source distinctions, no physical head inference, stale/wrong object/frame/file/buffer/coordinate rejection, same-IP unrelated data, interruption retention, multi-tool safeguards and real thermal holds.\nPASS428 identified Creator profiles also use capability-driven commanded estimates with 1/2/4/6 heads.\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_heads422.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.66,
+    "output": "422:1/2/4/6 physical heads; identical right-hand dock positions across repeated verified/pending transitions; no fifth head or detached inventory; video63→65→63 spikes rejected by unchanged clock.\n422 last known non-identity head correspondence retained for drawing only across confidence changes; stationary and moving positions identical, playback inputs unmodified.\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_projection4214.py"
+    ],
+    "passed": true,
+    "seconds": 13.42,
+    "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 13.063s\n\nOK\n{\"suppliedFilePreview\": true, \"layers\": 395, \"height\": 79.05, \"overlayPixels\": [384, 288], \"physicalCalibrationVerified\": false}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_afc4213.py"
+    ],
+    "passed": true,
+    "seconds": 0.29,
+    "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.036s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_materials424.py"
+    ],
+    "passed": true,
+    "seconds": 0.16,
+    "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.007s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_moonraker423.py"
+    ],
+    "passed": true,
+    "seconds": 0.24,
+    "output": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.040s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_file_identity4214.py"
+    ],
+    "passed": true,
+    "seconds": 0.24,
+    "output": "{\"passed\": true, \"uploadedBytes\": 21681409, \"uploadedSha256\": \"6b26251ff9827f7e8c677145140096eefaeaa883e157baa84f00adf989db2806\", \"reportedBoundBytes\": 22555210, \"lfCount\": 873801, \"sizeDifferenceCompatibleWithLfVsCrlf\": true, \"boundFileHashAvailable\": false, \"binaryIdentityWithBoundFileCertified\": false}\n"
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "panel.js"
+    ],
+    "passed": true,
+    "seconds": 0.12,
+    "output": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "dashboard.js"
+    ],
+    "passed": true,
+    "seconds": 0.12,
+    "output": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "recording_ui.js"
+    ],
+    "passed": true,
+    "seconds": 0.12,
+    "output": ""
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "py_compile",
+      "vision.py",
+      "fault_context.py",
+      "vision_frame_pipeline.py"
+    ],
+    "passed": true,
+    "seconds": 0.07,
+    "output": ""
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_frame_pipeline4215.py"
+    ],
+    "passed": true,
+    "seconds": 0.35,
+    "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.083s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_fault_context_31.py"
+    ],
+    "passed": true,
+    "seconds": 0.25,
+    "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.065s\n\nOK\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_calibration_state4216.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.22,
+    "output": "PASS4216: reproduced old stale banner; validated saved profile controls banner; absent/incomplete calibrations still blocked; successful save requires matching persistent readback.\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_calibration_persistence4216.py",
+      "-v"
+    ],
+    "passed": true,
+    "seconds": 1.4,
+    "output": "test_save_twice_readback_restart_and_other_printer_unchanged (test_calibration_persistence4216.Persistence.test_save_twice_readback_restart_and_other_printer_unchanged) ... ok\ntest_unsaved_write_cannot_return_success (test_calibration_persistence4216.Persistence.test_unsaved_write_cannot_return_success) ... ok\ntest_no_height_or_no_reference_cannot_confirm (test_discovery_projection_39.Projection.test_no_height_or_no_reference_cannot_confirm) ... ok\ntest_preview_requires_unchanged_measured_geometry_and_exact_model (test_discovery_projection_39.Projection.test_preview_requires_unchanged_measured_geometry_and_exact_model) ... ok\ntest_real_export_without_height_is_not_a_verified_geometry (test_discovery_projection_39.Projection.test_real_export_without_height_is_not_a_verified_geometry) ... ok\ntest_unverified_profile_cannot_reach_comparison_or_emit_anomaly (test_discovery_projection_39.Projection.test_unverified_profile_cannot_reach_comparison_or_emit_anomaly) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.845s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_discovery_api_39.py",
+      "-v"
+    ],
+    "passed": true,
+    "seconds": 3.23,
+    "output": "test_authenticated_discovery_pair_calibration_preview_save_and_static_assets (test_discovery_api_39.API.test_authenticated_discovery_pair_calibration_preview_save_and_static_assets) ... ok\ntest_no_height_or_no_reference_cannot_confirm (test_discovery_projection_39.Projection.test_no_height_or_no_reference_cannot_confirm) ... ok\ntest_preview_requires_unchanged_measured_geometry_and_exact_model (test_discovery_projection_39.Projection.test_preview_requires_unchanged_measured_geometry_and_exact_model) ... ok\ntest_real_export_without_height_is_not_a_verified_geometry (test_discovery_projection_39.Projection.test_real_export_without_height_is_not_a_verified_geometry) ... ok\ntest_unverified_profile_cannot_reach_comparison_or_emit_anomaly (test_discovery_projection_39.Projection.test_unverified_profile_cannot_reach_comparison_or_emit_anomaly) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 2.845s\n\nOK\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_reference_visual4217.cjs"
+    ],
+    "passed": true,
+    "seconds": 4.98,
+    "output": "{\"passed\":true,\"parserGeometryClockAndPoseUnchanged\":true,\"activeHeads\":[\"T0\",\"T1\",\"T2\",\"T3\"],\"futureMaterialDrawn\":false,\"referenceAssetDecoded\":true,\"physicalMachineValidated\":false}\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_spools4217.cjs"
+    ],
+    "passed": true,
+    "seconds": 4.86,
+    "output": "{\"passed\":true,\"nativeColors\":[{\"head\":0,\"color\":\"#2196F3\",\"status\":\"reported\",\"slot\":1},{\"head\":1,\"color\":\"#FFFFFF\",\"status\":\"reported\",\"slot\":2},{\"head\":2,\"color\":\"#EFB6A4\",\"status\":\"reported\",\"slot\":3},{\"head\":3,\"color\":\"#7B8794\",\"status\":\"unknown\"}],\"remappedSlotsVerified\":true,\"unknownAndEmptyVerified\":true,\"unmodifiedFunctionsVerified\":true,\"changedPixels\":37786,\"changesRestrictedToWindingAndLabels\":true,\"approvedArtworkUnchanged\":true,\"cacheLimit\":4}\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_motion_live4217.cjs"
+    ],
+    "passed": true,
+    "seconds": 0.18,
+    "output": "PASS4217: native head-only pose, exact job/route/tool binding, duplicate rejection, pause/thermal cursor unchanged, no extrapolation after 1250 ms.\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_motion4217.py"
+    ],
+    "passed": true,
+    "seconds": 0.15,
+    "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_motion_socket4217.py"
+    ],
+    "passed": true,
+    "seconds": 0.3,
+    "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.064s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "tests/test_layer_reference4217.py"
+    ],
+    "passed": true,
+    "seconds": 0.22,
+    "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.011s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "release_gate4217.py"
+    ],
+    "passed": true,
+    "seconds": 1.28,
+    "output": "{\n  \"base\": \"4.2.16-test\",\n  \"changed\": [\n    \"release_info.py\",\n    \"setup_worker.ps1\",\n    \"AGENTS.md\",\n    \"panel.html\",\n    \"offline_manifest.json\",\n    \"FUNCIONES_APROBADAS_BASE_28.json\",\n    \"ImaquinaPrint.spec\",\n    \"layer_inspection.py\",\n    \"bridge.py\",\n    \"panel.js\",\n    \"models.js\",\n    \"fleet_protocol_manifest.json\",\n    \"fault_context.py\",\n    \"setup_windows.ps1\",\n    \"protocol_reference/panel.html\",\n    \"protocol_reference/panel.js\",\n    \"protocol_reference/models.js\"\n  ],\n  \"unchanged\": 1362,\n  \"allHistoricalTestsPreserved\": true,\n  \"offlineComponentsVerified\": 67,\n  \"protectedFunctionsPreserved\": true\n}\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_calibration_browser4216.cjs"
+    ],
+    "passed": true,
+    "seconds": 20.5,
+    "output": "{\"passed\":true,\"progressVisibleAfterTwoSeconds\":true,\"indeterminateNotFabricatedPercent\":true,\"successErrorAndSaveFeedback\":true,\"persistentReadbackBeforeClosing\":true,\"unchangedRotateOrder\":true,\"originalTokenAndExplicitConfirmation\":true,\"requests\":4,\"languages\":[\"es\",\"en\",\"fr\"],\"scope\":\"Controlled browser; synthetic camera and delayed HTTP responses. Backend projection tested separately with supplied395-layer file.\"}\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/test_browser4217.cjs"
+    ],
+    "passed": false,
+    "seconds": 15.85,
+    "output": "AssertionError [ERR_ASSERTION]: '#F0E8D0' == '#BE4CF0'\n    at /workspace/scratch/260ef2270cc4/monitor/source/Imaquina_Print_4_2_17_Test/tests/test_browser4217.cjs:16:8 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: '#F0E8D0',\n  expected: '#BE4CF0',\n  operator: '==',\n  diff: 'simple'\n}\n"
+  }
+]

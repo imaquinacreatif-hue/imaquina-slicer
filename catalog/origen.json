@@ -1,0 +1,30 @@
+{
+ "Snapmaker": {
+  "programa": "Snapmaker Orca",
+  "version": "02.03.09.00",
+  "perfiles": 583,
+  "biblioteca": {
+   "version": "02.03.01.10",
+   "perfiles": 47
+  }
+ },
+ "Flashforge": {
+  "programa": "Flash Studio",
+  "version": "02.04.00.10",
+  "perfiles": 914,
+  "biblioteca": {
+   "version": "02.03.00.03",
+   "perfiles": 47
+  }
+ },
+ "BBL": {
+  "programa": "Bambu Studio",
+  "version": "02.08.00.06",
+  "perfiles": 2490
+ },
+ "Creality": {
+  "programa": "Creality Print",
+  "version": "26.11.25.20",
+  "perfiles": 2056
+ }
+}

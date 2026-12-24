@@ -1,0 +1,17 @@
+{
+  "version": "2.2.20",
+  "passed": [
+    "test_version_19.py (4)",
+    "test_release_17.py (6)",
+    "test_follow_v16.cjs"
+  ],
+  "packageChecks": [
+    "Single UTF8 BOM in setup_windows.ps1/setup_worker.ps1",
+    "Worker starts with param",
+    "Parent captures StandardOutput and StandardError before result/log files exist",
+    "Built-in log viewer includes copy/save"
+  ],
+  "limitations": [
+    "WinForms/Windows PowerShell not executed here"
+  ]
+}

@@ -1,0 +1,717 @@
+/* 052 · Diseño «Estudio + Capas» (render aprobado): Laminador en columnas
+   herramientas | visor | barra de capas | panel con pestañas Impresora · Colores · Resultado.
+   Solo presentación: mismos botones, mismos id y los mismos manejadores. */
+:root{--e-bg:#0f1820;--e-card:#16222d;--e-card2:#1c2a36;--e-ink:#e6edf3;--e-mute:#93a4b5;--e-line:#2c3d4d;--e-soft:#1f2d3a;--e-act:#2a8a83;--e-act-ink:#fff;--e-act2:#1f3b3d;--e-view:#1b2733;--tw:138px;--lam-gap:12px;--panel-w:372px;--layers-w:98px}
+html body.light{--e-bg:#dfe4ea;--e-card:#f6f7f9;--e-card2:#eef1f4;--e-ink:#1c2633;--e-mute:#5f6b79;--e-line:#cfd6de;--e-soft:#e8ecf0;--e-act:#0f5c63;--e-act-ink:#fff;--e-act2:#d6e9e7;--e-view:#e9ecf0}
+
+/* ---- Barra superior clara (tema claro): módulos con su icono, controles globales y franja de impresoras ---- */
+html body.light{background:var(--e-bg)}
+html body.light .sidebar{background:var(--e-card);border-bottom:1px solid var(--e-line)}
+html body.light .sidebar .brand{color:var(--e-ink)}
+html body .sidebar .logo{width:30px;height:30px;border-radius:7px;font-size:0;object-fit:contain;display:block;flex:none}
+html body.light nav button{color:var(--e-mute);font-weight:600}
+html body.light nav button:hover{background:var(--e-soft);color:var(--e-ink)}
+html body.light nav button.active{background:var(--e-act2);color:var(--e-act);border-color:transparent}
+html body.light .sidebar .header-actions button{color:var(--e-mute)}
+html body.light .sidebar .header-actions button:hover{background:var(--e-soft);color:var(--e-ink)}
+html body.light .sidebar .language-pick select{background:var(--e-soft);color:var(--e-ink);border-color:var(--e-line)}
+html body.light .sidebar #top-clock,html body.light .sidebar #connection{color:var(--e-mute)}
+html body.light main>header{background:var(--e-card);border-bottom:1px solid var(--e-line)}
+html body.light .fleet-strip button{border-right-color:var(--e-line)}
+html body.light .fleet-strip button:hover{background:var(--e-soft)}
+html body.light .fleet-strip .fs-sum{border-right-color:var(--e-line)}
+
+/* ---- Laminador: ocupa la ventana sin desplazar la página ---- */
+#content:has(>.lam){padding-top:10px;padding-bottom:10px}
+html body .lam{display:flex;flex-direction:column;gap:10px;height:calc(100vh - var(--lam-top,128px) - 10px);min-height:600px;color:var(--e-ink)}
+html body .lam>*{flex:none}
+html body .lam-head{display:flex;align-items:center;gap:16px;min-width:0}
+html body .lam-title{display:flex;align-items:baseline;gap:12px;min-width:0;flex:1}
+html body .lam-title h1{margin:0;font-size:22px;letter-spacing:-.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46%}
+html body .lam-title .muted{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
+html body .lam-actions{display:flex;gap:8px;flex:none;align-items:center;flex-wrap:nowrap}
+html body .lam-actions>button,html body .lam-actions .delivery-history>summary{height:36px;padding:0 14px;border-radius:10px;font-size:13.5px;white-space:nowrap}
+html body .lam-actions small{margin-left:4px;opacity:.75}
+html body .lam .delivery-history{position:relative;margin:0;border:0;background:none;padding:0}
+html body .lam .delivery-history>summary{display:flex;align-items:center;cursor:pointer;list-style:none;background:var(--e-card);border:1px solid var(--e-line);font-weight:600;color:var(--e-ink)}
+html body .lam .delivery-history>summary::-webkit-details-marker{display:none}
+html body .lam .delivery-history>summary::before{content:'☰';margin-right:8px;color:var(--e-mute)}
+html body .lam .delivery-history[open]>section{position:absolute;right:0;top:42px;z-index:40;width:min(620px,80vw);max-height:60vh;overflow:auto;background:var(--e-card);border:1px solid var(--e-line);border-radius:14px;padding:14px;box-shadow:0 14px 34px rgba(20,30,40,.22)}
+html body .lam #latest-delivery:empty{display:none}
+
+/* Fila de placas: todas · miniaturas · pestañas de placa · añadir — a la derecha Preparar, Escalar, Ajustar vista */
+html body .lam-plates:empty{display:none}
+html body .lam-plates{display:flex;align-items:center;gap:8px;min-width:0;flex-wrap:wrap}
+html body .lam-plates .workspace-toolbar,html body .lam-plates .workspace-toolbar>.buttons{display:contents}
+html body .lam-plates #active-plate-label{display:none}
+html body .lam-plates [data-plate-all]{order:1}html body .lam-plates [data-plate-overview]{order:2}
+html body .lam-plates .plate-tabs{order:3;flex:1 1 0;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;margin:0;padding:2px;border:0}
+html body .lam-plates [data-workspace]{order:4}html body .lam-plates .chip{order:5;font-size:11.5px;color:var(--e-mute)}
+html body .lam-plates .plate-overview{order:6;flex:1 0 100%;max-height:34vh;overflow:auto}
+html body .lam-plates button{height:40px;border-radius:10px;font-size:13px;white-space:nowrap}
+html body .lam-plates .plate-tabs button[role=tab]{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.15;padding:3px 12px;height:40px;flex:none}
+html body .lam-plates .plate-tabs button[role=tab] small{font-size:11px;color:var(--e-mute);font-weight:400}
+html body .lam-plates .plate-tabs button[aria-selected=true]{border:2px solid var(--e-act);background:var(--e-card)}
+html body .lam-plates .plate-add{border-style:dashed;color:var(--e-mute);flex:none}
+
+/* Cuerpo: visor (con herramientas a la izquierda) | capas | panel */
+html body .lam-body{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) var(--layers-w) var(--panel-w);gap:var(--lam-gap)}
+html body .lam .model-workspace{position:relative;min-height:0;min-width:0;display:flex;flex-direction:column;margin:0}
+html body .lam .model-workspace>.stage{flex:1 1 auto;height:auto;min-height:0;margin:0;background:transparent;border:0;border-radius:0;overflow:visible}
+html body .lam .model-workspace>.stage::before{content:'';position:absolute;inset:0 0 0 calc(var(--tw) + var(--lam-gap));background:radial-gradient(ellipse at 50% 35%,var(--e-card),var(--e-view) 75%);border:1px solid var(--e-line);border-radius:18px;pointer-events:none}
+body:not(.light) .lam .model-workspace>.stage::before{background:radial-gradient(ellipse at 50% 60%,#223247,#111a26 70%)}
+html body .lam .stage>#preview,html body .lam .stage>#model-preview{position:absolute;top:0;bottom:0;left:calc(var(--tw) + var(--lam-gap));width:calc(100% - var(--tw) - var(--lam-gap));height:100%;border-radius:18px}
+html body .lam .stage>.stage-empty{left:calc(var(--tw) + var(--lam-gap));right:0;top:45%}
+html body .lam .model-workspace>.object-toolbar{position:absolute;z-index:7;top:10px;left:calc(var(--tw) + var(--lam-gap) + 12px);right:300px;margin:0;gap:8px;font-size:13px;pointer-events:none}
+html body .lam .model-workspace>.object-toolbar>*{pointer-events:auto}
+html body .lam .object-toolbar>span:first-child{order:3;background:var(--e-card);border:1px solid var(--e-line);border-radius:9px;padding:6px 10px;color:var(--e-mute)}
+html body .lam .object-toolbar select{height:36px;border-radius:10px;min-width:210px;background:var(--e-card);border:1px solid var(--e-line);color:var(--e-ink)}
+html body .lam .object-toolbar #bed-fit-warning{order:2;background:#e4f4ea;color:#23784a;border-radius:9px;padding:6px 10px;font-weight:600}
+html body .lam .object-toolbar #bed-fit-warning.warning{background:#fbefdc;color:#8d5509}
+html body .lam .object-toolbar #bed-fit-warning.error{background:#fbe3e0;color:#a83226}
+body:not(.light) .lam .object-toolbar #bed-fit-warning{background:#173528;color:#8fe0b1}
+
+/* Herramientas: columna propia a la izquierda, con icono y nombre */
+html body .lam .stage>.gizmo-bar{left:0;top:0;bottom:0;transform:none;width:var(--tw);display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:4px;padding:10px 8px;background:var(--e-card);border:1px solid var(--e-line);border-radius:18px;overflow:auto;scrollbar-width:none}
+html body .lam .stage>.gizmo-bar button{width:auto;min-height:48px;padding:5px 2px;font-size:16px;border:0;background:transparent;color:var(--e-ink);border-radius:10px}
+html body .lam .stage>.gizmo-bar button span{font-size:10.5px;color:var(--e-ink);line-height:1.1;text-align:center}
+html body .lam .stage>.gizmo-bar button:hover:not(:disabled){background:var(--e-soft)}
+html body .lam .stage>.gizmo-bar button:disabled{opacity:.4}
+html body .lam .stage>.gizmo-bar button[aria-pressed=true]{background:var(--e-act);color:var(--e-act-ink)}
+html body .lam .stage>.gizmo-bar button[aria-pressed=true] span{color:var(--e-act-ink)}
+html body .lam .stage>.gizmo-bar .tool-sep{grid-column:1/-1;height:1px;background:var(--e-line);margin:3px 4px}
+html body .lam .stage>.gizmo-bar .tool-hint{grid-column:1/-1;font-size:10.5px;color:var(--e-mute);line-height:1.25;padding:4px 2px;margin-top:4px}
+html body .lam .stage>.camera-bar{left:calc(var(--tw) + var(--lam-gap) + 12px);right:auto;bottom:12px;max-width:calc(100% - var(--tw) - 40px);background:var(--e-card);border:1px solid var(--e-line);border-radius:12px;padding:4px;gap:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+html body .lam .stage>.camera-bar button{background:transparent;border:0;color:var(--e-ink);font-size:12.5px;padding:6px 10px;white-space:nowrap;border-radius:8px}
+html body .lam .stage>.camera-bar button:hover{background:var(--e-soft)}
+html body .lam .stage>.camera-bar .camera-reset{background:var(--e-act2);color:var(--e-act)}
+html body .lam .stage>.view-reset{display:none}
+html body .lam .stage>.stage-hint{left:calc(var(--tw) + var(--lam-gap) + 14px);bottom:58px;font-size:11.5px;color:var(--e-mute);background:color-mix(in srgb,var(--e-card) 85%,transparent);padding:3px 8px;border-radius:7px}
+html body .lam .stage>.object-editor{left:calc(var(--tw) + var(--lam-gap) + 12px);top:58px}
+html body .lam .stage .plate-check{left:calc(var(--tw) + var(--lam-gap) + 12px)}
+
+/* Vista (Modelo 3D / Laminado), pantalla completa y lista de objetos: arriba a la derecha del visor */
+html body .lam .stage>.viewport-rail{left:auto;right:12px;top:10px;bottom:auto;width:auto;max-width:300px;max-height:calc(100% - 80px);background:transparent;border:0;padding:0;display:grid;grid-template-columns:auto auto;justify-content:end;align-items:start;gap:8px;overflow:visible}
+html body .lam .viewport-rail>*{grid-column:1/-1}
+html body .lam .viewport-rail>.view-tabs{grid-column:1;display:flex;gap:2px;background:var(--e-card);border:1px solid var(--e-line);border-radius:11px;padding:3px}
+html body .lam .viewport-rail>.view-tabs button{border:0;background:transparent;color:var(--e-mute);font-weight:700;font-size:12.5px;padding:7px 12px;border-radius:8px}
+html body .lam .viewport-rail>.view-tabs button[aria-pressed=true]{background:var(--e-ink);color:var(--e-card)}
+html body .lam .viewport-rail>.view-tabs button:disabled{opacity:.45}
+html body .lam .viewport-rail>.view-full{grid-column:2;position:static;width:38px;height:38px;padding:0;font-size:0;border-radius:10px;background:var(--e-card);border:1px solid var(--e-line);color:var(--e-ink)}
+html body .lam .viewport-rail>.view-full::before{content:'⛶';font-size:17px}
+body.stage-full .lam .viewport-rail>.view-full{width:auto;padding:0 12px;font-size:12.5px}
+body.stage-full .lam .viewport-rail>.view-full::before{content:none}
+html body .lam .viewport-rail>.rail-slice{grid-column:1/-1;height:38px;border-radius:10px}
+html body .lam .viewport-rail>:is(.object-tree,html body [class*=object-tree],html body .layer-options){background:var(--e-card);border:1px solid var(--e-line);border-radius:14px;padding:10px 12px;color:var(--e-ink);max-height:46vh;overflow:auto;box-shadow:0 6px 20px rgba(20,30,40,.08)}
+html body .lam .viewport-rail .layer-options label{color:var(--e-ink)}
+html body .lam .viewport-rail .layer-options .path-legend{color:var(--e-ink)}
+html body.light .lam .viewport-rail select{background:var(--e-card);color:var(--e-ink);border-color:var(--e-line)}
+
+/* Columna de capas */
+html body .lam-layers{background:var(--e-card);border:1px solid var(--e-line);border-radius:18px;display:flex;flex-direction:column;align-items:center;padding:10px 4px;min-height:0;color:var(--e-ink)}
+html body .lam-layers .layer-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:var(--e-mute);font-size:12px;padding:0 4px;background:linear-gradient(var(--e-line),var(--e-line)) center/4px calc(100% - 20px) no-repeat}
+html body .lam-layers .layer-empty>*{background:var(--e-card);padding:4px 2px}
+html body .lam-layers .layer-empty b{color:var(--e-ink);font-size:12px}
+html body .lam-layers .layer-empty button{font-size:11.5px;padding:6px 8px}
+html body .lam-layers .layer-controls{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:8px;margin:0}
+html body .lam-layers #layer-number{order:5;font-size:11.5px;text-align:center;line-height:1.25;color:var(--e-ink)}
+html body .lam-layers .layer-top{order:0;font-size:11.5px;color:var(--e-mute)}
+html body .lam-layers .layer-range{order:1;position:relative;display:block;width:100%;flex:1;min-height:120px}
+html body .lam-layers #layer-slider{writing-mode:vertical-lr;direction:rtl;display:block;width:24px;height:100%;margin:0 auto;cursor:ns-resize;accent-color:var(--e-act)}
+html body .lam-layers #pause-markers{position:absolute;inset:0;height:auto;width:auto;pointer-events:none}
+html body .lam-layers .pause-marker{position:absolute;left:calc(50% + 13px);transform:translateY(50%);pointer-events:auto;padding:0;min-height:17px;min-width:17px;font-size:10px;line-height:15px}
+html body .lam-layers .layer-thumb{right:calc(50% + 14px)}
+html body .lam-layers [data-action=toggle-pause]{order:6;font-size:11.5px;padding:6px 6px;width:calc(100% - 4px)}
+html body .lam-layers #pause-list{order:7;font-size:10.5px;color:var(--e-mute);text-align:center;line-height:1.2;word-break:break-word}
+
+/* Panel derecho con pestañas */
+html body .lam .lam-panel{min-height:0;display:flex;flex-direction:column;padding:12px 14px;margin:0;border-radius:18px;background:var(--e-card);border:1px solid var(--e-line)}
+html body .lam .panel-tabs{flex:none;display:flex;gap:4px;background:var(--e-soft);border-radius:12px;padding:4px;margin-bottom:10px}
+html body .lam .panel-tabs button{flex:1;border:0;background:transparent;color:var(--e-mute);font-weight:700;font-size:13px;padding:7px 0;border-radius:9px}
+html body .lam .panel-tabs button[aria-selected=true]{background:var(--e-card);color:var(--e-ink);box-shadow:0 1px 4px rgba(28,38,51,.1)}
+html body .lam .panel-body{flex:1 1 auto;min-height:0;overflow:auto;padding-right:4px;scrollbar-width:thin}
+html body .lam .panel-pane{display:none}
+html body .lam[data-tab=impresora] .panel-pane[data-pane=impresora],html body .lam[data-tab=colores] .panel-pane[data-pane=colores],html body .lam[data-tab=resultado] .panel-pane[data-pane=resultado]{display:block}
+html body .lam .pane-h{font-size:14px;margin:4px 0 8px}
+html body .lam .panel-pane .form-grid{grid-template-columns:1fr 1fr;gap:8px 10px}
+html body .lam .panel-pane .form-grid>label:first-child,html body .lam .panel-pane .form-grid>label:nth-child(4){grid-column:1/-1}
+html body .lam .panel-pane label{font-size:12px;color:var(--e-mute);font-weight:600}
+html body .lam .panel-pane select{font-size:13px}
+html body .lam .panel-pane .settings-buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+html body .lam .panel-pane .settings-buttons button{font-size:12px;padding:7px 4px;line-height:1.2}
+html body .lam .panel-pane .palette-controls{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center}
+html body .lam .panel-pane .palette-controls>p{grid-column:1/-1;margin:0}
+html body .lam .panel-pane h3{font-size:14px}
+/* Materiales: tarjetas con el color como bobina */
+html body .lam .panel-pane[data-pane=impresora]{counter-reset:none}
+html body .lam .panel-pane .material-row{display:inline-grid;grid-template-columns:1fr;justify-items:center;gap:4px;width:calc(25% - 6px);margin:0 4px 8px 0;vertical-align:top;text-align:center}
+html body .lam .panel-pane .material-row>label{display:flex;flex-direction:column-reverse;align-items:center;gap:3px;font-weight:800;color:var(--e-ink);font-size:12.5px}
+html body .lam .panel-pane .material-row input[type=color]{width:52px;height:52px;padding:0;border-radius:50%;border:6px solid var(--e-soft);box-shadow:0 0 0 1px var(--e-line);cursor:pointer;background:none}
+html body .lam .panel-pane .material-row input[type=color]::-webkit-color-swatch-wrapper{padding:0}
+html body .lam .panel-pane .material-row input[type=color]::-webkit-color-swatch{border:0;border-radius:50%}
+html body .lam .panel-pane .material-row select{width:100%;font-size:11.5px;padding:4px 2px}
+html body .lam .panel-pane .material-row .physical-slot-state{font-size:10px;line-height:1.15;color:var(--e-mute)}
+/* Piezas y zonas */
+html body .lam .panel-pane .parts-list,html body .lam .panel-pane .paint-parts-list{display:flex;flex-direction:column;gap:6px}
+html body .lam .panel-pane .part-row{border:1px solid var(--e-line);border-radius:12px;padding:8px 10px;background:var(--e-card2)}
+html body .lam .panel-pane .paint-breakdown h2{font-size:14px}
+/* Barra inferior del panel: Laminar siempre visible */
+html body .lam .panel-foot{flex:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--e-line)}
+html body .lam .panel-foot .slice-toolbar{display:flex;flex-direction:column;gap:6px;margin:0}
+html body .lam .panel-foot .slice-toolbar button{width:100%;margin:0}
+html body .lam .panel-foot .slice-toolbar button.primary{height:44px;font-size:15.5px;border-radius:12px}
+/* Resultado */
+html body .lam .result-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+html body .lam #result-live .job-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 10px;background:none;border:0;padding:0}
+html body .lam #result-live .job-stats>span{background:var(--e-card2);border:1px solid var(--e-line);border-radius:12px;padding:10px;font-size:12px;color:var(--e-mute)}
+html body .lam #result-live .job-stats>span b{display:block;font-size:19px;color:var(--e-ink);letter-spacing:-.3px}
+html body .lam #result-live .rail-send{width:100%;height:46px;font-size:15.5px;border-radius:12px;margin:4px 0 10px}
+html body .lam .result-empty{font-size:13px}
+
+/* Pantalla completa: todo el cuerpo del Laminador (visor, capas y panel) ocupa la ventana */
+body.stage-full .lam-body{position:fixed;inset:0;z-index:950;padding:10px;background:var(--e-bg)}
+body.stage-full .lam .model-workspace.fullscreen{position:relative;inset:auto;z-index:auto;padding:0;background:none;display:flex}
+
+/* Pantallas estrechas: el panel baja debajo del visor */
+@media (max-width:1180px){html body .lam{height:auto}html body .lam-body{grid-template-columns:minmax(0,1fr) var(--layers-w)}html body .lam-body>.lam-panel{grid-column:1/-1;max-height:none}html body .lam .model-workspace{min-height:520px}html body .lam-title h1{max-width:60%}html body .lam-actions{flex-wrap:wrap}}
+html body .lam .stage>.gizmo-bar button{min-width:0;overflow:visible;white-space:normal}
+html body .lam .viewport-rail>.view-tabs{flex-direction:row}
+html body .lam .viewport-rail .object-tree{flex:none;margin:0;border-top:0;padding-top:0;font-size:12.5px}
+html body .lam .viewport-rail .object-tree h4{font-size:12px;color:var(--e-mute)}
+html body .lam .viewport-rail .object-tree button{background:transparent;border:1px solid transparent;color:var(--e-ink);font-size:12.5px;padding:5px 8px;border-radius:8px}
+html body .lam .viewport-rail .object-tree button:hover{background:var(--e-soft)}
+html body .lam .viewport-rail .object-tree .tree-object.selected>button{background:var(--e-act);border-color:transparent;color:#fff;font-weight:700}
+html body .lam .viewport-rail .object-tree ul{border-left-color:var(--e-line)}
+/* Sin herramientas (vista Laminado): el visor usa todo el ancho */
+html body .lam .model-workspace:not(:has(.gizmo-bar)){--tw:calc(-1 * var(--lam-gap))}
+/* Barra de capas: deslizador centrado, número de capa a su izquierda */
+html body .lam-layers{overflow:hidden}
+html body .lam-layers .layer-range #layer-slider{position:absolute;left:50%;top:0;transform:translateX(-50%);height:100%;margin:0}
+html body .lam-layers .layer-thumb{right:auto;left:2px}
+html body .lam-layers .pause-marker{left:calc(50% + 14px)}
+html body .lam-layers #layer-number{font-size:10.5px;padding:0 2px}
+html body .lam-layers [data-action=toggle-pause]{padding:6px 2px;font-size:11px;line-height:1.15}
+/* Opciones de capas compactas */
+html body .lam .viewport-rail .layer-options{display:flex;flex-direction:column;gap:6px;width:230px}
+html body .lam .viewport-rail .layer-options label{display:flex;flex-direction:column;gap:3px;margin:0;font-size:12.5px}
+html body .lam .viewport-rail .layer-options label.check{flex-direction:row;align-items:center;gap:7px;padding:0;min-height:0}
+html body .lam .viewport-rail .layer-options select{height:32px;padding:3px 8px}
+html body .lam .viewport-rail .layer-options .path-legend{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px}
+/* Fila de placas más compacta */
+html body .lam-plates>.workspace-toolbar button,html body .lam-plates [data-plate-all],html body .lam-plates [data-plate-overview]{padding:0 12px}
+/* Panel: sincronizar y fichas más ligeras */
+html body .lam .panel-pane .palette-controls>button{font-size:13px;padding:7px 10px;line-height:1.2}
+html body .lam .job-card{font-size:12.5px;background:var(--e-card2);border:1px solid var(--e-line);border-radius:12px;padding:10px 12px}
+html body .lam .job-card>strong{font-size:13px}
+html body .lam .job-card p{margin:4px 0;font-size:12.5px}
+html body .lam #result-live:has(.job-stats)~#job-latest .job-card>.job-stats{display:none}
+html body .lam #result-live .job-stats>span[title*=Coste],html body .lam #result-live .job-stats>span:not(.stat-time):not(.stat-fil){font-size:12px}
+html body .lam .viewport-rail>.view-full{white-space:nowrap}
+html body .lam .panel-pane .part-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 10px;margin:0}
+html body .lam .panel-pane .part-row>strong{font-size:12.5px;overflow:hidden;text-overflow:ellipsis;word-break:break-word}
+html body .lam .panel-pane .part-row>span{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--e-mute);white-space:nowrap}
+html body .lam .panel-pane .part-row select{min-width:120px;max-width:150px;height:32px;font-size:12px;padding:2px 6px}
+html body .lam .panel-pane .part-row .physical-slot-state,html body .lam .panel-pane .part-row>small{grid-column:1/-1}
+html body .lam .panel-pane .paint-zone-row{grid-template-columns:auto minmax(0,1fr) auto auto}
+html body .lam-layers .layer-controls{flex-wrap:nowrap;gap:6px}
+html body .lam-layers .layer-range{min-width:0;padding:0;width:100%}
+html body .lam-layers .layer-controls>*{max-width:100%}
+
+/* ---- Todas las páginas: encabezado compacto (título y explicación en una línea), tarjetas gris claro ---- */
+html body #content>.title-row{display:flex;align-items:center;gap:16px;margin:4px 0 12px}
+html body #content>.title-row>div{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;min-width:0}
+html body #content>.title-row h1{font-size:24px;margin:0;letter-spacing:-.4px}
+html body #content>.title-row p{margin:0;font-size:13.5px}
+html body #content>.title-row .modeltag{display:none}
+html body.light #content .card{background:var(--e-card);border-color:var(--e-line);border-radius:16px}
+html body #content .card>h2{font-size:15px;margin-top:0}
+
+/* ---- Impresoras (barra propia sobre el Monitor): botones discretos ---- */
+html body .home-bar{display:flex;gap:8px;padding:8px 0 0}
+html body .home-bar button{height:34px;padding:0 14px;border-radius:10px;font-size:13px}
+html body .calib-bar{display:flex;flex-wrap:wrap;gap:6px}
+html body .calib-bar button.primary{height:32px;padding:0 12px;font-size:12.5px;border-radius:9px;background:var(--e-card);color:var(--e-ink);border:1px solid var(--e-line);font-weight:600}
+html body .calib-bar button.primary:hover{background:var(--e-soft)}
+
+/* ---- Bobinas: puestas a la izquierda, inventario a la derecha, consumo abajo ---- */
+html body .spool-cols{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:12px;align-items:start}
+html body .spool-cols>.card{margin:0}
+html body .spool-inv{position:sticky;top:calc(var(--lam-top,128px) + 8px);max-height:calc(100vh - var(--lam-top,128px) - 24px);overflow:auto}
+html body .spool-inv .spool-tools{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;margin:0 0 10px}
+html body .spool-inv .spool-tools h2{margin:0;font-size:15px}
+html body .spool-inv .spool-tools #spool-filter{grid-column:1/-1;order:3;height:36px;border-radius:10px}
+html body .spool-inv .spool-tools>.muted{grid-column:1/-1;order:4;font-size:12.5px}
+html body .spool-inv .spool-kinds{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+html body .spool-inv .spool-kinds button{height:30px;padding:0 10px;font-size:12px;border-radius:9px}
+html body .spool-inv .grid{grid-template-columns:1fr;gap:8px}
+html body .spool-inv .spool-group h3{font-size:13px;color:var(--e-mute);margin:10px 0 6px}
+html body .spool-ledger{margin-top:12px}
+html body .spool-placed .spool-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+html body .spool-machine>.spool-printer{border-left:4px solid var(--e-act)}
+html body.light{--band:#e1e6ec;--band-text:#16212c;--band-line:#cfd6de}
+
+/* ---- Costos: total del taller en la misma fila que cada máquina; historial con pestañas por máquina ---- */
+html body .cost-mach-grid.cost-with-shop{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+html body .cost-with-shop>.cost-shop{grid-column:span 1;background:#1d2935;color:#eef3f8;border-color:#1d2935}
+html body .cost-with-shop>.cost-shop :is(h3,b,.cost-big,strong,span){color:#eef3f8}
+html body .cost-with-shop>.cost-shop .muted{color:#b8c6d4}
+html body .cost-with-shop>.cost-shop .cost-shop-body{flex-direction:column;align-items:flex-start;gap:8px}
+html body [data-cost-now]{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 14px;align-items:start}
+html body [data-cost-now]>.cost-section-head{grid-column:1;flex-direction:column;align-items:flex-start;gap:2px}
+html body [data-cost-now]>.cost-section-head h2{font-size:15px}
+html body [data-cost-now]>:not(.cost-section-head){grid-column:2;margin:0}
+html body .cost-card.cost-mach>header{border-left:4px solid var(--e-act)}
+html body .hist-mqs{display:flex;flex-wrap:wrap;gap:4px;background:var(--e-soft);border-radius:12px;padding:4px;margin-bottom:12px}
+html body .hist-mq{padding:7px 14px;border-radius:9px;border:0;background:transparent;grid-template-columns:auto}
+html body .hist-mq small,html body .hist-mq .hist-mq-st{display:none}
+html body .hist-mq b{font-size:13px}
+html body .hist-mq.on{background:var(--e-ink);color:var(--e-card);box-shadow:none}
+html body .hist-mq.on b{color:var(--e-card)}
+html body .hist-mq .hist-mq-st.busy{display:block}
+/* Carretes de Bobinas en tema claro: mismos dibujos, tonos claros (el color del filamento no cambia) */
+html body.light .reel circle[fill="#3a4758"]{fill:#cfd6de;stroke:#aab4bf}
+html body.light .reel circle[fill="#1b2430"]{fill:#eef1f4}
+html body.light .reel circle[fill="#0c131b"]{fill:#9aa5b1}
+html body.light .reel path{stroke:#aab4bf}
+html body .spool-placed .reel{width:86px;height:86px}
+html body .cost-with-shop>.cost-shop .chip{background:rgba(255,255,255,.12);color:#dbe4ec;border-color:rgba(255,255,255,.2)}
+/* ---- Avisos: qué te avisa (interruptores) a la izquierda; Telegram y celular a la derecha ---- */
+html body .phone-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+html body .phone-cols>.card,html body .phone-ways>.card{margin:0}
+html body .phone-ways{display:flex;flex-direction:column;gap:12px}
+html body .phone-what .phone-kinds{display:flex;flex-direction:column}
+html body .phone-what .phone-kinds label.check{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;margin:0;border-bottom:1px solid var(--e-line);font-size:14px;color:var(--e-ink)}
+html body .phone-what .phone-kinds input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:38px;height:22px;border-radius:11px;background:#c5ccd4;position:relative;cursor:pointer;margin:0;border:0;transition:background .15s}
+html body .phone-what .phone-kinds input[type=checkbox]::after{content:'';position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s}
+html body .phone-what .phone-kinds input[type=checkbox]:checked{background:var(--e-act)}
+html body .phone-what .phone-kinds input[type=checkbox]:checked::after{left:19px}
+html body .phone-what .phone-kinds input[type=checkbox]:focus-visible{outline:2px solid var(--e-act);outline-offset:2px}
+@media (max-width:1100px){html body .phone-cols,html body .spool-cols{grid-template-columns:1fr}}
+html body .lam-layers .layer-range #layer-slider{left:66%}
+html body .lam-layers .pause-marker{left:calc(66% + 14px)}
+html body .lam-layers .layer-thumb{left:0}
+/* La fila de objeto, estado y cama va en una sola línea y no tapa los paneles del visor (Valores, Cortar) */
+html body .lam .model-workspace>.object-toolbar{flex-wrap:nowrap;overflow:hidden;height:38px;align-items:center}
+html body .lam .model-workspace>.object-toolbar>*{flex:0 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .lam .model-workspace>.object-toolbar select{flex:0 1 240px;min-width:150px}
+html body .lam .stage>:is(.object-editor,.cut-panel){top:60px}
+/* Fondo del visor gris medio (no blanco): el contorno blanco de la selección, como en Orca, se distingue bien */
+html body.light .lam .model-workspace>.stage::before{background:radial-gradient(ellipse at 50% 35%,#d9dee4,#c4cbd3 80%)}
+/* Herramientas: iconos de 20 px y textos de 11 px (pedido de la 027) */
+html body .lam .stage>.gizmo-bar button{font-size:20px;min-height:52px}
+html body .lam .stage>.gizmo-bar button span{font-size:11px}
+html body.stage-full .lam .viewport-rail>.view-full{background:#e51982!important;color:#fff!important;border-color:#ff5fae!important}
+
+/* ==== 053 · Solo modo oscuro, con contraste (render aprobado 2026-12-16) ====
+   Fondo casi negro, tarjetas azul pizarra con borde visible, bandas de título, texto claro y la opción activa rellena.
+   Además: todo el ancho, panel de medidas completo, miniaturas en el lugar del visor, ventana de colores legible. */
+:root{--e-bg:#0a1017;--e-card:#17212c;--e-card2:#223142;--e-ink:#f1f5f9;--e-mute:#b9c7d4;--e-line:#46596d;--e-soft:#1d2936;--e-act:#1f7a74;--e-act-ink:#fff;--e-act2:#1e3b3c;--e-view:#1a2530;--e-input:#0e151d;--e-input-line:#5a6e83}
+html body,html body main{background:var(--e-bg);color:var(--e-ink)}
+html body #content{max-width:none;padding:8px 12px 10px}
+html body .sidebar,html body main>header{background:#121b25;border-bottom:1px solid var(--e-line)}
+html body nav button{color:#e3eaf1;font-weight:600;opacity:1}
+html body nav button.active{background:var(--e-act);color:#fff;border-color:var(--e-act)}
+html body .fleet-strip{background:#121b25;border-bottom:1px solid var(--e-line)}
+html body .fleet-strip>*{border-right:1px solid #33455a}
+html body .fleet-strip b,html body .fleet-strip strong{color:var(--e-ink)}
+html body .fleet-strip small,html body .fleet-strip span{color:var(--e-mute)}
+html body .muted,html body .small.muted,html body small{color:var(--e-mute)}
+html body .card,html body .lam-panel,html body #lam-layers,html body .lam .gizmo-bar.tool-strip{background:var(--e-card);border:1px solid var(--e-line);box-shadow:0 2px 6px #0007}
+html body .lam-head h1{color:var(--e-ink)}
+html body .lam-head .meta,html body .lam-head small{color:var(--e-mute)}
+html body .lam-actions button:not(.primary),html body .lam-plates button,html body .workspace-toolbar button{background:var(--e-card2);border:1px solid var(--e-line);color:var(--e-ink);font-weight:600}
+html body .lam-plates [aria-selected="true"],html body .lam-plates button.active{background:var(--e-act);color:#fff;border-color:var(--e-act)}
+html body .lam-plates [aria-selected="true"] small,html body .lam-plates button.active small{color:#d8eeeb}
+html body .lam-plates small{color:var(--e-mute)}
+/* 7) sin «Historial de envíos» en el Laminador */
+html body .lam-actions .delivery-history{display:none}
+html body .panel-tabs{background:var(--e-bg);border:1px solid var(--e-line)}
+html body .panel-tabs button{color:#dfe7ee;font-weight:600}
+html body .panel-tabs button[aria-selected="true"]{background:var(--e-act);color:#fff}
+html body .lam-panel label,html body .lam-panel .small,html body .lam-panel p{color:#d3dde6}
+html body .lam-panel h3,html body .lam-panel h4,html body .lam-panel strong{color:var(--e-ink)}
+html body select,html body input:not([type=checkbox]):not([type=color]):not([type=range]),html body textarea{background:var(--e-input);border:1px solid var(--e-input-line);color:var(--e-ink)}
+html body .lam .gizmo-bar button{color:var(--e-ink)}
+html body .lam .gizmo-bar button span{color:#dfe7ee;font-weight:600}
+html body .lam .gizmo-bar button.active,html body .lam .gizmo-bar button[aria-pressed="true"]{background:var(--e-act);color:#fff}
+html body .lam .gizmo-bar button.active span,html body .lam .gizmo-bar button[aria-pressed="true"] span{color:#fff}
+html body .lam .model-workspace>.stage::before{background:radial-gradient(ellipse at 50% 35%,#2a3947,#141d27 85%);border:1px solid var(--e-line)}
+html body .object-toolbar>*{border:1px solid var(--e-line)}
+html body .viewport-rail .view-tabs button{background:var(--e-card2);color:var(--e-ink);font-weight:600}
+html body .viewport-rail .view-tabs button[aria-pressed="true"]{background:var(--e-act);color:#fff}
+/* 3) panel de medidas: tarjeta completa junto a las herramientas (antes se calculaba con una altura negativa) */
+html body .lam .stage>.object-editor{top:58px;left:calc(var(--tw) + var(--lam-gap) + 10px);width:360px;max-width:calc(100% - var(--tw) - 60px);max-height:calc(100% - 130px);height:auto;background:var(--e-card);color:var(--e-ink);border:1px solid var(--e-line);border-top:4px solid var(--e-act);border-radius:10px;box-shadow:0 8px 24px #000a;padding:12px 14px;font-size:13px}
+html body .lam .stage>.object-editor.collapsed{max-height:44px;overflow:hidden}
+html body .lam .stage>.object-editor strong{color:var(--e-ink);font-size:14px}
+html body .lam .stage>.object-editor .xyz-head b{color:#5fd3c2}
+html body .lam .stage>.object-editor span,html body .lam .stage>.object-editor p,html body .lam .stage>.object-editor label{color:#d3dde6}
+html body .lam .stage>.object-editor input{font-size:13px;padding:5px 6px}
+html body .lam .stage>.object-editor button{background:var(--e-card2);border:1px solid var(--e-line);color:var(--e-ink)}
+/* 1) Miniaturas: en el lugar del visor, camas completas en cuadrícula */
+html body .lam .model-workspace>.plate-overview{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:12px;padding:12px;margin:0;background:var(--e-view);border:1px solid var(--e-line);border-radius:12px;overflow:auto;height:100%}
+html body .lam .model-workspace>.plate-overview .plate-card{background:var(--e-card);border:1px solid var(--e-line);color:var(--e-ink);display:flex;flex-direction:column;padding:8px;border-radius:10px;min-height:0}
+html body .lam .model-workspace>.plate-overview .plate-card.active{border:2px solid #5fd3c2;box-shadow:0 0 0 3px #1f7a7455}
+html body .lam .model-workspace>.plate-overview .plate-thumbnail{flex:1;height:auto;min-height:170px;border-radius:8px}
+html body .lam .model-workspace>.plate-overview .plate-card strong{color:var(--e-ink);font-size:14px}
+html body .lam .model-workspace>.plate-overview .plate-card small{color:var(--e-mute)}
+html body .lam:has(.model-workspace>.plate-overview) .model-workspace>.object-toolbar{display:none}
+/* 4 y 5) Colores por pieza: legible y con la pieza elegida resaltada */
+html body dialog.piece-inspection{background:var(--e-card);color:var(--e-ink);border:1px solid var(--e-line);border-top:5px solid var(--e-act);box-shadow:0 20px 60px #000c}
+html body .piece-inspection .inspection-head strong{color:var(--e-ink);font-size:17px}
+html body .piece-inspection .inspection-head .muted{color:var(--e-mute)}
+html body .piece-inspection #close-inspection{background:var(--e-act);color:#fff;border:0}
+html body .piece-inspection #inspection-parts{background:var(--e-bg);border:1px solid var(--e-line);border-radius:10px;padding:10px}
+html body .piece-inspection #inspection-parts h3{color:var(--e-ink)}
+html body .piece-inspection .inspect-part>button,html body .piece-inspection .inspect-zone{background:var(--e-card2);color:var(--e-ink);border:1px solid var(--e-line);font-weight:600}
+html body .piece-inspection .inspect-part>button span,html body .piece-inspection .inspect-zone span,html body .piece-inspection .inspect-part b,html body .piece-inspection .inspect-zone b{color:var(--e-ink)}
+html body .piece-inspection .inspect-part.active>button,html body .piece-inspection .inspect-zone.active{background:#c4106c;border-color:#ff5fae;box-shadow:0 0 0 3px #e5198266}
+html body .piece-inspection .inspect-part.active>button *,html body .piece-inspection .inspect-zone.active *{color:#fff}
+html body .piece-inspection .inspection-stage{background:radial-gradient(ellipse at 50% 40%,#3a4a5b,#18222d);border:1px solid var(--e-line);border-radius:10px}
+html body .piece-inspection #inspection-slots>*{background:var(--e-card2);border:1px solid var(--e-line);color:var(--e-ink)}
+html body .piece-inspection #inspection-slots h3,html body .piece-inspection #inspection-slots h4,html body .piece-inspection #inspection-slots strong,html body .piece-inspection #inspection-slots summary{color:var(--e-ink)}
+html body .piece-inspection #inspection-slots p,html body .piece-inspection #inspection-slots span{color:#d3dde6}
+html body .piece-inspection #inspection-slots button{background:var(--e-bg);border:1px solid var(--e-line);color:var(--e-ink)}
+html body .piece-inspection .insp-banner{position:absolute;left:12px;top:12px;right:12px;z-index:3;display:flex;align-items:center;gap:10px;background:#0a1017e6;color:#fff;border-left:5px solid #e51982;border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600;pointer-events:none}
+html body .piece-inspection .insp-banner i{width:18px;height:18px;border-radius:50%;border:2px solid #fff;display:inline-block;flex:none}
+html body .piece-inspection .insp-banner small{font-weight:400;color:#c9d4de;margin-left:auto}
+html body .lam .model-workspace:has(>.plate-overview){display:flex;flex-direction:column}
+html body .plate-thumbnail canvas{object-fit:contain}
+html body .lam .plate-overview .plate-thumbnail,html body .lam .plate-overview .plate-thumbnail canvas{background:radial-gradient(ellipse at 50% 40%,#2e3e4e,#141d27 85%)!important}
+html body .viewport-rail .tree-object.selected>button,html body .viewport-rail .tree-object.selected>button *{color:#fff}
+html body .viewport-rail .tree-object.selected>button{background:var(--e-act)}
+html body .lam .camera-bar button{background:var(--e-card2);color:var(--e-ink);border:1px solid var(--e-line)}
+html body .lam .camera-bar button:hover{border-color:#5fd3c2}
+
+/* 055: lista de objetos plegable debajo de «Modelo 3D | Laminado» */
+html body .lam .viewport-rail .object-tree{padding:4px}
+html body .lam .viewport-rail .object-tree .tree-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:700;font-size:13px;padding:6px 8px}
+html body .lam .viewport-rail .object-tree .tree-toggle b{background:var(--e-card2);color:var(--e-mute);border-radius:20px;padding:0 8px;font-size:12px;flex:none}
+html body .lam .viewport-rail .object-tree.open .tree-toggle{border-color:var(--e-act)}
+html body .lam .viewport-rail .object-tree .tree-list{margin-top:4px}
+html body .lam .viewport-rail .object-tree .tree-fold{display:block;width:100%;text-align:center;justify-content:center;margin-top:4px;border:0;border-top:1px solid var(--e-line);border-radius:0 0 8px 8px;color:var(--e-mute);font-size:14px;padding:4px 0}
+
+/* 055: Costos · impresión en curso «en vivo» (render aprobado) */
+html body .cost-now-grid:has(.live-card){grid-template-columns:1fr}
+html body .cost-card.live-card{background:linear-gradient(135deg,#17212c,#13293a);border:1px solid #2f6f6a;box-shadow:0 0 0 1px #1f7a7433,0 10px 30px #0006;padding:18px}
+html body .live-card.paused{border-color:#8a6a1f;box-shadow:0 0 0 1px #e69c2633}
+html body .live-grid{display:grid;grid-template-columns:190px minmax(0,1fr) minmax(220px,300px);gap:22px;align-items:center}
+html body .live-ring{position:relative;width:180px;height:180px}
+html body .live-ring svg{width:100%;height:100%}
+html body .live-ring-track{fill:#132230;stroke:#2a3a4a;stroke-width:12}
+html body .live-ring-fill{fill:none;stroke:#3ccf8e;stroke-width:12;stroke-linecap:round;transition:stroke-dasharray .9s ease}
+html body .live-card.paused .live-ring-fill{stroke:#e69c26}
+html body .live-ring-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px}
+html body .live-ring-text b{font-size:36px;font-weight:800;color:var(--e-ink)}
+html body .live-ring-text small{color:var(--e-mute);font-size:12px}
+html body .live-ago{color:#7ff0bd!important;display:inline-flex;align-items:center;gap:4px}
+html body .live-ago i,html body .live-pill i{width:8px;height:8px;border-radius:50%;background:#3ccf8e;box-shadow:0 0 0 4px #3ccf8e44;animation:live-beat 2s ease-in-out infinite}
+@keyframes live-beat{50%{box-shadow:0 0 0 7px #3ccf8e11}}
+@media (prefers-reduced-motion:reduce){html body .live-ago i,html body .live-pill i{animation:none}}
+html body .live-main header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+html body .live-main header h3{margin:0;font-size:16px}
+html body .live-main header .cost-gear{margin-left:auto}
+html body .live-pill{display:inline-flex;align-items:center;gap:6px;background:#0f3b2c;color:#7ff0bd;border-radius:20px;padding:3px 10px;font-size:12px;font-weight:700}
+html body .live-card.paused .live-pill{background:#3b2c0f;color:#ffd28a}
+html body .live-card.paused .live-pill i{background:#e69c26;box-shadow:none;animation:none}
+html body .live-big{font-size:32px;font-weight:800;margin:8px 0 0;color:var(--e-ink)}
+html body .live-big small{font-size:15px;font-weight:600;color:var(--e-mute)}
+html body .live-step{margin:2px 0 0;font-size:12px;color:#7ff0bd}
+html body .live-bar{height:12px;border-radius:8px;background:#2a3a4a;overflow:hidden;margin:12px 0 6px}
+html body .live-bar span{display:block;height:100%;background:linear-gradient(90deg,#1f7a74,#3ccf8e);border-right:3px solid #fff;transition:width .9s ease}
+html body .live-times{display:flex;justify-content:space-between;gap:10px;color:var(--e-mute)}
+html body .live-times b{color:var(--e-ink)}
+html body .live-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-top:12px}
+html body .live-kpis>div{background:#0f1a24;border:1px solid var(--e-line);border-radius:9px;padding:8px 10px;display:flex;flex-direction:column}
+html body .live-kpis b{font-size:17px;color:var(--e-ink)}
+html body .live-side h4{margin:0 0 6px;font-size:14px}
+html body .live-ln{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--e-line);font-size:13px}
+html body .live-ln i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+html body .live-side .cost-fil{margin-top:8px}
+@media (max-width:1100px){html body .live-grid{grid-template-columns:150px minmax(0,1fr)}html body .live-ring{width:150px;height:150px}html body .live-side{grid-column:1/-1}}
+/* 055: Costos · clic en una máquina de «El mes» la abre en grande */
+html body .cost-mach[data-cost-expand]{cursor:pointer}
+html body .cost-mach[data-cost-expand]:hover{border-color:var(--e-act)}
+html body .cost-mach.on{border-color:#e2187c;box-shadow:0 0 0 2px #e2187c44}
+html body .cost-month-split{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:18px;margin-top:14px;align-items:start}
+html body .cost-mach-col{display:flex;flex-direction:column;gap:10px}
+html body .cost-mach-col>.cost-card{padding:12px}
+html body .cost-mach-col>.cost-card :is(.cost-bar,.cost-legend,.cost-perhour,.cost-warn,.cost-share,.cost-compare-box),html body .cost-mach-col>.cost-mach p.small.muted{display:none}
+html body .cost-expand{border:1px solid #e2187c;padding:18px;position:sticky;top:12px}
+html body .cost-expand header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+html body .cost-expand h3{margin:0;font-size:22px}
+html body .x-bars{display:flex;align-items:flex-end;gap:10px;height:190px;margin:14px 0}
+html body .x-bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;min-width:0}
+html body .x-bar i{display:block;width:100%;background:linear-gradient(#e2187c,#e69c26);border-radius:5px 5px 0 0}
+html body .x-bar em{font-style:normal;font-size:11px;color:var(--e-mute);white-space:nowrap}
+html body .x-bar span{font-size:11px;color:var(--e-mute);white-space:nowrap}
+html body .x-table{width:100%;border-collapse:collapse;font-size:13px}
+html body .x-table :is(td,th){padding:7px 6px;border-bottom:1px solid var(--e-line);text-align:left}
+html body .x-table th{color:var(--e-mute);font-weight:600}
+@media (max-width:900px){html body .cost-month-split{grid-template-columns:1fr}}
+
+/* 055: Bobinas · inventario por categorías (tarjetas) y carretes (render aprobado) */
+html body .inv-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:10px}
+html body .inv-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:var(--e-card2);border:1px solid var(--e-line);border-radius:14px;padding:12px 12px 10px;color:var(--e-ink);cursor:pointer;min-height:0}
+html body .inv-tile:hover,html body .inv-tile:focus-visible{border-color:var(--e-act);box-shadow:0 0 0 2px #1f7a7455}
+html body .inv-n{font-size:34px;font-weight:800;line-height:1}
+html body .inv-name{font-size:15px;font-weight:700}
+html body .inv-sw{display:flex;align-items:center;margin-top:8px;min-height:20px}
+html body .inv-sw i{width:20px;height:20px;border-radius:50%;border:2px solid var(--e-card2);margin-left:-6px;box-shadow:0 0 0 1px #0005}
+html body .inv-sw i:first-child{margin-left:0}
+html body .inv-sw em{font-style:normal;font-size:12px;color:var(--e-mute);margin-left:6px}
+html body .inv-bar{display:block;width:100%;height:6px;border-radius:4px;background:#2a3a4a;margin-top:10px;overflow:hidden}
+html body .inv-bar i{display:block;height:100%;background:#3ccf8e}
+html body .inv-alert{position:absolute;top:10px;right:10px;background:#5a1d33;color:#ff9cc3;border-radius:20px;font-size:12px;font-weight:700;padding:2px 9px}
+html body .inv-new{position:absolute;top:10px;right:10px;background:#fde047;color:#111;border-radius:6px;font-size:11px;font-weight:700;padding:2px 7px}
+html body .inv-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0}
+html body .inv-leg-bar{display:inline-block;width:22px;height:6px;border-radius:3px;background:#3ccf8e;vertical-align:middle}
+html body .inv-leg-low{color:#ff9cc3}
+html body .inv-open{margin-top:10px;background:var(--e-card2);border:1px solid var(--e-act);border-radius:14px;padding:14px}
+html body .inv-open-head{display:flex;align-items:baseline;gap:10px}
+html body .inv-open-head h3{margin:0;font-size:18px}
+html body .inv-close{margin-left:auto;font-size:16px}
+html body .inv-spools{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:12px;margin:12px 0 4px}
+html body .inv-spool{display:flex;flex-direction:column;align-items:center;gap:4px;background:transparent;border:1px solid transparent;border-radius:12px;padding:6px 2px;color:var(--e-ink);cursor:pointer;min-height:0}
+html body .inv-spool:hover,html body .inv-spool:focus-visible{background:var(--e-soft);border-color:var(--e-line)}
+html body .inv-spool svg{width:78px;height:78px}
+html body .inv-spool small{font-size:12px;color:var(--e-mute)}
+html body .inv-spool.low small{color:#ff9cc3;font-weight:700}
+html body .inv-modal .spool-card{margin:0;border:0;box-shadow:none}
+/* 055: Bobinas · consumo plegable por máquina y por día */
+html body .led-mach{border:1px solid var(--e-line);border-radius:10px;margin-top:10px;overflow:hidden}
+html body .led-head{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:18px;align-items:center;width:100%;background:var(--e-card2);border:0;border-radius:0;padding:11px 14px;color:var(--e-ink);font-size:14px;text-align:left;cursor:pointer}
+html body .led-head:hover{background:var(--e-soft)}
+html body .led-name{font-weight:700}
+html body .led-count{color:var(--e-mute)}
+html body .led-count b{color:var(--e-ink)}
+html body .led-table{width:100%;border-collapse:collapse;font-size:13px}
+html body .led-table :is(td,th){padding:7px 12px;border-top:1px solid var(--e-line);text-align:left}
+html body .led-table th{color:var(--e-mute);font-weight:600;background:#121c26}
+html body .led-day td{background:#101922;padding:0}
+html body .led-day-btn{width:100%;text-align:left;background:transparent;border:0;border-radius:0;padding:7px 12px;color:var(--e-mute);font-weight:700;font-size:12px;cursor:pointer;min-height:0}
+html body .led-day-btn:hover{color:var(--e-ink)}
+html body .led-more{margin:8px 12px}
+html body .led-table td button.quiet{padding:3px 10px;min-height:0;font-size:12px;line-height:1.3}
+html body .led-table td{padding-top:5px;padding-bottom:5px}
+html body .live-side h4{text-transform:none;letter-spacing:0;color:var(--e-ink)}
+/* 056: contraste. La regla general de texto pequeño (gris claro) no debe aplicarse dentro de recuadros de color:
+   allí el texto hereda el color del recuadro (p. ej. «Manteniendo temperatura» sobre amarillo). */
+html body .thermal-reading small,html body .chip small,html body button.primary small,html body .tag small{color:inherit;opacity:.92}
+/* 056: «Laminar» dentro del visor (render A aprobado), en lugar del recuadro «Cama: …» */
+html body .lam .object-toolbar .viewer-slice{order:3;margin:0 auto;display:inline-flex;align-items:center;gap:10px;height:42px;padding:0 26px;border:0;border-radius:11px;background:var(--e-pink,#e2187c);color:#fff;font-weight:800;font-size:16px;box-shadow:0 6px 18px #e2187c55;white-space:nowrap;overflow:visible;flex:0 0 auto}
+html body .lam .object-toolbar .viewer-slice small{font-size:12px;font-weight:500;opacity:.92;color:#fff}
+html body .lam .object-toolbar .viewer-slice:hover:not(:disabled){filter:brightness(1.08)}
+html body .lam .object-toolbar .viewer-slice:disabled{background:#3a4552;color:#c3ccd6;box-shadow:none}
+html body .lam .object-toolbar .viewer-slice:disabled small{color:#c3ccd6}
+html body .lam .model-workspace>.object-toolbar:has(.viewer-slice){height:46px;overflow:visible}
+body.stage-full .lam .object-toolbar .viewer-slice{display:none}
+html body #job-actions:empty{display:none}
+/* 056: una sola tarjeta de resultado con un solo «Enviar a impresora» */
+html body .result-card{display:flex;flex-direction:column;gap:10px;background:var(--e-soft);border:1px solid var(--e-line);border-radius:12px;padding:12px}
+html body .result-card .result-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+html body .result-card .result-head h3{margin:0;font-size:15px;overflow:hidden;text-overflow:ellipsis}
+html body .result-card .rail-send{width:100%;padding:13px;font-size:16px;font-weight:800;border-radius:10px}
+html body .result-card .rail-send[data-busy]{background:#3a4552;color:#dbe3ea}
+html body .result-card .result-files{display:flex;flex-wrap:wrap;gap:8px}
+html body .result-card .result-files .btn{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid var(--e-line);border-radius:8px;background:var(--e-card2);color:var(--e-ink);text-decoration:none;font-weight:600;font-size:13px}
+html body .result-card .result-diag a{color:var(--e-mute)}
+/* 056: cuadro «Clonar…» (render B aprobado) */
+html body .clone-dlg h2{margin:0 0 2px;font-size:18px}
+html body .clone-step{display:flex;align-items:center;gap:10px;margin:12px 0}
+html body .clone-step button{width:44px;height:44px;border-radius:10px;font-size:22px;padding:0}
+html body .clone-step input{width:90px;height:44px;text-align:center;font-size:24px;font-weight:800}
+html body .clone-mini{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0}
+html body .clone-mini i{width:40px;height:40px;border-radius:6px;background:linear-gradient(#e5e7eb,#9ca3af)}
+html body .clone-mini b{align-self:center;color:var(--e-mute)}
+/* 056: Costos — el trabajo abierto resalta y se distingue del resto (render E aprobado) */
+html body .hist-table.has-open .hist-row:not(.open) td{opacity:.55}
+html body .hist-table.has-open .hist-row:not(.open):hover td{opacity:.85}
+html body .hist-row.open td{background:#123a37;border-top:2px solid #3ccf8e;border-bottom:0;font-weight:700;color:var(--e-ink)}
+html body .hist-row.open td:first-child{box-shadow:inset 4px 0 0 #3ccf8e}
+html body .hist-det>td{background:transparent!important;padding:0 0 14px!important;border:0!important}
+html body .hist-det-in{position:relative;background:#132a30;border:2px solid #3ccf8e;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 14px 30px #0009}
+html body .hist-det-in h4{color:#7ff0bd}
+html body .hist-close{position:absolute;top:10px;right:12px;padding:5px 12px;font-size:12px;border-radius:8px}
+html body .link-btn{background:none;border:0;padding:0;color:#fbbf24;text-decoration:underline;cursor:pointer;font:inherit}
+/* 056: Bobinas — «Precios de las bobinas» (render C aprobado) */
+html body .spool-prices{margin-top:16px;border-color:#2f6f6a}
+html body .price-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+html body .price-head h2{margin:0}
+html body .badge-warn{background:#3b2a0c;color:#fbbf24;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+html body .price-ok{color:#7ff0bd;font-size:12px}
+html body .price-kpis{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+html body .price-kpis>div{background:var(--e-card2);border:1px solid var(--e-line);border-radius:10px;padding:10px 14px}
+html body .price-kpis b{display:block;font-size:20px}
+html body .price-table{width:100%;border-collapse:collapse}
+html body .price-table th{text-align:left;color:var(--e-mute);font-weight:600;font-size:12.5px;padding:8px}
+html body .price-table td{padding:8px;border-top:1px solid var(--e-line)}
+html body .price-table .price-cat td{background:var(--e-soft);font-weight:700}
+html body .price-in{display:inline-flex;align-items:center;background:#101a24;border:1px solid var(--e-line);border-radius:8px;overflow:hidden;margin:0}
+html body .price-in span{padding:7px 8px;color:var(--e-mute);background:#16212c}
+html body .price-in input{width:100px;background:transparent;border:0;color:var(--e-ink);padding:7px;font-size:14px;font-weight:700;min-height:0}
+html body .price-table tr.miss .price-in{border-color:#e69c26;box-shadow:0 0 0 2px #e69c2633}
+html body .price-in input.bad{color:#fca5a5}
+html body .inv-noprice{background:#3b2a0c;color:#fbbf24;border:1px solid #6b4d12;border-radius:8px;padding:3px 10px;font-size:12px;font-weight:700}
+/* 056 punto 11: contraste (revisión automática tests/e2e/contraste_056.py, mínimo WCAG AA 4,5:1).
+   El rosa de los botones con texto blanco quedaba en 4,2–4,4:1; este tono, apenas más oscuro, da 4,9:1. */
+html body:not(.light) button.primary:not(:disabled){background:#d6157a;border-color:#d6157a}
+html body:not(.light) button.primary:not(:disabled):hover{background:#c41270;border-color:#c41270}
+html body .lam .object-toolbar .viewer-slice:not(:disabled){background:#d6157a}
+html body .lam .object-toolbar .viewer-slice small,html body .thermal-reading small,html body .chip small,html body button.primary small{opacity:1}
+html body .rail-full-strong{background:linear-gradient(135deg,#d6157a,#c41270)!important}
+html body.stage-full .lam .viewport-rail>.view-full{background:#d6157a!important}
+html body .lam .stage>.camera-bar .camera-reset,html body .camera-bar .camera-reset{color:#7fe0d4}
+html body .price-table .dot{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:8px;border:1px solid #ffffff55;vertical-align:-2px}
+html body .result-card .result-files>*{flex:1 1 auto;justify-content:center;white-space:nowrap}
+/* 057: menú de slot con la muestra del color (sin códigos #), mezcla de colores (renders F, G, H) y cambio de filamento en grupo. */
+html body select.slot-native{position:absolute!important;opacity:0!important;pointer-events:none!important;width:1px!important;min-width:0!important;max-width:1px!important;height:1px!important;padding:0!important;border:0!important}
+html body .slot-pick{display:inline-flex;align-items:center;gap:7px;min-width:120px;max-width:175px;height:32px;padding:0 9px;background:var(--e-soft,#101a24);border:1px solid var(--e-line,#46596d);border-radius:8px;color:var(--e-ink,#f1f5f9);font-size:12.5px;font-weight:600;cursor:pointer}
+html body .slot-pick span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+html body .slot-pick .swatch,html body .slot-menu .swatch{width:16px;height:16px;flex:none;border-radius:50%;border:1px solid #ffffff66;display:inline-block}
+html body .slot-pick:focus-visible{outline:2px solid #7fe0d4}
+html body .slot-menu{position:fixed;z-index:9999;min-width:240px;max-width:360px;overflow:auto;background:#0f1822;border:1px solid #7fe0d4;border-radius:10px;padding:6px;box-shadow:0 12px 30px #000a}
+html body .slot-menu .slot-g{font-size:11.5px;color:#b9c7d4;padding:6px 8px 3px}
+html body .slot-menu .slot-opt{display:flex;width:100%;gap:8px;align-items:center;padding:6px 8px;border:0;border-radius:6px;background:transparent;color:#f1f5f9;font-size:12.5px;text-align:left;cursor:pointer}
+html body .slot-menu .slot-opt:hover:not(:disabled),html body .slot-menu .slot-opt.on{background:#1f7a7433;outline:1px solid #1f7a74}
+html body .slot-menu .slot-opt:disabled{opacity:.5;cursor:not-allowed}
+html body .mix-box{margin-top:14px;border:2px solid #7fe0d4;border-radius:14px;padding:10px;background:#12202b}
+html body .mix-box.purge{border-color:#a1741f}
+html body .mix-head{display:flex;align-items:center;gap:8px}html body .mix-head h3{flex:1;margin:0;font-size:15px}
+html body .mix-add{background:var(--e-act,#1f7a74);color:#fff;border:0;border-radius:8px;padding:7px 11px;font-weight:700;font-size:13px;white-space:nowrap}
+html body .mix-engine{display:inline-block;margin:6px 0 4px;font-size:11.5px;background:#102a20;border:1px solid #2c7a4a;color:#b7f5d6;border-radius:999px;padding:3px 9px}
+html body .mix-engine.purge{background:#2e2410;border-color:#a1741f;color:#fde68a;margin:0}
+html body .mix-muted{color:#b9c7d4;font-size:12px;margin:4px 0}
+html body .mix-warn{border:1px solid #a1741f;background:#2e2410;color:#fde68a;border-radius:10px;padding:9px 11px;font-size:12.5px;margin:8px 0}
+html body .mix-allow{display:flex;gap:8px;align-items:flex-start;margin:8px 0 2px;font-size:13px}
+html body .mix-row{display:grid;grid-template-columns:30px 40px 1fr 26px;gap:8px;align-items:center;padding:7px 2px;border-bottom:1px solid #2a3949}
+html body .mix-sw{width:28px;height:28px;border-radius:7px;border:1px solid #ffffff40}
+html body .mix-n{font-weight:800}html body .mix-parts small{display:block;color:#b9c7d4;font-size:11.5px}
+html body .mix-chip{display:inline-block;background:#101a24;border:1px solid #46596d;border-radius:999px;padding:1px 8px;font-size:12px;margin:2px 4px 0 0;white-space:nowrap}
+html body .mix-chip .dot{width:10px;height:10px;margin-right:4px;border-radius:50%;display:inline-block;border:1px solid #ffffff55;vertical-align:-1px}
+html body .mix-edit{background:transparent;border:0;color:#f1f5f9;font-size:18px;cursor:pointer}
+html body .mix-more{text-align:center;padding-top:6px}
+html body .mixdlg{width:min(720px,92vw)}html body .mixdlg-grid{display:grid;grid-template-columns:200px 1fr;gap:22px;margin-top:14px}
+html body .mixdlg-prev{border-radius:12px;overflow:hidden;border:1px solid #46596d}html body .mixdlg-prev i{display:block;height:9px}
+html body .mixdlg-big{height:120px}
+html body .mixdlg-comp{display:grid;grid-template-columns:150px 18px 1fr 54px 26px;gap:8px;align-items:center;margin:10px 0}
+html body .mixdlg-comp .swatch{width:16px;height:16px;border-radius:50%;border:1px solid #ffffff66}
+html body .mixdlg-pct{background:#101a24;border:1px solid #46596d;border-radius:8px;padding:5px;text-align:center;font-weight:700}
+html body .mixdlg-mode{margin-top:16px}html body .mixdlg-mode .seg{display:flex;background:#101a24;border-radius:9px;padding:3px;margin-top:6px}
+html body .mixdlg-mode .seg button{flex:1;border:0;background:transparent;color:#b9c7d4;padding:8px;border-radius:7px;font-size:13px}
+html body .mixdlg-mode .seg button.on{background:#223142;color:#f1f5f9}
+html body .mixdlg-foot{display:flex;gap:10px;margin-top:20px;align-items:center}
+html body .many-dlg{width:min(520px,92vw)}html body .many-grid{display:grid;gap:6px;margin:12px 0;max-height:55vh;overflow:auto}
+html body .many-slot{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;text-align:left}
+html body .many-slot .swatch.big{width:22px;height:22px;border-radius:50%}html body .many-slot.on{outline:2px solid #7fe0d4}
+html body .many-foot{display:flex;justify-content:flex-end}
+/* 057: el editor de mezcla usa el ancho del render G y nada se sale del cuadro. */
+html body dialog#modal:has(.mixdlg){width:min(780px,94vw)}
+.mixdlg{width:auto;max-width:100%}
+.mixdlg-grid>*{min-width:0}
+.mixdlg-comp{grid-template-columns:minmax(0,150px) 18px minmax(0,1fr) 58px 26px}
+.mixdlg-comp select,.mixdlg-comp input[type=range]{width:100%!important;min-width:0!important;max-width:none!important}
+.mixdlg-mode .seg button{min-width:0;white-space:normal}
+.mixdlg-foot{flex-wrap:wrap}
+/* 057: cabecera de la mezcla sin partir el título palabra por palabra (render H). */
+.mix-head{flex-wrap:wrap}
+.mix-head h3{flex:1 1 auto;min-width:150px}
+.mix-engine.purge{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 058: cama vacía al abrir el programa (render L). */
+.stage.empty-bed #stage-empty{top:auto;bottom:34px;height:auto;background:none;pointer-events:none}
+.stage.empty-bed #stage-empty b{display:none}
+.empty-bed-chip{position:absolute;top:14px;left:14px;z-index:3;background:#14232f;border:1px solid #46596d;border-radius:9px;padding:7px 12px;font-size:13px;color:#e6edf3}
+.stage:not(.empty-bed) .empty-bed-chip{display:none}
+.stage.empty-bed .stage-hint{display:none}
+/* 058 (render M aprobado): Bobinas como inventario: resumen, pestañas, grupos plegables y tarjetas con carrete. */
+.sp-title-row{align-items:center}
+.sp-kpis{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:12px;margin:4px 0 14px}
+.sp-kpi{display:flex;flex-direction:column;justify-content:center;text-align:left;background:linear-gradient(160deg,#1c2a38,#141d27);border:1px solid #33475b;border-radius:14px;padding:14px 16px;box-shadow:0 8px 22px #0006,inset 0 1px 0 #ffffff10;color:#e6edf3;min-height:84px;font:inherit}
+button.sp-kpi{cursor:pointer}button.sp-kpi:hover{border-color:#7fe0d4}
+.sp-kpi b{font-size:26px;letter-spacing:-.5px;line-height:1.15}.sp-kpi>span,.sp-kpi div>span{color:#9fb0c3;font-size:12.5px}
+.sp-kpi.warn{border-color:#a1741f}.sp-kpi.warn b{color:#fde68a}
+.sp-kpi.big{flex-direction:row;align-items:center;gap:16px}.sp-kpi.big div{display:flex;flex-direction:column;flex:1;min-width:0}
+.sp-colorbar{display:flex;height:9px;border-radius:9px;background:#0d151d;overflow:hidden;margin-top:8px}.sp-colorbar i{display:block;height:100%;min-width:3px}
+.sp-tabs{display:flex;gap:4px;background:#101a24;border:1px solid #2a3949;border-radius:12px;padding:4px;width:max-content;max-width:100%;flex-wrap:wrap;margin-bottom:14px}
+.sp-tabs button{background:none;border:0;padding:9px 18px;border-radius:9px;color:#9fb0c3;font-weight:600;font:inherit;font-weight:600;cursor:pointer}
+.sp-tabs button.on{background:#1f2c3a;color:#fff;box-shadow:0 2px 8px #0005}
+.sp-tabs em{font-style:normal;font-size:11px;background:#0d151d;border-radius:99px;padding:1px 7px;margin-left:4px;color:#9fb0c3}
+.sp-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.sp-search{display:flex;align-items:center;gap:8px;flex:0 1 340px;background:#0d151d;border:1px solid #33475b;border-radius:9px;padding:0 12px;color:#9fb0c3}
+.sp-search input{flex:1;background:none;border:0;color:#e6edf3;padding:9px 0;outline:none;min-width:0}
+.sp-search:focus-within{border-color:#7fe0d4}
+.sp-chip{border:1px solid #33475b;border-radius:99px;padding:6px 12px;font-size:12.5px;background:#141f2a;color:#e6edf3;cursor:pointer;font:inherit;font-size:12.5px}
+.sp-chip.on{background:#1f7a7433;border-color:#7fe0d4;color:#d5fbf5}
+.sp-by{margin-left:auto;display:flex;gap:6px;align-items:center;color:#9fb0c3;font-size:12.5px}
+.sp-twins{display:flex;gap:14px;align-items:center;background:linear-gradient(90deg,#2b2413,#1a1d1d);border:1px solid #a1741f;border-radius:12px;padding:10px 14px;margin-bottom:14px}
+.sp-twins>div{flex:1;display:flex;flex-direction:column;gap:2px}.sp-twins b{color:#fde68a}.sp-twins small{color:#c9d4df}
+.sp-twins-rings{display:flex}.sp-twins-rings svg{margin-left:-10px}.sp-twins-rings svg:first-child{margin-left:0}
+.sp-group{background:#172230;border:1px solid #33475b;border-radius:14px;margin-bottom:10px;box-shadow:0 6px 18px #0005}
+.sp-ghead-row{display:flex;align-items:center;gap:10px;border-radius:14px;background:linear-gradient(180deg,#1e2c3a,#18232f);padding-right:12px;flex-wrap:wrap}
+.sp-ghead{display:flex;align-items:center;gap:12px;width:100%;padding:12px 16px;background:linear-gradient(180deg,#1e2c3a,#18232f);border:0;border-radius:14px;color:#e6edf3;font:inherit;text-align:left;cursor:pointer}
+.sp-ghead-row .sp-ghead{width:auto;flex:1;background:none}
+.sp-group.open>.sp-ghead,.sp-group.open>.sp-ghead-row{border-radius:14px 14px 0 0}
+.sp-ghead b{font-size:15.5px}.sp-caret{font-style:normal;width:14px;color:#9fb0c3}
+.sp-gsum{color:#9fb0c3;font-size:12.5px}.sp-badge{margin-left:auto;font-size:11px;border-radius:99px;padding:2px 9px;border:1px solid #a1741f;color:#fde68a;background:#2e2410}
+.sp-sw{display:flex;margin-left:4px}.sp-sw i{width:16px;height:16px;border-radius:50%;margin-left:-5px;border:2px solid #1b2733}.sp-sw i:first-child{margin-left:0}.sp-sw em{font-style:normal;font-size:11px;color:#9fb0c3;margin-left:4px}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;padding:14px 16px 16px}
+.sp-card{position:relative;background:#121b25;border:1px solid #2c3d4f;border-radius:13px;transition:border-color .15s}
+.sp-card:hover{border-color:#4f6a85}.sp-card.low{border-color:#a1741f}.sp-card.on{box-shadow:inset 3px 0 0 #3ccf8e}
+.sp-main{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:center;width:100%;padding:12px;background:none;border:0;color:#e6edf3;font:inherit;text-align:left;cursor:pointer;border-radius:13px}
+.sp-body{display:flex;flex-direction:column;gap:1px;min-width:0}.sp-title{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:18px}
+.sp-body small{font-size:11.5px;color:#9fb0c3}.sp-g{font-size:12px;color:#9fb0c3}.sp-g b{font-size:20px;color:#fff;letter-spacing:-.4px}
+.sp-pill{align-self:flex-start;font-size:10.5px;border-radius:99px;padding:1px 8px;background:#0d151d;border:1px solid #33475b;color:#9fb0c3;margin-top:3px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sp-pill.green{border-color:#2c7a4a;color:#b7f5d6;background:#102a20}.sp-pill.warn,.sp-pill.pink{border-color:#a1741f;color:#fde68a;background:#2e2410}
+.sp-more{position:absolute;right:6px;top:6px;background:none;border:0;color:#9fb0c3;font-weight:900;font-size:16px;line-height:1;padding:4px 7px;border-radius:7px;cursor:pointer}
+.sp-more:hover,.sp-more:focus-visible{background:#22303f;color:#fff}
+.sp-menu{position:fixed;z-index:60;background:#0f1822;border:1px solid #7fe0d4;border-radius:10px;padding:5px;min-width:210px;box-shadow:0 14px 34px #000a;display:flex;flex-direction:column}
+.sp-menu button{background:none;border:0;color:#e6edf3;text-align:left;padding:8px 10px;border-radius:6px;font:inherit;font-size:13px;cursor:pointer}
+.sp-menu button:hover,.sp-menu button:focus-visible{background:#1f7a7433;outline:none}.sp-menu hr{border:0;border-top:1px solid #2a3949;margin:4px 0;width:100%}.sp-menu .danger{color:#fca5a5}
+.sp-cell{display:inline-flex;align-items:center;gap:8px}.sp-cell small{color:#9fb0c3}
+.sp-same{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp-same label{display:flex;gap:8px;align-items:center;color:#9fb0c3;font-size:12.5px}
+.sp-pgroup .price-table,.spool-ledger .led-table{margin:0;width:100%}
+.sp-moreall{margin:6px 14px 10px;font-size:12.5px}
+.spool-prices>.price-head{margin:4px 0 10px}.spool-ledger>h2{margin:4px 0 4px}
+.merge-form .mg-row{display:grid;grid-template-columns:22px 40px 1fr auto;gap:10px;align-items:center;padding:9px 10px;border:1px solid #2c3d4f;border-radius:10px;margin-top:8px;background:#121b25;cursor:pointer}
+.merge-form .mg-row.keep{border-color:#7fe0d4;background:#1f7a7422}.merge-form .mg-row b{display:block;font-size:13.5px}.merge-form .mg-row small{color:#9fb0c3;font-size:12px}
+.mg-join{display:flex;gap:6px;align-items:center;font-size:12.5px}
+.mg-left{display:flex;flex-direction:column;gap:4px;margin-top:12px;font-size:13px}
+.mg-sum{background:#0d151d;border-radius:10px;padding:10px 12px;margin-top:12px;font-size:13px;color:#c9d4df}
+.del-head{display:flex;gap:12px;align-items:center;margin:8px 0}.del-head div{display:flex;flex-direction:column}.del-head small{color:#9fb0c3}
+.del-tip{color:#fde68a}
+.danger-solid{background:#b91c1c!important;color:#fff!important;border-color:#b91c1c!important}
+@media (max-width:1100px){.sp-kpis{grid-template-columns:repeat(2,1fr)}.sp-kpi.big{grid-column:1/-1}.sp-by{margin-left:0}}
+.sp-search input,.sp-search input:focus{border:0!important;box-shadow:none!important;background:none!important;padding-left:0}
+.led-head.sp-ghead{display:flex;grid-template-columns:none;gap:12px;padding:12px 16px;background:linear-gradient(180deg,#1e2c3a,#18232f);border-radius:14px}
+.led-mach.sp-group{overflow:visible;margin-top:10px}.led-mach.sp-group.open>.led-head{border-radius:14px 14px 0 0}
+.led-head.sp-ghead .led-name{font-size:15.5px}
+/* 058 (render I): «Es otra bobina…» dentro de la pregunta. */
+.spool-question.q-wide-open{width:min(600px,calc(100vw - 32px));max-height:calc(100vh - 48px);overflow:auto}
+.spool-question .q-other{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin-top:12px;padding-top:12px;border-top:1px solid #2a3949}
+.spool-question .q-other[hidden]{display:none}
+.spool-question .q-other label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:#c9d4df}
+.spool-question .q-other input,.spool-question .q-other select{width:100%;margin:0}
+.spool-question .q-other input[type=color]{height:36px;padding:2px}
+.spool-question .q-wide{grid-column:1/-1}.spool-question .q-note{color:#b7f5d6;margin:0}
+/* 058 (render J): «Añadir…» con submenú de formas, como Orca. Se abre al pasar el ratón o con un clic. */
+.ctx-menu .ctx-group-title{padding:4px 10px 3px;font-size:11px;color:#8fa6b1;white-space:nowrap}
+.ctx-menu .ctx-fly{position:relative}
+.ctx-menu .ctx-fly-btn i,.ctx-menu [data-ctx="height-range"] i{font-style:normal;width:16px;display:inline-block;text-align:center;color:#7fe0d4;margin-right:6px}
+.ctx-menu .ctx-fly-btn span{flex:1}.ctx-menu .ctx-fly-btn b{color:#8fa6b1;font-weight:400}
+.ctx-menu .ctx-flyout{display:none;position:absolute;left:calc(100% + 2px);top:-6px;min-width:190px;padding:6px;background:#141e28fa;border:1px solid #3d5a66;border-radius:10px;box-shadow:0 14px 40px #000a;z-index:2}
+.ctx-menu .ctx-fly:hover>.ctx-flyout,.ctx-menu .ctx-fly.open>.ctx-flyout,.ctx-menu .ctx-fly:focus-within>.ctx-flyout{display:block}
+.ctx-menu .ctx-fly:hover>.ctx-fly-btn,.ctx-menu .ctx-fly.open>.ctx-fly-btn{background:#1f5246}
+.ctx-menu.flip .ctx-flyout{left:auto;right:calc(100% + 2px)}
+/* 058 (render K): ajustes de la parte añadida y del rango de altura. */
+.added-panel{position:absolute;right:14px;top:62px;z-index:6;width:min(330px,calc(100% - 28px));max-height:calc(100% - 80px);overflow:auto;background:#141e28f5;border:1px solid #3d5a66;border-radius:12px;padding:12px 14px;box-shadow:0 14px 40px #0009;font-size:12.5px;color:#e6edf3}
+.added-panel header{display:flex;align-items:center;gap:8px;margin-bottom:8px}.added-panel header i{font-style:normal;color:#7fe0d4;font-size:16px}
+.added-panel header b{font-size:14px}.added-panel header small{color:#9fb0c3;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.added-panel .ap-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin:8px 0}
+.added-panel .ap-size{grid-template-columns:auto 1fr 1fr 1fr;align-items:end}.added-panel .ap-label{align-self:center;color:#9fb0c3}
+.added-panel label{display:flex;flex-direction:column;gap:3px;color:#c9d4df}
+.added-panel .ap-in{display:flex;align-items:center;gap:4px}.added-panel .ap-in input{width:100%;min-width:0}.added-panel .ap-in em{font-style:normal;color:#8fa6b1;font-size:11px}
+.added-panel input,.added-panel select{padding:5px 7px;font-size:12.5px}
+.added-panel fieldset{border:1px solid #2f4651;border-radius:9px;padding:6px 10px 8px;margin:0 0 8px}.added-panel legend{color:#9fb0c3;padding:0 4px}
+.added-panel .ap-del{font-size:12px;padding:3px 8px}.added-panel .buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.added-panel .danger{color:#fca5a5}
+.object-tree [data-tree-part*="+a"] i{color:#7fe0d4}
+.added-panel>header{background:none;border:0;padding:0;min-height:0;position:static;box-shadow:none}

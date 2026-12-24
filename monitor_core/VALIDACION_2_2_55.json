@@ -1,0 +1,87 @@
+{
+  "version": "2.2.55",
+  "base": "2.2.54",
+  "tests": [
+    {
+      "test": "file_origin_55",
+      "passed": true,
+      "output": "PASS55: actual optimized Mazapan49 file; captured startup poll values/spacing; file starts0 including16.85s prefix; no first-layer prefill; local2->1 mapping; native input immutable; prefix1:1; pause/stale/reconnect/elapsed reset/new job/late join/AD5X guards; original parsed model exact. Physical timing remains estimated."
+    },
+    {
+      "test": "native_counter_validation_54",
+      "passed": true,
+      "output": "PASS54: exact captured49->27->2->4->2 values validated; false initial counters and isolated4 do not move confirmed layer or reset clock; normal consecutive progress immediate; confirmed jumps accepted; raw data immutable; stale/count/elapsed safeguards; compressed integration remains tracking. Actual mazapan geometry/continuous physical timing not provided."
+    },
+    {
+      "test": "preparation_start_53",
+      "passed": true,
+      "output": "PASS53: controlled preparation sequence reproduces52 premature start then regression wait;53 starts on positive native print time even layer2 after higher prep counter; layer0/elapsed0 latch; late-join/short-layer/rollback guards; no mid-print zero-counter replay. Exact physical intermediate trace unavailable."
+    },
+    {
+      "test": "short_layer_continuity_52",
+      "passed": true,
+      "output": "PASS52: real lavadero102 geometry; controlled skipped-poll trace reproduces51 repeated waits and52 keeps current-layer playback; real layer41-45 ranges at controlled4.6s duration complete and train; partial/skipped layers never train; generic clock unchanged; bounded reset reasons. Physical timing trace not available."
+    },
+    {
+      "test": "single_tool_assignment_51",
+      "passed": true,
+      "output": "PASS51: real lavadero T2 and102 layers; two fresh corroborated polls map to physicalT4/grey; repeated/stale/contradictory/multitool data rejected; same XY/timing/parser/geometry; one activeT4 + parkedT1/T2/T3; correct completed/current color; diagnostic export includes mapping."
+    },
+    {
+      "test": "monotonic_start_50",
+      "passed": true,
+      "output": "PASS50: reproduces49 repeated wait using corrected-time jitter; fresh layer boundary starts Creator animation; monotonic movement unaffected by offset updates; pause/stale gates preserved; AD5X/default clock identical. Reading3/273 is real; jitter/preceding trace/model geometry are controlled."
+    },
+    {
+      "test": "tool_pattern_pacing_49",
+      "passed": true,
+      "output": "{\"pass\":true,\"layers\":50,\"changes\":22,\"controlledReplay\":true,\"oldEightSecondFreezes\":7,\"oldTruncatedLayers\":7,\"newTrainedLayers\":15,\"physicalTimingVerified\":false}"
+    },
+    {
+      "test": "join_running_46",
+      "passed": true,
+      "output": "PASS46: late start/load hides unknown partial layer; fresh observed boundary starts correct current tool change; normal preparation-to-first-layer; stale/reconnect/new job/reset invalidate;52 forward skip follows current layer; pause/resume; layer count guard; completed geometry only; AD5X unaffected."
+    },
+    {
+      "test": "active_head_45",
+      "passed": true,
+      "output": "PASS45: reproduces44 overlay with stale/default T1; fixes pickup/return/purge/extrusion for all4 tools; one active glyph +3 parked, correct color/label, repeated frames; entire parser output/timing unchanged; AD5X/native telemetry untouched."
+    },
+    {
+      "test": "pickup_pause_44",
+      "passed": true,
+      "output": "PASS44: stationary pickup exactly2s per true Creator change; T0-T3; duration grows2s/change; explicit immediate G4 reused; later purge wait preserved; fixed clock .25/1/3 rates; measured-pose hold; no geometry/scene/AD5X changes."
+    },
+    {
+      "test": "layer_playback_40",
+      "passed": true,
+      "output": "PASS: native ETA pacing, measured consecutive layers, no training partial layers, per-printer/job state, pause/resume, clock reset, skipped/regressing layers, stale freeze, unchanged geometry."
+    }
+  ],
+  "baseline": "Funciones aprobadas de base 2.2.28: verificadas",
+  "realGcode": {
+    "bytes": 2301096,
+    "sha256": "0db26b049c233bea89e92165ef5f9778e8ad63be212ce4ea552faab4276166a6",
+    "layers": 49,
+    "preludeEnd": 16.853686793115088,
+    "firstLayerEnd": 81.20705797517267
+  },
+  "preserved": [
+    "models.js whole file and all original54 clock/anchor/validator bodies exact",
+    "all functional Python/backend exact; only release_info version changed",
+    "native readings never mutated; AD5X unchanged"
+  ],
+  "testHarnessChanges": [
+    "49 VM imports new helper only",
+    "53 integration expects file origin1s/count1 instead of old second-layer start10s; direct anchor assertions unchanged",
+    "54 integration now runs prefix while initial counters uncertain; pure validator assertions unchanged"
+  ],
+  "limitations": [
+    "Physical startup/XY synchronization not verified; timing remains estimated",
+    "Elapsed positive transition is the observed start signal; unreported thermal waits/extrusion-only commands cannot be measured from the supplied native readings",
+    "Native first1/2 animation offset is local per observed job, not a firmware correction",
+    "Capped-counter final continuation is estimated from remaining-time threshold; not confirmed physical layer detection",
+    "Windows installer not executed here"
+  ],
+  "backendTests": "146 passed on49; functional backend unchanged; not rerun on55"
+}

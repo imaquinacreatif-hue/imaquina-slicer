@@ -1,0 +1,27 @@
+{
+  "approval": "Usuario aprueba G-code 2.2.16 el 11 de octubre de 2026: no modificar en futuras entregas sin autorizaci\u00f3n expl\u00edcita",
+  "files": {
+    "panel.js": "ebbc1c2bb26b4a1ad214db57248140a58c8ef2c821a85c2698fe231ae355b0c1",
+    "models.js": "7bac5090a38a59cdb632924a399aab3a2bc65e73c5d838cae98f8aac877fc388",
+    "parse_worker.js": "0a8a6bd2a0f0cd971cacb967066e3822aa8b62d73fb8831f95c945a489f06c61",
+    "auto_gcode.py": "647e6a4689578adb22b6f2e0cb8364ec17d45a71bc96165fe7112a0ceaae6e31",
+    "creator_gcode.py": "0f9745ab2b3fd54f8cba96514fe680b9c178e3be7e6e267a0176023ce74487a1",
+    "slicer_cache.py": "a660c5e730dc18ba38092eb8afb973d2d59c923f31714a7f803c6576d225119a",
+    "slicer_capture.py": "8412ec879852426a79f49f58efa7096a48baa53d15ca58f4c22933f4bcc158cb",
+    "layer_geometry.py": "32d5c5d2477895ad3b5b26d8ac3abcced7c351e5d599bed3dab39df06f3dd2da"
+  },
+  "functions": {
+    "bridge.py": {
+      "valid_gcode": "ecc9083dedd091f96384185db88da1b68af62bd06c78e63815973346666cca12",
+      "save_gcode": "c3cf5df7de1c88cfb508ba43e75424812f2449ba3486572cd63698a283296bd5",
+      "fetch_job_gcode": "e67edfab18888c000a71121c1d5d2c6b4c189a14e1a3203ead4c09e78bef4c49",
+      "control": "9f03dc1ada1b0b258953c37a085362357b91de5b0c10da12d231461bcc2a26e0"
+    },
+    "creator_support.py": {
+      "read_progress": "bab2b26d978612252d527cf0ad71189cf0383fcc815a3ad66496db280644ebd7"
+    },
+    "layer_audit.py": {
+      "describe": "c16639247199db1540bba7ed404a5f619716240c843171a4919ad104949b2bef"
+    }
+  }
+}

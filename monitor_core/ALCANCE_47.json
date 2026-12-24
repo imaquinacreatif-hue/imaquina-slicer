@@ -1,0 +1,25 @@
+{
+  "auto_gcode.py": {
+    "changed": [
+      "acquire"
+    ],
+    "added": []
+  },
+  "flashstudio_relay.py": {
+    "changed": [
+      "capture",
+      "match"
+    ],
+    "added": []
+  },
+  "lan_reception.py": {
+    "changed": [
+      "consume",
+      "acquire",
+      "worker"
+    ],
+    "added": [
+      "restart_required"
+    ]
+  }
+}

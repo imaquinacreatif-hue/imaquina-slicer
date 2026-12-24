@@ -1,0 +1,15 @@
+Imaquina Print 2.2.32 — alcance verificado
+
+Base funcional: 2.2.28; conserva las correcciones autorizadas de 2.2.31a.
+
+Cambios de esta entrega:
+- Lee también la miniatura actual /getThum publicada por la Creator, para identificar la copia del G-code ya capturada por Flash Studio. Mantiene la comprobación de modelo, placa, capas y recorrido único. Exporta evidencia limitada de las miniaturas si la identificación falla.
+- Descarta confirmaciones de comparación de capas cuando se pierde la referencia de cama. Exige imágenes distintas y dos registros consecutivos estables antes de evaluar una anomalía.
+- Identificación del programa y del instalador: 2.2.32. Conserva los registros de las impresoras.
+
+Validación y límites:
+El archivo 3MF enviado contiene exactamente el G-code cargado manualmente: 64 capas y 4.240.853 bytes. Una prueba HTTP local con su miniatura real identifica ese recorrido y rechaza modelo, placa, capas o recorridos incompatibles. Esto no verifica la respuesta física de /getThum en la impresora.
+No se cambia el visualizador, la animación ni el cálculo de trayectorias del G-code. No se cambia el detector de espagueti, las exclusiones manuales, los avisos ni el streaming de cámara respecto de 2.2.31a. La protección previa a compilación comprueba los archivos conservados.
+La corrección de referencia inválida no resuelve por sí sola todos los falsos positivos del cabezal móvil o de la pieza. La calibración concreta y su imagen de referencia no están incluidas en el diagnóstico recibido.
+La velocidad real sigue pendiente: currentPrintSpeed reporta cero durante la impresión. No se sustituye por el porcentaje de velocidad ni por una estimación del G-code.
+El EXE abre el instalador gráfico y compila en Windows; no se ha ejecutado aquí en Windows ni se ha realizado una impresión física. No se garantiza que los doce puntos estén resueltos en hardware.

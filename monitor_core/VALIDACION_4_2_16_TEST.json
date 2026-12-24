@@ -1,0 +1,379 @@
+{
+  "version": "4.2.16-test",
+  "base": "4.2.15-test",
+  "passed": true,
+  "scope": {
+    "base": "4.2.15-test",
+    "changed": [
+      "release_info.py",
+      "setup_worker.ps1",
+      "AGENTS.md",
+      "dashboard.js",
+      "offline_manifest.json",
+      "creator_inspection.js",
+      "FUNCIONES_APROBADAS_BASE_28.json",
+      "translations.json",
+      "fleet_protocol_manifest.json",
+      "setup_windows.ps1",
+      "layer_camera.py",
+      "protocol_reference/dashboard.js",
+      "protocol_reference/creator_inspection.js",
+      "protocol_reference/translations.json"
+    ],
+    "unchanged": 1352,
+    "allHistoricalTestsPreserved": true,
+    "offlineComponentsVerified": 67,
+    "protectedFunctionsPreserved": true
+  },
+  "tests": [
+    {
+      "command": [
+        "python3",
+        "verify_baseline.py"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "Funciones aprobadas de base 2.2.28: verificadas\n"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "models.js"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "creator_inspection.js"
+      ],
+      "passed": true,
+      "seconds": 0.18,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "gcode_timing.js"
+      ],
+      "passed": true,
+      "seconds": 0.1,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_recovery4214.cjs"
+      ],
+      "passed": true,
+      "seconds": 46.66,
+      "output": "{\"passed\":true,\"actualFileLayers\":395,\"exactReportedPhaseBlockReproduced\":true,\"uniqueReportedPointMatch\":52.00766197266873,\"controlledFutureSamples\":4,\"oldRemainsBlocked\":true,\"newRecoversThroughTwoOrderedReferences\":true,\"guardsPreserved\":true,\"healthyDisplayNotReset\":true,\"physicalSynchronizationVerified\":false}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_calibration_guide_3214.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.11,
+      "output": "calibration preflight, seven steps, honest disabled reasons, review dialog and unchanged payload passed\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_stale4213.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.32,
+      "output": "PASS: actual prior fallback reproduces197/197; missing-reading stays4/197 at last display time,100 calls no clock mutation, new job starts empty, manual preview retained.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_reference_visual4213.cjs"
+      ],
+      "passed": true,
+      "seconds": 5.34,
+      "output": "{\"passed\":true,\"parserGeometryClockAndPoseUnchanged\":true,\"activeHeads\":[\"T0\",\"T1\",\"T2\",\"T3\"],\"futureMaterialDrawn\":false,\"referenceAssetDecoded\":true,\"physicalMachineValidated\":false}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_gcode_animation.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "PASS: travel, extrusion, interpolation, tool changes and arcs\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_multitool4213.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.2,
+      "output": "{\"passed\":true,\"actualReportGuardReproduced\":true,\"controlled55LayerTwoToolRecovery\":true,\"physicalHeadInferred\":false,\"physicalPrinterVerified\":false,\"exactUserJobAvailable\":false}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_continuity4213.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "{\"passed\":true,\"recordedReferences\":9,\"recordedCadenceMs\":3277,\"continuousFramesBetweenReports\":255,\"maxFileSecondsPer100ms\":0.23313950774172554,\"geometryAndClockPreserved\":true,\"physicalSynchronizationVerified\":false}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_head_assignment_3215.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": "PASS3213 actual reported colours/temperatures/selector and335s bad anchor; correction needs distinct polls and subsequent verification;2/4/5/8heads, no AMS=head assumption, ambiguity/staleness/job isolation, mapped stationary pickup/thermal barrier, no Gcode/XY mutations. Physical hardware not verified.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_playback4210.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.18,
+      "output": "PASS428:1/2/4/6 heads, two unique command observations, source distinctions, no physical head inference, stale/wrong object/frame/file/buffer/coordinate rejection, same-IP unrelated data, interruption retention, multi-tool safeguards and real thermal holds.\nPASS428 identified Creator profiles also use capability-driven commanded estimates with 1/2/4/6 heads.\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_heads422.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.69,
+      "output": "422:1/2/4/6 physical heads; identical right-hand dock positions across repeated verified/pending transitions; no fifth head or detached inventory; video63→65→63 spikes rejected by unchanged clock.\n422 last known non-identity head correspondence retained for drawing only across confidence changes; stationary and moving positions identical, playback inputs unmodified.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_projection4214.py"
+      ],
+      "passed": true,
+      "seconds": 13.45,
+      "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 13.156s\n\nOK\n{\"suppliedFilePreview\": true, \"layers\": 395, \"height\": 79.05, \"overlayPixels\": [384, 288], \"physicalCalibrationVerified\": false}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_afc4213.py"
+      ],
+      "passed": true,
+      "seconds": 0.21,
+      "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.026s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_materials424.py"
+      ],
+      "passed": true,
+      "seconds": 0.28,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.008s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_moonraker423.py"
+      ],
+      "passed": true,
+      "seconds": 0.44,
+      "output": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.137s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_file_identity4214.py"
+      ],
+      "passed": true,
+      "seconds": 0.33,
+      "output": "{\"passed\": true, \"uploadedBytes\": 21681409, \"uploadedSha256\": \"6b26251ff9827f7e8c677145140096eefaeaa883e157baa84f00adf989db2806\", \"reportedBoundBytes\": 22555210, \"lfCount\": 873801, \"sizeDifferenceCompatibleWithLfVsCrlf\": true, \"boundFileHashAvailable\": false, \"binaryIdentityWithBoundFileCertified\": false}\n"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "panel.js"
+      ],
+      "passed": true,
+      "seconds": 0.14,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "dashboard.js"
+      ],
+      "passed": true,
+      "seconds": 0.19,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "recording_ui.js"
+      ],
+      "passed": true,
+      "seconds": 0.21,
+      "output": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "py_compile",
+        "vision.py",
+        "fault_context.py",
+        "vision_frame_pipeline.py"
+      ],
+      "passed": true,
+      "seconds": 0.13,
+      "output": ""
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_frame_pipeline4215.py"
+      ],
+      "passed": true,
+      "seconds": 0.72,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.117s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_fault_context_31.py"
+      ],
+      "passed": true,
+      "seconds": 0.27,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.053s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "release_gate4216.py"
+      ],
+      "passed": true,
+      "seconds": 1.18,
+      "output": "{\n  \"base\": \"4.2.15-test\",\n  \"changed\": [\n    \"release_info.py\",\n    \"setup_worker.ps1\",\n    \"AGENTS.md\",\n    \"dashboard.js\",\n    \"offline_manifest.json\",\n    \"creator_inspection.js\",\n    \"FUNCIONES_APROBADAS_BASE_28.json\",\n    \"translations.json\",\n    \"fleet_protocol_manifest.json\",\n    \"setup_windows.ps1\",\n    \"layer_camera.py\",\n    \"protocol_reference/dashboard.js\",\n    \"protocol_reference/creator_inspection.js\",\n    \"protocol_reference/translations.json\"\n  ],\n  \"unchanged\": 1352,\n  \"allHistoricalTestsPreserved\": true,\n  \"offlineComponentsVerified\": 67,\n  \"protectedFunctionsPreserved\": true\n}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_presentation4216.cjs"
+      ],
+      "passed": true,
+      "seconds": 2.01,
+      "output": "PASS4216: per-view cache identity/binding/removal/budget, real3-slot pink telemetry, unknown native colours, sparse/empty slots, protected subsystem hashes, presentation-only toolbar hook, ES/EN/FR\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_calibration_state4216.cjs"
+      ],
+      "passed": true,
+      "seconds": 0.28,
+      "output": "PASS4216: reproduced old stale banner; validated saved profile controls banner; absent/incomplete calibrations still blocked; successful save requires matching persistent readback.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_calibration_persistence4216.py",
+        "-v"
+      ],
+      "passed": true,
+      "seconds": 1.42,
+      "output": "test_save_twice_readback_restart_and_other_printer_unchanged (test_calibration_persistence4216.Persistence.test_save_twice_readback_restart_and_other_printer_unchanged) ... ok\ntest_unsaved_write_cannot_return_success (test_calibration_persistence4216.Persistence.test_unsaved_write_cannot_return_success) ... ok\ntest_no_height_or_no_reference_cannot_confirm (test_discovery_projection_39.Projection.test_no_height_or_no_reference_cannot_confirm) ... ok\ntest_preview_requires_unchanged_measured_geometry_and_exact_model (test_discovery_projection_39.Projection.test_preview_requires_unchanged_measured_geometry_and_exact_model) ... ok\ntest_real_export_without_height_is_not_a_verified_geometry (test_discovery_projection_39.Projection.test_real_export_without_height_is_not_a_verified_geometry) ... ok\ntest_unverified_profile_cannot_reach_comparison_or_emit_anomaly (test_discovery_projection_39.Projection.test_unverified_profile_cannot_reach_comparison_or_emit_anomaly) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.948s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_discovery_api_39.py",
+        "-v"
+      ],
+      "passed": true,
+      "seconds": 3.21,
+      "output": "test_authenticated_discovery_pair_calibration_preview_save_and_static_assets (test_discovery_api_39.API.test_authenticated_discovery_pair_calibration_preview_save_and_static_assets) ... ok\ntest_no_height_or_no_reference_cannot_confirm (test_discovery_projection_39.Projection.test_no_height_or_no_reference_cannot_confirm) ... ok\ntest_preview_requires_unchanged_measured_geometry_and_exact_model (test_discovery_projection_39.Projection.test_preview_requires_unchanged_measured_geometry_and_exact_model) ... ok\ntest_real_export_without_height_is_not_a_verified_geometry (test_discovery_projection_39.Projection.test_real_export_without_height_is_not_a_verified_geometry) ... ok\ntest_unverified_profile_cannot_reach_comparison_or_emit_anomaly (test_discovery_projection_39.Projection.test_unverified_profile_cannot_reach_comparison_or_emit_anomaly) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 2.737s\n\nOK\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_calibration_browser4216.cjs"
+      ],
+      "passed": true,
+      "output": "Passed in controlled Chromium /tmp/chromium. Calibration form waits for matching persistent profile readback; navigation preserves profile and old calibration-required analysis does not recreate banner. No physical printer or Windows validation."
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_browser4216.cjs"
+      ],
+      "passed": true,
+      "output": "Passed in controlled Chromium /tmp/chromium. Calibration form waits for matching persistent profile readback; navigation preserves profile and old calibration-required analysis does not recreate banner. No physical printer or Windows validation."
+    }
+  ],
+  "releaseRuntimeHashes": {
+    "release_info.py": "e6a752ac8d344a57397bbf5ff3bc77e1e347f49dc6afeaf4be6eda1046014d56",
+    "setup_worker.ps1": "6f8313d5323af20338fc1051e0bbf21860b4037783b0e29de24441a15e8f3725",
+    "dashboard.js": "464f9eb84b1ccc83ffd77bd099b15b7c138d50541d3150942a6e0e123b7c409e",
+    "offline_manifest.json": "a3431906f4f205ccf722d3b9c566545641f9a5410c8df8bbfd9643b4d7af71ad",
+    "creator_inspection.js": "8a07936b9514c7b096a79e91214bf9097bfb541ee2a8eb74629a524f337f57a9",
+    "FUNCIONES_APROBADAS_BASE_28.json": "156faf2f741c41e1e75f6bdd9c9e0a57e78d4ece6db449cd3a65bd471a3e5296",
+    "translations.json": "0f65f890158737075b6092e79bfc777313409bfa8076744a5e931097ed54b992",
+    "fleet_protocol_manifest.json": "2fbfdab34059e54fecd96426a9f9ff7104f605d2b0590dd140e9d95a4296ca4e",
+    "setup_windows.ps1": "6636189765d5f2e00a57aefa0ff0cde7269efafca4c992f13ffc00f642d3d997",
+    "layer_camera.py": "bc9d43ec3fb09d7b4c8c5c97f2e76ceb77bfeec7f7e8d11abe85c70c0a7f11f5",
+    "protocol_reference/dashboard.js": "464f9eb84b1ccc83ffd77bd099b15b7c138d50541d3150942a6e0e123b7c409e",
+    "protocol_reference/creator_inspection.js": "8a07936b9514c7b096a79e91214bf9097bfb541ee2a8eb74629a524f337f57a9",
+    "protocol_reference/translations.json": "0f65f890158737075b6092e79bfc777313409bfa8076744a5e931097ed54b992"
+  },
+  "protectedRuntimeHashes": {
+    "models.js": "40f224e05bc6be65dbbc9bbba515deba3fd504422ea78fcb6c0faa13fdefff2c",
+    "gcode_timing.js": "e06f20630819f109bddad4d1656efa4f96244d3e89f2d8a49ece28bf2fe63e0c",
+    "parse_worker.js": "f9e48c660ff30b915f852330a07ec372d3526a8ea895210eee4cdf9afb4eec33",
+    "layer_playback_clock.js": "900d313f09ff9937faf5d227abaa335698a5e43eff36f981d657bf67e3f24f22",
+    "native_detector.py": "b85a2c434cc9828582f55d3961de9a7893f0a60b45a58bfc08392b7b1bc6b39f",
+    "vision.py": "4e43b93a821f5d9e5137d7670e1ab0ebe23dd77d8f6ca97f9eec09e249d45851",
+    "camera.py": "ea35b888081c964292bc0b4a71c0fc4cea1f048de1d3179ba7adc4c115ca1a8e",
+    "projection_check.py": "8b48a52fb8cac99b08602cb9d8e6f36003c2dd07d453a65e8f2fa83a9ab29914",
+    "layer_geometry.py": "93d1ef548d7c6f695dfb16e9ac21adf785eeb39e58deebe095de82f29067c36d",
+    "moonraker_transport.py": "d67a3321f81449c9e2b74973018bc33e3e52c445eb0b9cc0cdc32fbc9d879876",
+    "moonraker_materials.py": "e20013e3ed85f9a255b5dcf56181a13e6aa911c7197d6936edfe2ba6f1cc5692",
+    "bridge.py": "9170136983343d5f29a0dcd34cae325706c8d59ec12aefb120042163981d6042",
+    "panel.js": "67c572cb5a5538d4f8cec360e068698497ad0bdd631a82266a98c40d078154c7",
+    "fault_context.py": "d36b7c32bec936655690f2d7ed9cca3322a32b425fbe909cd6a2598e470ca740",
+    "video_recording.py": "34856f35f26d35a82109e1a12347b39c2c7f01025e070ef2dd3ef06e2cf6b17f"
+  },
+  "browserVerified": true,
+  "windowsExecutionVerified": false,
+  "physicalPrinterVerified": false,
+  "supersededHistoricalAssertions": {
+    "test_presentation4215.cjs": "Full-file calibration byte assertions replaced by presentation4216; changed calibration files explicitly authorized. Original test preserved.",
+    "test_calibration_browser4214.cjs": "Mock omitted saved profile and GET persistence readback. Replaced by calibration_browser4216; original preserved."
+  }
+}

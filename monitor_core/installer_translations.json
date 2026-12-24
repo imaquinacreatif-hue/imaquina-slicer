@@ -1,0 +1,1294 @@
+{
+  "Inicio": {
+    "en": "Home",
+    "fr": "Accueil"
+  },
+  "Mis impresoras": {
+    "en": "My printers",
+    "fr": "Mes imprimantes"
+  },
+  "Cámaras": {
+    "en": "Cameras",
+    "fr": "Caméras"
+  },
+  "Trabajos": {
+    "en": "Jobs",
+    "fr": "Travaux"
+  },
+  "Historial": {
+    "en": "History",
+    "fr": "Historique"
+  },
+  "Producción": {
+    "en": "Production",
+    "fr": "Production"
+  },
+  "TU TALLER": {
+    "en": "YOUR WORKSHOP",
+    "fr": "VOTRE ATELIER"
+  },
+  "IMPRESORAS": {
+    "en": "PRINTERS",
+    "fr": "IMPRIMANTES"
+  },
+  "EN PRODUCCIÓN": {
+    "en": "IN PRODUCTION",
+    "fr": "EN PRODUCTION"
+  },
+  "DISPONIBLES": {
+    "en": "AVAILABLE",
+    "fr": "DISPONIBLES"
+  },
+  "FINALIZADOS": {
+    "en": "COMPLETED",
+    "fr": "TERMINÉS"
+  },
+  "CENTRO DE OPERACIÓN": {
+    "en": "OPERATIONS CENTER",
+    "fr": "CENTRE DES OPÉRATIONS"
+  },
+  "CONTROL DEL TALLER": {
+    "en": "WORKSHOP CONTROL",
+    "fr": "GESTION DE L’ATELIER"
+  },
+  "MATERIAL REGISTRADO": {
+    "en": "RECORDED MATERIAL",
+    "fr": "MATÉRIAU ENREGISTRÉ"
+  },
+  "TASA DE ÉXITO": {
+    "en": "SUCCESS RATE",
+    "fr": "TAUX DE RÉUSSITE"
+  },
+  "TU EQUIPO · TU RED": {
+    "en": "YOUR COMPUTER · YOUR NETWORK",
+    "fr": "VOTRE ORDINATEUR · VOTRE RÉSEAU"
+  },
+  "COSTO ESTIMADO": {
+    "en": "ESTIMATED COST",
+    "fr": "COÛT ESTIMÉ"
+  },
+  "VISTA DEL ARCHIVO": {
+    "en": "FILE VIEW",
+    "fr": "VUE DU FICHIER"
+  },
+  "Tu granja, conectada.": {
+    "en": "Your farm, connected.",
+    "fr": "Votre ferme, connectée."
+  },
+  "Tu granja, de un vistazo": {
+    "en": "Your farm at a glance",
+    "fr": "Votre ferme en un coup d’œil"
+  },
+  "Vista conjunta de tu granja": {
+    "en": "Your farm overview",
+    "fr": "Vue d’ensemble de votre ferme"
+  },
+  "El centro de operación de tu granja de impresión.": {
+    "en": "The operations center for your print farm.",
+    "fr": "Le centre de gestion de votre ferme d’impression."
+  },
+  "Hecho para tu taller": {
+    "en": "Built for your workshop",
+    "fr": "Conçu pour votre atelier"
+  },
+  "Impresora": {
+    "en": "Printer",
+    "fr": "Imprimante"
+  },
+  "Impresoras registradas": {
+    "en": "Registered printers",
+    "fr": "Imprimantes enregistrées"
+  },
+  "Flota de impresoras": {
+    "en": "Printer fleet",
+    "fr": "Parc d’imprimantes"
+  },
+  "Agregar impresora": {
+    "en": "Add printer",
+    "fr": "Ajouter une imprimante"
+  },
+  "+ Agregar impresora": {
+    "en": "+ Add printer",
+    "fr": "+ Ajouter une imprimante"
+  },
+  "Selecciona tu impresora": {
+    "en": "Select your printer",
+    "fr": "Sélectionnez votre imprimante"
+  },
+  "Selecciona un equipo": {
+    "en": "Select a printer",
+    "fr": "Sélectionnez une imprimante"
+  },
+  "Selecciona una máquina y consulta sus trabajos": {
+    "en": "Select a printer to view its jobs",
+    "fr": "Sélectionnez une imprimante pour consulter ses travaux"
+  },
+  "Selecciona una impresora para abrir su cámara, pieza y monitoreo. Toda tu flota, organizada por marca.": {
+    "en": "Select a printer to open its camera, model and monitoring. Your fleet, organized by brand.",
+    "fr": "Sélectionnez une imprimante pour afficher sa caméra, son modèle et son suivi. Votre parc, organisé par marque."
+  },
+  "Todas las cámaras": {
+    "en": "All cameras",
+    "fr": "Toutes les caméras"
+  },
+  "Todas las cámaras de tu taller, sin controles ni datos de producción.": {
+    "en": "All workshop cameras, without controls or production data.",
+    "fr": "Toutes les caméras de l’atelier, sans commandes ni données de production."
+  },
+  "Mostrar todas": {
+    "en": "Show all",
+    "fr": "Tout afficher"
+  },
+  "Mostrar cámara": {
+    "en": "Show camera",
+    "fr": "Afficher la caméra"
+  },
+  "Cámara": {
+    "en": "Camera",
+    "fr": "Caméra"
+  },
+  "Cámara (opcional)": {
+    "en": "Camera (optional)",
+    "fr": "Caméra (facultative)"
+  },
+  "Nombre": {
+    "en": "Name",
+    "fr": "Nom"
+  },
+  "Modelo": {
+    "en": "Model",
+    "fr": "Modèle"
+  },
+  "Tipo de impresora": {
+    "en": "Printer type",
+    "fr": "Type d’imprimante"
+  },
+  "Dirección IP": {
+    "en": "IP address",
+    "fr": "Adresse IP"
+  },
+  "Puerto (opcional)": {
+    "en": "Port (optional)",
+    "fr": "Port (facultatif)"
+  },
+  "Número de serie": {
+    "en": "Serial number",
+    "fr": "Numéro de série"
+  },
+  "Código de acceso LAN": {
+    "en": "LAN access code",
+    "fr": "Code d’accès LAN"
+  },
+  "Clave API (opcional)": {
+    "en": "API key (optional)",
+    "fr": "Clé API (facultative)"
+  },
+  "Vigilancia por IA": {
+    "en": "AI monitoring",
+    "fr": "Surveillance par IA"
+  },
+  "IA integrada": {
+    "en": "Built-in AI",
+    "fr": "IA intégrée"
+  },
+  "Externa": {
+    "en": "External",
+    "fr": "Externe"
+  },
+  "Automática": {
+    "en": "Automatic",
+    "fr": "Automatique"
+  },
+  "Manual": {
+    "en": "Manual",
+    "fr": "Manuel"
+  },
+  "Otra · registro manual": {
+    "en": "Other · manual registration",
+    "fr": "Autre · enregistrement manuel"
+  },
+  "Cabezales físicos (opcional; vacío = automático)": {
+    "en": "Physical heads (optional; blank = automatic)",
+    "fr": "Têtes physiques (facultatif ; vide = automatique)"
+  },
+  "Indica cabezales físicos, no bobinas ni colores. La simulación funciona también sin cámara.": {
+    "en": "Enter physical heads, not spools or colors. Simulation also works without a camera.",
+    "fr": "Indiquez les têtes physiques, pas les bobines ni les couleurs. La simulation fonctionne aussi sans caméra."
+  },
+  "Conexiones de tu granja": {
+    "en": "Farm connections",
+    "fr": "Connexions de votre ferme"
+  },
+  "Configurar conexiones": {
+    "en": "Configure connections",
+    "fr": "Configurer les connexions"
+  },
+  "Configurar": {
+    "en": "Configure",
+    "fr": "Configurer"
+  },
+  "Configura tus equipos desde la app de Windows.": {
+    "en": "Configure your printers from the Windows app.",
+    "fr": "Configurez vos imprimantes depuis l’application Windows."
+  },
+  "Elige el tipo y escribe el modelo. Completa los datos que aparecen en la pantalla de tu impresora.": {
+    "en": "Choose the type and enter the model. Enter the details shown on your printer screen.",
+    "fr": "Choisissez le type et saisissez le modèle. Renseignez les données affichées sur l’écran de l’imprimante."
+  },
+  "Agrega las direcciones de tus impresoras": {
+    "en": "Add your printer addresses",
+    "fr": "Ajoutez les adresses de vos imprimantes"
+  },
+  "Guardar y conectar": {
+    "en": "Save and connect",
+    "fr": "Enregistrer et connecter"
+  },
+  "Guardar sin probar": {
+    "en": "Save without testing",
+    "fr": "Enregistrer sans tester"
+  },
+  "Probar": {
+    "en": "Test",
+    "fr": "Tester"
+  },
+  "Probar conexión": {
+    "en": "Test connection",
+    "fr": "Tester la connexion"
+  },
+  "Probando…": {
+    "en": "Testing…",
+    "fr": "Test en cours…"
+  },
+  "Conectando": {
+    "en": "Connecting",
+    "fr": "Connexion en cours"
+  },
+  "Conectando con tu impresora…": {
+    "en": "Connecting to your printer…",
+    "fr": "Connexion à votre imprimante…"
+  },
+  "Conexión comprobada": {
+    "en": "Connection verified",
+    "fr": "Connexion vérifiée"
+  },
+  "Esperando conexión": {
+    "en": "Waiting for connection",
+    "fr": "En attente de connexion"
+  },
+  "Esperando conexión con este equipo…": {
+    "en": "Waiting for this printer to connect…",
+    "fr": "En attente de connexion à cette imprimante…"
+  },
+  "Sin imagen recibida": {
+    "en": "No image received",
+    "fr": "Aucune image reçue"
+  },
+  "No se pudo comunicar con el servicio de datos.": {
+    "en": "Could not reach the data service.",
+    "fr": "Impossible de joindre le service de données."
+  },
+  "Respuesta reciente recibida": {
+    "en": "Recent response received",
+    "fr": "Réponse récente reçue"
+  },
+  "Pendiente de prueba en tu red": {
+    "en": "Awaiting a test on your network",
+    "fr": "En attente d’un test sur votre réseau"
+  },
+  "Panel local · tu red": {
+    "en": "Local panel · your network",
+    "fr": "Panneau local · votre réseau"
+  },
+  "Panel local de tu PC": {
+    "en": "Local panel on your PC",
+    "fr": "Panneau local de votre ordinateur"
+  },
+  "Panel en línea": {
+    "en": "Online panel",
+    "fr": "Panneau en ligne"
+  },
+  "Gestión en línea": {
+    "en": "Online management",
+    "fr": "Gestion en ligne"
+  },
+  "Gestión manual disponible": {
+    "en": "Manual management available",
+    "fr": "Gestion manuelle disponible"
+  },
+  "Estados registrados manualmente": {
+    "en": "Manually recorded states",
+    "fr": "États enregistrés manuellement"
+  },
+  "Con datos recientes": {
+    "en": "With recent data",
+    "fr": "Avec des données récentes"
+  },
+  "Lecturas reales donde hay conexión": {
+    "en": "Live readings where connected",
+    "fr": "Lectures réelles lorsque connecté"
+  },
+  "Sin conexión configurada": {
+    "en": "No connection configured",
+    "fr": "Aucune connexion configurée"
+  },
+  "Conectar iPhone": {
+    "en": "Connect iPhone",
+    "fr": "Connecter l’iPhone"
+  },
+  "Conectar tu iPhone": {
+    "en": "Connect your iPhone",
+    "fr": "Connecter votre iPhone"
+  },
+  "Conecta el iPhone al mismo Wi-Fi y escanea este código con su cámara.": {
+    "en": "Connect your iPhone to the same Wi-Fi and scan this code with its camera.",
+    "fr": "Connectez votre iPhone au même Wi-Fi et scannez ce code avec sa caméra."
+  },
+  "PC e iPhone al mismo tiempo": {
+    "en": "PC and iPhone at the same time",
+    "fr": "Ordinateur et iPhone simultanément"
+  },
+  "El enlace da acceso a tu taller. Si cambia la IP de esta PC, vuelve a escanear el QR. Cerrar la aplicación detiene el acceso del teléfono.": {
+    "en": "The link grants access to your workshop. If this PC’s IP changes, scan the QR code again. Closing the app stops phone access.",
+    "fr": "Le lien donne accès à votre atelier. Si l’adresse IP de l’ordinateur change, scannez à nouveau le code QR. Fermer l’application arrête l’accès du téléphone."
+  },
+  "Nuevo trabajo": {
+    "en": "New job",
+    "fr": "Nouveau travail"
+  },
+  "＋ Nuevo trabajo": {
+    "en": "＋ New job",
+    "fr": "＋ Nouveau travail"
+  },
+  "Guardar trabajo": {
+    "en": "Save job",
+    "fr": "Enregistrer le travail"
+  },
+  "Editar trabajo": {
+    "en": "Edit job",
+    "fr": "Modifier le travail"
+  },
+  "Ver trabajos": {
+    "en": "View jobs",
+    "fr": "Voir les travaux"
+  },
+  "Próximos trabajos": {
+    "en": "Upcoming jobs",
+    "fr": "Travaux à venir"
+  },
+  "Nombre del trabajo": {
+    "en": "Job name",
+    "fr": "Nom du travail"
+  },
+  "Buscar trabajo": {
+    "en": "Search jobs",
+    "fr": "Rechercher un travail"
+  },
+  "Buscar en historial": {
+    "en": "Search history",
+    "fr": "Rechercher dans l’historique"
+  },
+  "Buscar impresora": {
+    "en": "Find printer",
+    "fr": "Rechercher une imprimante"
+  },
+  "Estado": {
+    "en": "Status",
+    "fr": "État"
+  },
+  "Todos": {
+    "en": "All",
+    "fr": "Tous"
+  },
+  "En espera": {
+    "en": "Queued",
+    "fr": "En attente"
+  },
+  "En impresión": {
+    "en": "Printing",
+    "fr": "En impression"
+  },
+  "En pausa": {
+    "en": "Paused",
+    "fr": "En pause"
+  },
+  "Finalizado": {
+    "en": "Completed",
+    "fr": "Terminé"
+  },
+  "Fallido": {
+    "en": "Failed",
+    "fr": "Échec"
+  },
+  "Fallidos": {
+    "en": "Failed",
+    "fr": "Échecs"
+  },
+  "Material": {
+    "en": "Material",
+    "fr": "Matériau"
+  },
+  "Sin material": {
+    "en": "No material",
+    "fr": "Aucun matériau"
+  },
+  "Notas": {
+    "en": "Notes",
+    "fr": "Notes"
+  },
+  "Color de referencia": {
+    "en": "Reference color",
+    "fr": "Couleur de référence"
+  },
+  "Material estimado (g)": {
+    "en": "Estimated material (g)",
+    "fr": "Matériau estimé (g)"
+  },
+  "Duración estimada (horas)": {
+    "en": "Estimated duration (hours)",
+    "fr": "Durée estimée (heures)"
+  },
+  "Precio del material (CA$/kg)": {
+    "en": "Material price (CA$/kg)",
+    "fr": "Prix du matériau (CA$/kg)"
+  },
+  "Costo máquina (CA$/hora)": {
+    "en": "Machine cost (CA$/hour)",
+    "fr": "Coût machine (CA$/heure)"
+  },
+  "Progreso registrado (%)": {
+    "en": "Recorded progress (%)",
+    "fr": "Progression enregistrée (%)"
+  },
+  "Impresiones anteriores de cada equipo": {
+    "en": "Previous prints for each printer",
+    "fr": "Impressions précédentes de chaque imprimante"
+  },
+  "Sesiones detectadas en la máquina": {
+    "en": "Sessions detected on the printer",
+    "fr": "Sessions détectées sur l’imprimante"
+  },
+  "Estadísticas de los trabajos cerrados. Los costos usan gramos y horas registrados; no incluyen impuestos.": {
+    "en": "Statistics for closed jobs. Costs use recorded grams and hours; taxes are excluded.",
+    "fr": "Statistiques des travaux terminés. Les coûts utilisent les grammes et heures enregistrés ; taxes exclues."
+  },
+  "Cancelar": {
+    "en": "Cancel",
+    "fr": "Annuler"
+  },
+  "Cerrar": {
+    "en": "Close",
+    "fr": "Fermer"
+  },
+  "Aceptar": {
+    "en": "Accept",
+    "fr": "Accepter"
+  },
+  "Guardar": {
+    "en": "Save",
+    "fr": "Enregistrer"
+  },
+  "Eliminar": {
+    "en": "Delete",
+    "fr": "Supprimer"
+  },
+  "Eliminar equipo": {
+    "en": "Delete printer",
+    "fr": "Supprimer l’imprimante"
+  },
+  "Editar": {
+    "en": "Edit",
+    "fr": "Modifier"
+  },
+  "Actualizar": {
+    "en": "Refresh",
+    "fr": "Actualiser"
+  },
+  "↻ Actualizar": {
+    "en": "↻ Refresh",
+    "fr": "↻ Actualiser"
+  },
+  "Descargar diagnóstico": {
+    "en": "Download diagnostics",
+    "fr": "Télécharger le diagnostic"
+  },
+  "Exportar lectura": {
+    "en": "Export readings",
+    "fr": "Exporter les lectures"
+  },
+  "Diagnóstico": {
+    "en": "Diagnostics",
+    "fr": "Diagnostic"
+  },
+  "Diagnóstico del envío automático": {
+    "en": "Automatic transfer diagnostics",
+    "fr": "Diagnostic du transfert automatique"
+  },
+  "Sin diagnóstico iniciado": {
+    "en": "No diagnostics started",
+    "fr": "Aucun diagnostic démarré"
+  },
+  "Registrar próximo envío (120 s)": {
+    "en": "Record next transfer (120 s)",
+    "fr": "Enregistrer le prochain transfert (120 s)"
+  },
+  "El informe contiene rutas locales de los archivos candidatos.": {
+    "en": "The report contains local paths of candidate files.",
+    "fr": "Le rapport contient les chemins locaux des fichiers candidats."
+  },
+  "Exportar respaldo": {
+    "en": "Export backup",
+    "fr": "Exporter une sauvegarde"
+  },
+  "Importar respaldo": {
+    "en": "Import backup",
+    "fr": "Importer une sauvegarde"
+  },
+  "Respaldo de tus trabajos": {
+    "en": "Job backup",
+    "fr": "Sauvegarde de vos travaux"
+  },
+  "Calibración por pesaje": {
+    "en": "Weight calibration",
+    "fr": "Étalonnage par pesée"
+  },
+  "Calibración del consumo": {
+    "en": "Consumption calibration",
+    "fr": "Étalonnage de la consommation"
+  },
+  "Pesos completos de pieza y residuos para ajustar el consumo.": {
+    "en": "Complete part and waste weights to adjust consumption.",
+    "fr": "Poids complets de la pièce et des déchets pour ajuster la consommation."
+  },
+  "Pieza (g)": {
+    "en": "Part (g)",
+    "fr": "Pièce (g)"
+  },
+  "Purgas fuera de la torre (g)": {
+    "en": "Purges outside the tower (g)",
+    "fr": "Purges hors de la tour (g)"
+  },
+  "Torre completa (g)": {
+    "en": "Complete tower (g)",
+    "fr": "Tour complète (g)"
+  },
+  "Soportes y otros residuos (g)": {
+    "en": "Supports and other waste (g)",
+    "fr": "Supports et autres déchets (g)"
+  },
+  "Guardar y evaluar perfil": {
+    "en": "Save and evaluate profile",
+    "fr": "Enregistrer et évaluer le profil"
+  },
+  "Exportar perfil para instalación": {
+    "en": "Export installation profile",
+    "fr": "Exporter le profil d’installation"
+  },
+  "Pieza en construcción": {
+    "en": "Part in progress",
+    "fr": "Pièce en cours"
+  },
+  "Obtener archivo de la impresora": {
+    "en": "Get file from printer",
+    "fr": "Obtenir le fichier de l’imprimante"
+  },
+  "Seguir trabajo": {
+    "en": "Follow job",
+    "fr": "Suivre le travail"
+  },
+  "Seleccionar .gcode": {
+    "en": "Select .gcode",
+    "fr": "Sélectionner un fichier .gcode"
+  },
+  "Sin archivo": {
+    "en": "No file",
+    "fr": "Aucun fichier"
+  },
+  "Visualiza la pieza": {
+    "en": "View the part",
+    "fr": "Visualiser la pièce"
+  },
+  "Cargar G-code": {
+    "en": "Load G-code",
+    "fr": "Charger le G-code"
+  },
+  "PIEZA / G-CODE · SIMULACIÓN": {
+    "en": "PART / G-CODE · SIMULATION",
+    "fr": "PIÈCE / G-CODE · SIMULATION"
+  },
+  "Demo / volver al seguimiento": {
+    "en": "Demo / return to tracking",
+    "fr": "Démo / revenir au suivi"
+  },
+  "Abrir vista": {
+    "en": "Open view",
+    "fr": "Ouvrir la vue"
+  },
+  "Restablecer vista": {
+    "en": "Reset view",
+    "fr": "Réinitialiser la vue"
+  },
+  "Ver pieza": {
+    "en": "View part",
+    "fr": "Voir la pièce"
+  },
+  "Excluir zonas IA": {
+    "en": "Exclude AI areas",
+    "fr": "Exclure des zones de l’IA"
+  },
+  "Configurar cama / cámara": {
+    "en": "Configure bed / camera",
+    "fr": "Configurer plateau / caméra"
+  },
+  "Calibrar cámara": {
+    "en": "Calibrate camera",
+    "fr": "Étalonner la caméra"
+  },
+  "Opciones de revisión": {
+    "en": "Inspection options",
+    "fr": "Options d’inspection"
+  },
+  "Revisión visual por capas": {
+    "en": "Visual layer inspection",
+    "fr": "Inspection visuelle par couche"
+  },
+  "Descargar diagnóstico de cámara y avisos": {
+    "en": "Download camera and notice diagnostics",
+    "fr": "Télécharger le diagnostic caméra et messages"
+  },
+  "Comparar cámara directa": {
+    "en": "Compare direct camera",
+    "fr": "Comparer la caméra directe"
+  },
+  "Comprobar IA con la cámara": {
+    "en": "Test AI with camera",
+    "fr": "Tester l’IA avec la caméra"
+  },
+  "Sin dato confirmado": {
+    "en": "No confirmed data",
+    "fr": "Aucune donnée confirmée"
+  },
+  "Sin total calculable": {
+    "en": "No calculable total",
+    "fr": "Total non calculable"
+  },
+  "Preparación: esperando evidencia nativa de primera deposición": {
+    "en": "Preparation: waiting for native deposition evidence",
+    "fr": "Préparation : attente de preuves natives du premier dépôt"
+  },
+  "Espagueti: sin análisis reciente": {
+    "en": "Spaghetti: no recent analysis",
+    "fr": "Spaghetti : aucune analyse récente"
+  },
+  "Espagueti: IA analizando imágenes": {
+    "en": "Spaghetti: AI analyzing images",
+    "fr": "Spaghetti : analyse des images par l’IA"
+  },
+  "Esperando datos recientes de una impresión activa": {
+    "en": "Waiting for recent active-print data",
+    "fr": "En attente de données récentes d’une impression active"
+  },
+  "Temperaturas": {
+    "en": "Temperatures",
+    "fr": "Températures"
+  },
+  "Elemento": {
+    "en": "Element",
+    "fr": "Élément"
+  },
+  "Actual": {
+    "en": "Actual",
+    "fr": "Actuelle"
+  },
+  "Objetivo": {
+    "en": "Target",
+    "fr": "Cible"
+  },
+  "Cama": {
+    "en": "Bed",
+    "fr": "Plateau"
+  },
+  "Cabezal T1": {
+    "en": "Head T1",
+    "fr": "Tête T1"
+  },
+  "Cabezal T2": {
+    "en": "Head T2",
+    "fr": "Tête T2"
+  },
+  "Cabezal T3": {
+    "en": "Head T3",
+    "fr": "Tête T3"
+  },
+  "Cabezal T4": {
+    "en": "Head T4",
+    "fr": "Tête T4"
+  },
+  "Cámara térmica": {
+    "en": "Heated chamber",
+    "fr": "Enceinte chauffée"
+  },
+  "Manteniendo temperatura": {
+    "en": "Holding temperature",
+    "fr": "Maintien en température"
+  },
+  "Calentando": {
+    "en": "Heating",
+    "fr": "Chauffage"
+  },
+  "Enfriando": {
+    "en": "Cooling",
+    "fr": "Refroidissement"
+  },
+  "Ajustando objetivo": {
+    "en": "Adjusting target",
+    "fr": "Ajustement de la cible"
+  },
+  "Haz clic en los botones de Objetivo para editar las temperaturas.": {
+    "en": "Click Target buttons to edit temperatures.",
+    "fr": "Cliquez sur les boutons Cible pour modifier les températures."
+  },
+  "Ventilación de capa": {
+    "en": "Part cooling",
+    "fr": "Refroidissement de la pièce"
+  },
+  "Ventilador de capa": {
+    "en": "Part cooling fan",
+    "fr": "Ventilateur de refroidissement"
+  },
+  "Ventilador de capa · cabezal T1": {
+    "en": "Part cooling fan · head T1",
+    "fr": "Ventilateur de refroidissement · tête T1"
+  },
+  "Porcentaje reportado; haz clic para editar. El G-code puede volver a cambiarlo.": {
+    "en": "Reported percentage; click to edit. G-code may change it again.",
+    "fr": "Pourcentage rapporté ; cliquez pour modifier. Le G-code peut le modifier à nouveau."
+  },
+  "AVANCE DEL TRABAJO": {
+    "en": "JOB PROGRESS",
+    "fr": "PROGRESSION DU TRAVAIL"
+  },
+  "Transcurrido": {
+    "en": "Elapsed",
+    "fr": "Écoulé"
+  },
+  "Restante": {
+    "en": "Remaining",
+    "fr": "Restant"
+  },
+  "Capa": {
+    "en": "Layer",
+    "fr": "Couche"
+  },
+  "Slot reportado": {
+    "en": "Reported slot",
+    "fr": "Emplacement rapporté"
+  },
+  "Consumo parcial estimado": {
+    "en": "Estimated partial consumption",
+    "fr": "Consommation partielle estimée"
+  },
+  "MATERIALES EN LA MÁQUINA": {
+    "en": "MATERIALS IN PRINTER",
+    "fr": "MATÉRIAUX DANS L’IMPRIMANTE"
+  },
+  "Lectura actual": {
+    "en": "Current reading",
+    "fr": "Lecture actuelle"
+  },
+  "Última lectura guardada": {
+    "en": "Last saved reading",
+    "fr": "Dernière lecture enregistrée"
+  },
+  "REPORTADO": {
+    "en": "REPORTED",
+    "fr": "RAPPORTÉ"
+  },
+  "Consumo parcial · faltan intervalos verificados": {
+    "en": "Partial consumption · some intervals are unverified",
+    "fr": "Consommation partielle · certains intervalles ne sont pas vérifiés"
+  },
+  "La impresora no reporta un slot seleccionado.": {
+    "en": "The printer does not report a selected slot.",
+    "fr": "L’imprimante ne rapporte aucun emplacement sélectionné."
+  },
+  "Ocultar monitoreo": {
+    "en": "Hide monitoring",
+    "fr": "Masquer le suivi"
+  },
+  "Mostrar monitoreo": {
+    "en": "Show monitoring",
+    "fr": "Afficher le suivi"
+  },
+  "Alcance de detección y pruebas": {
+    "en": "Detection scope and tests",
+    "fr": "Portée de détection et tests"
+  },
+  "Vigilancia pendiente": {
+    "en": "Monitoring pending",
+    "fr": "Surveillance en attente"
+  },
+  "Pausar": {
+    "en": "Pause",
+    "fr": "Mettre en pause"
+  },
+  "Reanudar": {
+    "en": "Resume",
+    "fr": "Reprendre"
+  },
+  "Atender alerta": {
+    "en": "Acknowledge alert",
+    "fr": "Acquitter l’alerte"
+  },
+  "Alerta atendida": {
+    "en": "Alert acknowledged",
+    "fr": "Alerte acquittée"
+  },
+  "Descargar captura": {
+    "en": "Download snapshot",
+    "fr": "Télécharger la capture"
+  },
+  "Mostrar captura": {
+    "en": "Show snapshot",
+    "fr": "Afficher la capture"
+  },
+  "Cerrar captura": {
+    "en": "Close snapshot",
+    "fr": "Fermer la capture"
+  },
+  "No hay alertas activas": {
+    "en": "No active alerts",
+    "fr": "Aucune alerte active"
+  },
+  "Sincronía": {
+    "en": "Synchronization",
+    "fr": "Synchronisation"
+  },
+  "Comparación visual": {
+    "en": "Visual comparison",
+    "fr": "Comparaison visuelle"
+  },
+  "Dimensiones": {
+    "en": "Dimensions",
+    "fr": "Dimensions"
+  },
+  "awaiting-viewer": {
+    "en": "Waiting for the viewer",
+    "fr": "En attente du visualiseur"
+  },
+  "waiting-file": {
+    "en": "Waiting for the file",
+    "fr": "En attente du fichier"
+  },
+  "unbound-file": {
+    "en": "File not linked to this job",
+    "fr": "Fichier non lié à ce travail"
+  },
+  "viewer-stale": {
+    "en": "Viewer report expired",
+    "fr": "Rapport du visualiseur périmé"
+  },
+  "fetching": {
+    "en": "Retrieving file",
+    "fr": "Récupération du fichier"
+  },
+  "queued": {
+    "en": "Queued for analysis",
+    "fr": "Analyse en attente"
+  },
+  "parsing": {
+    "en": "Reading toolpaths",
+    "fr": "Lecture des trajectoires"
+  },
+  "timing": {
+    "en": "Planning motion timing",
+    "fr": "Calcul des durées de mouvement"
+  },
+  "phase-plan": {
+    "en": "Identifying print phases",
+    "fr": "Identification des phases d’impression"
+  },
+  "ready": {
+    "en": "Ready",
+    "fr": "Prêt"
+  },
+  "error": {
+    "en": "Error",
+    "fr": "Erreur"
+  },
+  "waiting": {
+    "en": "Waiting",
+    "fr": "En attente"
+  },
+  "registration-pending": {
+    "en": "Waiting for a visible bed reference",
+    "fr": "En attente d’une référence visible du plateau"
+  },
+  "calibration-required": {
+    "en": "Calibration required",
+    "fr": "Étalonnage requis"
+  },
+  "monitoring": {
+    "en": "Monitoring",
+    "fr": "Surveillance"
+  },
+  "confirming": {
+    "en": "Confirming evidence",
+    "fr": "Confirmation des preuves"
+  },
+  "anomaly": {
+    "en": "Anomaly",
+    "fr": "Anomalie"
+  },
+  "permission-required": {
+    "en": "Internet permission required in preferences",
+    "fr": "Autorisation Internet requise dans les préférences"
+  },
+  "reference-available": {
+    "en": "Official reference available",
+    "fr": "Référence officielle disponible"
+  },
+  "unsupported-source": {
+    "en": "No verified documentation source",
+    "fr": "Aucune source de documentation vérifiée"
+  },
+  "unavailable": {
+    "en": "Unavailable",
+    "fr": "Indisponible"
+  },
+  "Ancho de cama (mm)": {
+    "en": "Bed width (mm)",
+    "fr": "Largeur du plateau (mm)"
+  },
+  "Fondo de cama (mm)": {
+    "en": "Bed depth (mm)",
+    "fr": "Profondeur du plateau (mm)"
+  },
+  "Altura útil (mm)": {
+    "en": "Build height (mm)",
+    "fr": "Hauteur utile (mm)"
+  },
+  "Dimensiones no válidas": {
+    "en": "Invalid dimensions",
+    "fr": "Dimensions non valides"
+  },
+  "Imaquina Print 3.1.4 · Actualización": {
+    "en": "Imaquina Print 3.1.4 · Installation",
+    "fr": "Imaquina Print 3.1.4 · Installation"
+  },
+  "Centro de operación de granja de impresión · v3.1.4": {
+    "en": "Print farm operations center · v3.1.4",
+    "fr": "Centre de gestion de ferme d’impression · v3.1.4"
+  },
+  "Listo para instalar. Cierra Imaquina Print antes de continuar.": {
+    "en": "Ready to install. Close Imaquina Print before continuing.",
+    "fr": "Prêt à installer. Fermez Imaquina Print avant de continuer."
+  },
+  "Instalar / actualizar": {
+    "en": "Install / update",
+    "fr": "Installer / mettre à jour"
+  },
+  "Ver registro": {
+    "en": "View log",
+    "fr": "Afficher le journal"
+  },
+  "Copiar registro": {
+    "en": "Copy log",
+    "fr": "Copier le journal"
+  },
+  "Guardar registro": {
+    "en": "Save log",
+    "fr": "Enregistrer le journal"
+  },
+  "Abrir Imaquina Print": {
+    "en": "Open Imaquina Print",
+    "fr": "Ouvrir Imaquina Print"
+  },
+  "Reintentar instalación": {
+    "en": "Retry installation",
+    "fr": "Réessayer l’installation"
+  },
+  "Actualización terminada. Tus máquinas registradas se conservaron.": {
+    "en": "Installation complete. Registered printers were preserved.",
+    "fr": "Installation terminée. Les imprimantes enregistrées ont été conservées."
+  },
+  "La instalación sigue en curso. Espera a que termine.": {
+    "en": "Installation is still running. Wait for it to finish.",
+    "fr": "L’installation est en cours. Attendez sa fin."
+  },
+  "1/8 · Verificando componentes incluidos · sin descargas": {
+    "en": "1/8 · Checking bundled components · no downloads",
+    "fr": "1/8 · Vérification des composants inclus · aucun téléchargement"
+  },
+  "2/8 · Preparando componentes de Windows incluidos": {
+    "en": "2/8 · Preparing bundled Windows components",
+    "fr": "2/8 · Préparation des composants Windows inclus"
+  },
+  "3/8 · Preparando Python incluido": {
+    "en": "3/8 · Preparing bundled Python",
+    "fr": "3/8 · Préparation de Python inclus"
+  },
+  "4/8 · Creando entorno local de compilación": {
+    "en": "4/8 · Creating local build environment",
+    "fr": "4/8 · Création de l’environnement de compilation local"
+  },
+  "5/8 · Instalando dependencias incluidas · sin internet": {
+    "en": "5/8 · Installing bundled dependencies · offline",
+    "fr": "5/8 · Installation des dépendances incluses · hors ligne"
+  },
+  "6/8 · Verificando detector y funciones conservadas": {
+    "en": "6/8 · Verifying detector and preserved functions",
+    "fr": "6/8 · Vérification du détecteur et des fonctions conservées"
+  },
+  "7/8 · Compilando Imaquina Print 3.1.4 · componentes locales": {
+    "en": "7/8 · Building Imaquina Print 3.1.4 · local components",
+    "fr": "7/8 · Compilation d’Imaquina Print 3.1.4 · composants locaux"
+  },
+  "8/8 · Instalando y conservando equipos registrados": {
+    "en": "8/8 · Installing and preserving registered printers",
+    "fr": "8/8 · Installation et conservation des imprimantes enregistrées"
+  },
+  "Esta actualización conservará tus máquinas, trabajos y calibraciones.\nSe guardará un respaldo de la base de datos antes de instalar.\nIncluye los componentes necesarios. Compila e instala sin internet.": {
+    "en": "This installation preserves existing printers, jobs and calibrations.\nA database backup will be saved before installation.\nRequired components are bundled. Builds and installs offline.",
+    "fr": "Cette installation conserve les imprimantes, travaux et étalonnages existants.\nUne sauvegarde de la base sera créée avant l’installation.\nLes composants requis sont inclus. Compilation et installation hors ligne."
+  },
+  "Reintentar análisis": {
+    "en": "Retry analysis",
+    "fr": "Réessayer l’analyse"
+  },
+  "Consultando versión…": {
+    "en": "Checking version…",
+    "fr": "Vérification de la version…"
+  },
+  "Es un registro manual; no envía instrucciones a la impresora.": {
+    "en": "This is a manual record; it sends no instructions to the printer.",
+    "fr": "Il s’agit d’un enregistrement manuel ; aucune instruction n’est envoyée à l’imprimante."
+  },
+  "en el historial": {
+    "en": "in history",
+    "fr": "dans l’historique"
+  },
+  "en tu taller": {
+    "en": "in your workshop",
+    "fr": "dans votre atelier"
+  },
+  "máquinas.": {
+    "en": "printers.",
+    "fr": "imprimantes."
+  },
+  "trabajos activos": {
+    "en": "active jobs",
+    "fr": "travaux actifs"
+  },
+  ". Espera a que termine y abre la aplicación desde su acceso directo.": {
+    "en": ". Wait for it to finish and open the app using its shortcut.",
+    "fr": ". Attendez la fin et ouvrez l’application depuis son raccourci."
+  },
+  "Para ver temperaturas, progreso y cámaras reales, abre el panel local en tu PC.": {
+    "en": "To see live temperatures, progress and cameras, open the local panel on your PC.",
+    "fr": "Pour voir les températures, la progression et les caméras réelles, ouvrez le panneau local sur votre ordinateur."
+  },
+  "Inicia el registro y envía una impresión normalmente desde Flash Studio en esta PC. Observa archivos temporales durante 120 segundos. Después descarga el informe.": {
+    "en": "Start recording and send a print normally from Flash Studio on this PC. Temporary files are observed for 120 seconds. Then download the report.",
+    "fr": "Démarrez l’enregistrement et envoyez normalement une impression depuis Flash Studio sur cet ordinateur. Les fichiers temporaires sont observés pendant 120 secondes. Téléchargez ensuite le rapport."
+  },
+  "El perfil contiene coeficientes y estadísticas compactas, sin el historial de pesajes. Coloca perfil_consumo.json junto a COMPILAR_EXE.bat antes de compilar para otra PC.": {
+    "en": "The profile contains coefficients and compact statistics, without weighing history. Place perfil_consumo.json beside COMPILAR_EXE.bat before building for another PC.",
+    "fr": "Le profil contient des coefficients et des statistiques compactes, sans historique des pesées. Placez perfil_consumo.json à côté de COMPILAR_EXE.bat avant de compiler pour un autre ordinateur."
+  },
+  "Exporta tus registros para trasladarlos entre el panel local y el panel en línea. Importar combina los registros por su identificador.": {
+    "en": "Export records to move them between the local and online panels. Import merges records by their identifier.",
+    "fr": "Exportez vos données pour les transférer entre les panneaux local et en ligne. L’importation fusionne les enregistrements selon leur identifiant."
+  },
+  "Pesa todo el material del trabajo, una sola vez por categoría, sin carrete. Para mezclas de distintos materiales se guarda la comparación, pero no se aprende un factor por material con pesos agregados.": {
+    "en": "Weigh all job material once per category, without the spool. For mixed materials the comparison is saved, but combined weights cannot determine a factor for each material.",
+    "fr": "Pesez tout le matériau du travail une seule fois par catégorie, sans bobine. Pour les mélanges, la comparaison est conservée, mais des poids regroupés ne permettent pas d’établir un facteur par matériau."
+  },
+  "Los datos en vivo se consultan en el panel local. El panel en línea y el local guardan registros separados: usa los respaldos para trasladar trabajos. No hay sincronización automática ni acceso remoto a tus máquinas.": {
+    "en": "Live data is viewed in the local panel. Local and online panels keep separate records: use backups to transfer jobs. There is no automatic synchronization or remote printer access.",
+    "fr": "Les données en direct sont consultées dans le panneau local. Les panneaux local et en ligne conservent des données séparées : utilisez les sauvegardes pour transférer les travaux. Il n’y a ni synchronisation automatique ni accès distant aux imprimantes."
+  },
+  "PC e iPhone comparten los mismos datos y cámaras. Mantén Imaquina Print abierto en Windows; puedes minimizarlo. Si Windows solicita acceso de red, permite redes privadas.": {
+    "en": "PC and iPhone share the same data and cameras. Keep Imaquina Print open on Windows; you can minimize it. If Windows requests network access, allow private networks.",
+    "fr": "L’ordinateur et l’iPhone partagent les mêmes données et caméras. Gardez Imaquina Print ouvert sous Windows ; vous pouvez le réduire. Si Windows demande un accès réseau, autorisez les réseaux privés."
+  },
+  "Carga el G-code exacto de este trabajo. Se vincula al nombre de la impresión activa al cargarlo. El avance es estimado por porcentaje; en equipos con capas fiables puede seguir la capa reportada. Arrastra para girar. La boquilla animada recorre las trayectorias del archivo. Su posición es simulada: no comprueba la extrusión ni representa la posición real. Usa Reproducir / detener para una demostración local a velocidad ×30.": {
+    "en": "Load this job’s exact G-code. It is linked to the active print name when loaded. Progress is estimated from percentage; reliable layer telemetry can follow the reported layer. Drag to rotate. The animated nozzle follows file paths. Its position is simulated: it does not verify extrusion or represent exact physical position. Use Play / stop for a local ×30 demonstration.",
+    "fr": "Chargez le G-code exact de ce travail. Il est lié au nom de l’impression active lors du chargement. La progression est estimée par pourcentage ; une télémétrie fiable peut suivre la couche rapportée. Faites glisser pour tourner. La buse animée suit les trajectoires du fichier. Sa position est simulée : elle ne vérifie pas l’extrusion et ne représente pas une position physique exacte. Utilisez Lecture / arrêt pour une démonstration locale à vitesse ×30."
+  },
+  "La torre previamente observada desapareció de su posición prevista": {
+    "en": "The previously observed tower disappeared from its expected position",
+    "fr": "La tour précédemment observée a disparu de sa position prévue"
+  },
+  "Material impreso previamente observado desapareció o se desplazó": {
+    "en": "Previously observed printed material disappeared or moved",
+    "fr": "Du matériau imprimé précédemment observé a disparu ou s’est déplacé"
+  },
+  "Preparación: sin evidencia nativa de primera deposición": {
+    "en": "Preparation: no native first-deposition evidence",
+    "fr": "Préparation : aucune preuve native du premier dépôt"
+  },
+  "Esperando imagen y capa recientes": {
+    "en": "Waiting for a recent image and layer reading",
+    "fr": "En attente d’une image et d’une lecture de couche récentes"
+  },
+  "Esperando G-code del trabajo actual": {
+    "en": "Waiting for the current job’s G-code",
+    "fr": "En attente du G-code du travail actuel"
+  },
+  "Calibra la cámara una vez para comparar las capas": {
+    "en": "Calibrate the camera once to compare layers",
+    "fr": "Étalonnez la caméra une fois pour comparer les couches"
+  },
+  "La primera capa debe terminar antes de comparar": {
+    "en": "The first layer must finish before comparison",
+    "fr": "La première couche doit être terminée avant la comparaison"
+  },
+  "Cama parcialmente oculta: se necesitan al menos tres esquinas observables": {
+    "en": "Bed partly hidden: at least three visible corners are required",
+    "fr": "Plateau partiellement masqué : au moins trois coins visibles sont nécessaires"
+  },
+  "Esperando dos imágenes con una referencia estable de cama": {
+    "en": "Waiting for two images with a stable bed reference",
+    "fr": "En attente de deux images avec une référence de plateau stable"
+  },
+  "Comparación de capas no disponible; detector original activo": {
+    "en": "Layer comparison unavailable; original detector active",
+    "fr": "Comparaison des couches indisponible ; détecteur original actif"
+  },
+  "Objeto o material nuevo fuera de las trayectorias previstas en la cama": {
+    "en": "New object or material outside expected bed paths",
+    "fr": "Nouvel objet ou matériau hors des trajectoires prévues sur le plateau"
+  },
+  "Material desplazado o protuberancia fuera del volumen previsto hasta la capa actual; revisa la zona marcada": {
+    "en": "Displaced material or protrusion outside the volume expected through the current layer; inspect the marked area",
+    "fr": "Matériau déplacé ou protubérance hors du volume prévu jusqu’à la couche actuelle ; vérifiez la zone marquée"
+  },
+  "Falta un soporte visible previsto en su posición del G-code; puede haberse desprendido o desplazado": {
+    "en": "An expected visible support is missing from its G-code position; it may have detached or moved",
+    "fr": "Un support visible prévu est absent de sa position G-code ; il peut s’être décollé ou déplacé"
+  },
+  "Capa terminada comparada: sin anomalía visual suficiente": {
+    "en": "Completed layer compared: insufficient visual evidence of an anomaly",
+    "fr": "Couche terminée comparée : preuves visuelles insuffisantes d’une anomalie"
+  },
+  "Latencia de origen no medida; comparación visual sin ajuste del reloj": {
+    "en": "Source latency not measured; visual comparison does not adjust the clock",
+    "fr": "Latence à la source non mesurée ; la comparaison visuelle ne règle pas l’horloge"
+  },
+  "Masa nueva respecto a la boquilla limpia, persistente y solidaria al movimiento del cabezal": {
+    "en": "New mass compared with the clean nozzle, persistent and moving with the head",
+    "fr": "Nouvelle masse par rapport à la buse propre, persistante et solidaire de la tête"
+  },
+  "Activa acceso LAN / desarrollador y copia la IP. El puerto se comprueba automáticamente; la clave API solo hace falta si el servidor la exige.": {
+    "en": "Enable LAN / developer access and copy the IP. The port is checked automatically; an API key is needed only if the server requires it.",
+    "fr": "Activez l’accès LAN / développeur et copiez l’adresse IP. Le port est vérifié automatiquement ; une clé API est nécessaire seulement si le serveur l’exige."
+  },
+  "Conecta el equipo a tu red. Se comprueba su servidor Moonraker. La cámara requiere una URL JPEG / MJPEG local.": {
+    "en": "Connect the printer to your network. Its Moonraker server is checked. The camera needs a local JPEG / MJPEG URL.",
+    "fr": "Connectez l’imprimante à votre réseau. Son serveur Moonraker est vérifié. La caméra nécessite une URL JPEG / MJPEG locale."
+  },
+  "Conexión al servidor Klipper / Moonraker de tu instalación. Usa su IP, no una dirección de servicios en la nube.": {
+    "en": "Connect to your installation’s Klipper / Moonraker server. Use its IP, not a cloud service address.",
+    "fr": "Connectez-vous au serveur Klipper / Moonraker de votre installation. Utilisez son adresse IP, pas celle d’un service infonuagique."
+  },
+  "Copia IP, número de serie y código LAN. Se conservan las lecturas independientes de cabezales cuando el firmware las reporta.": {
+    "en": "Copy the IP, serial number and LAN code. Separate head readings are preserved when reported by firmware.",
+    "fr": "Copiez l’adresse IP, le numéro de série et le code LAN. Les lectures distinctes des têtes sont conservées lorsque le micrologiciel les rapporte."
+  },
+  "Copia IP, número de serie y código de acceso LAN de la pantalla. Cámara opcional según el equipo.": {
+    "en": "Copy the IP, serial number and LAN access code from the screen. Camera availability depends on the printer.",
+    "fr": "Copiez l’adresse IP, le numéro de série et le code LAN affichés à l’écran. La caméra est facultative selon l’imprimante."
+  },
+  "El adaptador Bambu LAN todavía no está implementado. Este perfil permite identificar el equipo, sin prometer telemetría o pausa por IA.": {
+    "en": "The Bambu LAN adapter is not implemented yet. This profile identifies the printer without promising telemetry or AI pause.",
+    "fr": "L’adaptateur Bambu LAN n’est pas encore implémenté. Ce profil identifie l’imprimante sans promettre de télémétrie ni de pause par IA."
+  },
+  "El protocolo TCP antiguo todavía no está implementado. Este perfil no usa FlashForge HTTP.": {
+    "en": "The legacy TCP protocol is not implemented yet. This profile does not use FlashForge HTTP.",
+    "fr": "L’ancien protocole TCP n’est pas encore implémenté. Ce profil n’utilise pas FlashForge HTTP."
+  },
+  "El protocolo nativo SDCP / MQTT todavía no está implementado. Registro sin conexión.": {
+    "en": "The native SDCP / MQTT protocol is not implemented yet. Offline registration only.",
+    "fr": "Le protocole natif SDCP / MQTT n’est pas encore implémenté. Enregistrement hors ligne uniquement."
+  },
+  "En la pantalla: Ajustes → Red / modo LAN. Copia IP, número de serie y código de acceso. La cámara se detecta automáticamente.": {
+    "en": "On the screen: Settings → Network / LAN mode. Copy the IP, serial number and access code. The camera is detected automatically.",
+    "fr": "À l’écran : Paramètres → Réseau / mode LAN. Copiez l’adresse IP, le numéro de série et le code d’accès. La caméra est détectée automatiquement."
+  },
+  "Monitoreo experimental del firmware original. La conexión y los campos dependen del firmware; no admite pausa automática por IA.": {
+    "en": "Experimental monitoring of stock firmware. Connection and fields depend on firmware; automatic AI pause is not supported.",
+    "fr": "Surveillance expérimentale du micrologiciel d’origine. La connexion et les champs dépendent du micrologiciel ; la pause automatique par IA n’est pas prise en charge."
+  },
+  "Para equipos con Moonraker ya habilitado. Esta opción no instala ni modifica firmware.": {
+    "en": "For printers with Moonraker already enabled. This option does not install or modify firmware.",
+    "fr": "Pour les imprimantes où Moonraker est déjà activé. Cette option n’installe ni ne modifie le micrologiciel."
+  },
+  "Para una instalación compatible de Moonraker. IP del servidor y clave API si está protegida.": {
+    "en": "For a compatible Moonraker installation. Use the server IP and an API key if protected.",
+    "fr": "Pour une installation Moonraker compatible. Utilisez l’adresse IP du serveur et une clé API si l’accès est protégé."
+  },
+  "PrusaLink directo todavía no está implementado en esta versión. Puede registrarse sin conexión o usar un servidor OctoPrint compatible ya instalado.": {
+    "en": "Direct PrusaLink is not implemented in this version. Register offline or use an existing compatible OctoPrint server.",
+    "fr": "PrusaLink direct n’est pas implémenté dans cette version. Enregistrez hors ligne ou utilisez un serveur OctoPrint compatible déjà installé."
+  },
+  "Requiere que Moonraker esté disponible en el equipo. Introduce la IP; se comprueban puertos habituales.": {
+    "en": "Moonraker must be available on the printer. Enter the IP; common ports are checked.",
+    "fr": "Moonraker doit être disponible sur l’imprimante. Saisissez l’adresse IP ; les ports habituels sont vérifiés."
+  },
+  "Sin conexión de red ni vigilancia automática de impresión.": {
+    "en": "No network connection or automatic print monitoring.",
+    "fr": "Sans connexion réseau ni surveillance automatique des impressions."
+  },
+  "Solo con Rinkhals / Moonraker instalado y accesible. El firmware original no usa este adaptador.": {
+    "en": "Only with Rinkhals / Moonraker installed and accessible. Stock firmware does not use this adapter.",
+    "fr": "Uniquement avec Rinkhals / Moonraker installé et accessible. Le micrologiciel d’origine n’utilise pas cet adaptateur."
+  },
+  "Solo si el firmware expone Moonraker. La prueba verifica el servicio antes de guardar.": {
+    "en": "Only if firmware exposes Moonraker. The test verifies the service before saving.",
+    "fr": "Uniquement si le micrologiciel expose Moonraker. Le test vérifie le service avant l’enregistrement."
+  },
+  "Usa la IP del servidor OctoPrint y su clave API. No es una conexión directa al firmware de todas las impresoras.": {
+    "en": "Use the OctoPrint server IP and API key. This is not a direct firmware connection for every printer.",
+    "fr": "Utilisez l’adresse IP du serveur OctoPrint et sa clé API. Ce n’est pas une connexion directe au micrologiciel de toutes les imprimantes."
+  },
+  "Usa la IP del servidor RatOS / Moonraker. La configuración del firmware determina las herramientas disponibles.": {
+    "en": "Use the RatOS / Moonraker server IP. Firmware configuration determines available tools.",
+    "fr": "Utilisez l’adresse IP du serveur RatOS / Moonraker. La configuration du micrologiciel détermine les outils disponibles."
+  },
+  "Se encontraron datos anteriores. ¿Quieres conservarlos? Sí: conserva impresoras, trabajos, calibraciones y preferencias. No: elimina esos datos y sus respaldos al terminar la instalación, para comenzar desde cero. Cancelar: no inicia la instalación.": {
+    "en": "Previous data was found. Keep it? Yes: keep printers, jobs, calibrations and preferences. No: delete those data and their backups after installation to start fresh. Cancel: do not start installation.",
+    "fr": "Des données antérieures ont été trouvées. Les conserver ? Oui : conserver imprimantes, travaux, calibrages et préférences. Non : supprimer ces données et leurs sauvegardes après l’installation pour repartir de zéro. Annuler : ne pas lancer l’installation."
+  },
+  "Datos de la instalación anterior": {
+    "en": "Previous installation data",
+    "fr": "Données de l’installation précédente"
+  },
+  "Instalación limpia terminada. Al abrir se iniciará la configuración.": {
+    "en": "Clean installation complete. Setup will begin when you open the application.",
+    "fr": "Installation propre terminée. La configuration commencera à l’ouverture."
+  },
+  "Imaquina Print 3.2.0-test · Actualización": {
+    "en": "Imaquina Print 3.2.0-test · Installation",
+    "fr": "Imaquina Print 3.2.0-test · Installation"
+  },
+  "Centro de operación de granja de impresión · v3.2.0-test": {
+    "en": "Print farm operations center · v3.2.0-test",
+    "fr": "Centre de gestion de ferme d’impression · v3.2.0-test"
+  },
+  "7/8 · Compilando Imaquina Print 3.2.0-test · componentes locales": {
+    "en": "7/8 · Building Imaquina Print 3.2.0-test · local components",
+    "fr": "7/8 · Compilation d’Imaquina Print 3.2.0-test · composants locaux"
+  },
+  "Imaquina Print 3.2.18-test · Actualización": {
+    "en": "Imaquina Print 3.2.18-test · Installation",
+    "fr": "Imaquina Print 3.2.18-test · Installation"
+  },
+  "Centro de operación de granja de impresión · v3.2.18-test": {
+    "en": "Print farm operations center · v3.2.18-test",
+    "fr": "Centre de gestion de ferme d’impression · v3.2.18-test"
+  },
+  "7/8 · Compilando Imaquina Print 3.2.18-test · componentes locales": {
+    "en": "7/8 · Building Imaquina Print 3.2.18-test · local components",
+    "fr": "7/8 · Compilation d’Imaquina Print 3.2.18-test · composants locaux"
+  }
+}

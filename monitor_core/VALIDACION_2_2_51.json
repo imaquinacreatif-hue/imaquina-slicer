@@ -1,0 +1,42 @@
+{
+  "version": "2.2.51",
+  "base": "2.2.50",
+  "changedFunctionalFiles": [
+    "models.js: visual map validation/pose identity/color/cache only",
+    "panel.js: per-task visual evidence, scene, label, both export buttons"
+  ],
+  "testsPassed": [
+    "test_single_tool_assignment_51.cjs",
+    "test_monotonic_start_50.cjs",
+    "test_tool_pattern_pacing_49.cjs",
+    "test_join_running_46.cjs",
+    "test_active_head_45.cjs",
+    "test_pickup_pause_44.cjs",
+    "test_layer_playback_40.cjs"
+  ],
+  "inputSha256": "e9318a7f00035d8e99c01eaf42a7298282c217a1b0674c08d18532df4cd479a6",
+  "realInput": {
+    "layers": 102,
+    "logicalTools": [
+      2
+    ],
+    "toolChanges": 0,
+    "nativeSlot": 4,
+    "nativeHotHead": 4,
+    "color": "grey"
+  },
+  "preserved": [
+    "complete parser output on actual lavadero",
+    "same XYZ/extrusion/duration/2s pickup/purge",
+    "clock50 byte-identical",
+    "all functional Python/backend byte-identical",
+    "multi-tool and AD5X behavior without visual map"
+  ],
+  "limitations": [
+    "Physical Windows/printer run not performed",
+    "Mapping is a corroborated visual estimate, not firmware-reported activeTool",
+    "Only one extrusion tool with no tool-change events; no general multicolor remapping",
+    "Requires two distinct fresh polls at least2.5seconds apart; stale/ambiguous/contradictory data rejects assignment"
+  ],
+  "backendTests": "146 passed on49; all backend functional code identical; not rerun on51"
+}

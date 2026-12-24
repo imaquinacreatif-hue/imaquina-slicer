@@ -1,0 +1,56 @@
+{
+  "version": "4.2.8-test",
+  "installedReported": "4.2.6-test",
+  "sourceBase": "4.2.7-test",
+  "job": "BINGOSPOOL_ALL+PARTS_NESTED_v1_PLA_4h46m.gcode",
+  "reportPrinter": "printer-19ab7f0e50e94a0293810cc3947b457f",
+  "suppliedLF": {
+    "bytes": 32095633,
+    "sha256": "d18021d7c592eaac2afcf5fdcc41597356da1efe6ae907ec09640b363432955a"
+  },
+  "sameContentCRLF": {
+    "bytes": 33383732,
+    "sha256": "904cc54bf4e8dd8104e86ece283312f2f9d1a6c2adc73124f0bbf2f920746587",
+    "matchesReport": true
+  },
+  "observedReport": {
+    "layers": 390,
+    "moves": 1001955,
+    "nativeElapsed": 956.5327169559996,
+    "baseClockTime": 835.9135000000747,
+    "displayTime": 0.43861056114825775,
+    "nativePosition": [
+      178.6621,
+      163.8391,
+      3.0941
+    ],
+    "firstLayerGcodeZ": 0.25,
+    "toolHeadMap": {}
+  },
+  "reproducedCause": "Native phase matching cannot confirm a logical tool; live XYZ are not established as comparable G-code coordinates. Do not guess an offset or physical mapping.",
+  "controlledNewFields": [
+    "gcode_move.gcode_position",
+    "gcode_move.position",
+    "toolhead.position",
+    "exclude_object.current_object"
+  ],
+  "primarySemanticsSource": "https://www.klipper3d.org/Status_Reference.html",
+  "unchangedFunctionalScope": [
+    "geometry and orientation",
+    "file parser and duration formulas",
+    "base command clock and continuous timing function",
+    "FlashForge stock connector",
+    "bidirectional connection recovery",
+    "discovery427",
+    "camera acquisition",
+    "AI and thresholds",
+    "printer controls",
+    "recordings",
+    "calibration",
+    "all67 offline dependencies"
+  ],
+  "physicalPrinterVerified": false,
+  "windowsInstallationVerified": false,
+  "physicalSynchronizationVerified": false,
+  "generalPerformanceOptimization": false
+}

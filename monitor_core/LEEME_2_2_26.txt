@@ -1,0 +1,57 @@
+IMAQUINA PRINT 2.2.26 — ESTADO REAL DE IA, SENSORES DE CERRAMIENTO Y VELOCIDAD
+
+Cierra Imaquina Print e instala Imaquina_Print_2_2_26_Actualizacion.exe.
+Se conservan tus máquinas, registros, G-code, color/spool y exclusiones.
+
+DETECCIÓN Y APROBACIONES
+En la conversación el último reporte explícito de detección de espagueti
+correcta corresponde a 2.2.16, y la exclusión fue aprobada después de 2.2.22.
+Se compararon los archivos: vision.py, native_detector.py y creator_inference.py
+actuales ya coinciden con 2.2.16. No se cambia modelo, umbral, pausa automática
+ni se anuncia una restauración ficticia que resolvería por sí sola el fallo.
+vision_regions.py y creator_ui.js conservan las exclusiones actuales.
+
+Se prueba la ruta de vigilancia con contexto y programación auxiliar reales,
+sin calibración de cama: la revisión auxiliar reporta calibration-required,
+y una puntuación alta controlada sí genera el incidente de espagueti. Por sí
+solo ese aviso no bloquea la ruta probada. El reconocimiento físico aún requiere
+conocer la puntuación del modelo en la imagen que está recibiendo realmente.
+
+Debajo de la cámara aparecen el estado de espagueti y su última confianza
+separados del mensaje de comparación de capas. No se presenta como activo
+un análisis desactivado, fallido o que lleva más de diez segundos sin actualizar.
+
+COMPROBAR IA CON LA CÁMARA
+El botón analiza el MISMO JPEG real tres veces: original, con exclusiones
+manuales y con exclusiones efectivas. Muestra puntuaciones, umbral, estado
+y activación de la vigilancia. La comprobación no genera incidentes ni envía
+órdenes de pausa/reanudación. Permite distinguir un fallo de lectura/motor,
+una exclusión que elimina la señal o falta de reconocimiento del modelo.
+Descargar resultado e imagen genera comprobacion-ia-camara.json para revisarlo.
+La última comprobación se conserva sin imagen en el diagnóstico general;
+la imagen solo está en la respuesta y en la descarga elegida por el usuario.
+Hay una sola comprobación simultánea por impresora para no crear colas.
+
+PUERTA Y CUBIERTA
+Los campos explícitos doorStatus, coverStatus, lidStatus o topCoverStatus con
+valor open/opened se convierten en avisos nativos visibles en la ventana existente.
+En Creator 5 Pro doorStatus es un sensor combinado: se muestra Puerta o cubierta
+abierta. No se identifica una tapa concreta si la impresora no la distingue.
+No se inventan mensajes para valores desconocidos ni para modelos sin ese sensor,
+como AD5X y Creator 5 base. Cerrar resuelve el estado; reabrir crea un aviso nuevo.
+
+VELOCIDAD
+Para Creator se lee currentPrintSpeed directamente del JSON nativo, evitando
+depender solo del valor del SDK. Un número positivo se presenta en mm/s.
+Si informa cero durante printing, se indica sin lectura válida en mm/s y se
+conserva el cero original en speedReported. printSpeedAdjust se muestra aparte
+como porcentaje: no se convierte en mm/s ni se obtiene una velocidad del G-code.
+El adaptador AD5X conserva sus campos anteriores.
+
+VALIDACIÓN Y PENDIENTES
+46 pruebas Python y cuatro suites JavaScript: independencia sin calibración,
+scores de la misma imagen, ninguna orden de impresora en la comprobación,
+campos de sensores, velocidad nativa y porcentual, G-code y datos preservados.
+Las pruebas de incidentes usan puntuaciones controladas, no un reconocimiento
+físico de espagueti. No se afirma que esta entrega haya resuelto el lag o todos
+los textos de la pantalla del firmware. No se cambian cámaras ni firmware.

@@ -1,0 +1,12 @@
+IMAQUINA PRINT 2.0.6
+
+Corrección preventiva del consumo:
+- No suma el contador histórico anterior al inicio observado de una impresión parcial ni después de una ausencia prolongada.
+- Excluye intervalos de más de 15 segundos, reinicios del contador, saltos de más de 10 metros por lectura y cambios de archivo. Marca el consumo como parcial; no extrapola los intervalos omitidos.
+- Conserva hasta 32 anomalías con los contadores anterior y posterior. Exportar lectura incluye las sesiones de la impresora para investigar sin enviar la base de datos ni claves de acceso.
+- Los trabajos con cortes o saltos no entrenan la calibración. El historial anterior se conserva; no se reconstruyen retrospectivamente contadores que no se guardaron.
+- No modifica firmware, conexiones de cámara ni parámetros de impresión.
+
+Actualización: descomprime en una carpeta nueva, ejecuta COMPILAR_EXE.bat, cierra Imaquina Print e instala salida/Imaquina_Print_Setup.exe. Conserva configuración e historial. Recarga el panel del iPhone.
+
+Validación: cinco pruebas de continuidad del contador, tres de conversión de masa, cuatro de evidencia de slots y sintaxis JavaScript. El EXE requiere compilación en Windows; los gramos deben validarse en el taller mediante pesaje total de trabajos completos.

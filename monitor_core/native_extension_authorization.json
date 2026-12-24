@@ -1,0 +1,10 @@
+{
+  "originalSHA256": "cad2ad72075a3b628355fd04d3a362f23c8850824430d67f43f69b18da66f712",
+  "protectedMethods": {
+    "__init__": "84cad2367e988c125cbf9e2669d315a2d7ad999a23e3bbd5c463d71b6d83beab",
+    "load": "e3208eef7eca05dfc86a70d2252d5f17d5f639af538308baed28a3eb4cc764a8"
+  },
+  "reason": "Autorizaci\u00f3n expl\u00edcita usuario 12 octubre de incorporar la mejora de detalle",
+  "newHelper": "spaghetti_detail.py",
+  "functionFingerprintAlgorithm": "canonical-ast-json-v1; compatible Python 3.11/3.12/3.13; empty type_params normalized"
+}

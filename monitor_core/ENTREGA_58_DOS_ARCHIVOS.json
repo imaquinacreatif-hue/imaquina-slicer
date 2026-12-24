@@ -1,0 +1,21 @@
+{
+  "version": "2.2.58",
+  "firstFile": "Imaquina_Print_2_2_58_Instalar.exe",
+  "secondFile": "Imaquina_Print_2_2_58_Datos.bin",
+  "prefixBytes": 9589,
+  "reconstructedSha256": "aca11cf2fd2d90d39f5b8091cac0dc739d1738d2c1e233e903f9c1d0065994c4",
+  "reconstructedBytes": 702802276,
+  "validation": "Wrapper command same allocated length; pinned x64 PE launcher; reconstruction hash identical to full verified offline installer; Windows execution not performed",
+  "files": [
+    {
+      "name": "Imaquina_Print_2_2_58_Instalar.exe",
+      "bytes": 350009589,
+      "sha256": "693030c9939e2fdf97d0612d5d0fe0bef82b9aa2b32dd463eee8cad3c940edd3"
+    },
+    {
+      "name": "Imaquina_Print_2_2_58_Datos.bin",
+      "bytes": 352802276,
+      "sha256": "cdca0fef8fd1a3575966a9ea48cf6bf02404e36ff54bbf9114cf083b69b6ce4c"
+    }
+  ]
+}

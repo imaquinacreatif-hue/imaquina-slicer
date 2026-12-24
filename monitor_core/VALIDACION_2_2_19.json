@@ -1,0 +1,18 @@
+{
+  "version": "2.2.19",
+  "pythonTests": 15,
+  "javascriptSuites": 4,
+  "passed": [
+    "test_version_19.py",
+    "test_release_17.py",
+    "test_creator_endpoints.py",
+    "test_native_notices_18.py",
+    "test_version_badge_19.cjs",
+    "test_follow_v16.cjs",
+    "test_camera_worker_18.cjs",
+    "test_camera_surface_18.cjs"
+  ],
+  "limitations": [
+    "Windows installer and physical printer not executed in this environment"
+  ]
+}

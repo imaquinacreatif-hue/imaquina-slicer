@@ -1,0 +1,55 @@
+{
+  "modelSha256": "0a6ebd8e30dbf6a450c50f9c0a5406f04ba7eb1c99fd5996e888c78bb383b9aa",
+  "imageSha256": "d1e5a56f0982bf2ab5bed594bf8b219bcda70151c8d4e37d76c0465c40c0fcfa",
+  "versions": {
+    "onnxruntime": "1.23.2",
+    "opencv": "4.13.0",
+    "numpy": "2.2.6"
+  },
+  "results": [
+    {
+      "name": "original",
+      "confidence": 0.13951444625854492,
+      "localization": {
+        "region": {
+          "x": 0.875622933357954,
+          "y": 0.35681944489479067,
+          "w": 0.0707189179956913,
+          "h": 0.046310991048812866
+        },
+        "confidence": 0.13951444625854492,
+        "method": "native-model-detail-box"
+      }
+    },
+    {
+      "name": "manual-exclusions",
+      "confidence": 0.12586233019828796,
+      "localization": {
+        "region": {
+          "x": 0.8682349272072315,
+          "y": 0.35874751607577005,
+          "w": 0.08015735074877739,
+          "h": 0.04254065950711568
+        },
+        "confidence": 0.12586233019828796,
+        "method": "native-model-detail-box"
+      }
+    },
+    {
+      "name": "excluded-spaghetti",
+      "confidence": 0.0,
+      "localization": null
+    },
+    {
+      "name": "healthy-part",
+      "confidence": 0.0,
+      "localization": null
+    },
+    {
+      "name": "empty-bed",
+      "confidence": 0.0,
+      "localization": null
+    }
+  ],
+  "limitations": "Replay of prior user camera evidence; not a new physical printer alert or native Windows run."
+}

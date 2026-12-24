@@ -1,0 +1,25 @@
+{
+  "status": "draft-needs-exact-job",
+  "base": "published4.2.9-test",
+  "changedExistingFiles": [
+    "gcode_timing.js",
+    "AGENTS.md"
+  ],
+  "unchangedExistingFiles": 1281,
+  "controlledRegression": {
+    "passed": true,
+    "actualReportGuardReproduced": true,
+    "controlled55LayerTwoToolRecovery": true,
+    "physicalHeadInferred": false,
+    "physicalPrinterVerified": false,
+    "exactUserJobAvailable": false
+  },
+  "exactRequiredFile": "BINGOSPOOL_ALL+PARTS_NESTED_v1_PLA_3h57m.gcode",
+  "expectedCachedBytes": 33015225,
+  "expectedCachedSHA256": "6de8260185d3fe50b04405115d4ece5c5bf4bc94cd6c625fe83abef13020f574",
+  "installerProduced": false,
+  "fullRegressionGateExecuted": false,
+  "physicalVerified": false,
+  "historicalDraftCheckpoint": true,
+  "supersededBy": "VALIDACION_4_2_10_TEST.json"
+}

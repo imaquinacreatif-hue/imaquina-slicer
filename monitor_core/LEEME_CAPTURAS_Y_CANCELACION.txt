@@ -1,0 +1,11 @@
+v2.2.5: base 2.2.1 con captura aprobada.
+Capturas compactas; Cerrar captura / Mostrar captura no atienden la alerta
+ni alteran el reloj de pausa. Descargar conserva el JPEG original.
+Cancelar trabajo requiere confirmación, datos recientes y el mismo trabajo.
+Disponible para FlashForge desde la ficha de la máquina y desde su alerta.
+La IA conserva exactamente el modelo, detección, rearme, captura y pausa.
+El visor FlashForge recupera la ocultación de la boquilla simulada y congela
+su avance al porcentaje reportado, sin avance artificial entre lecturas.
+La formación de la pieza sigue siendo una estimación: /detail no aporta la
+posición G-code ejecutada. No hay sincronización física exacta ni se usan
+el G-code o la animación para detectar fallos. Se conservan equipos y datos.

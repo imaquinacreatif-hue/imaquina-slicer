@@ -1,0 +1,27 @@
+{
+  "version": "4.2.8-test",
+  "previous": "4.2.7-test",
+  "checkpointSha256": "64ba93f4a4fc24fc162a7895d98576ffd8e1073c4e5732dd88e6f402a672ddd3",
+  "authorizedChanges": [
+    "AGENTS.md",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "dashboard.js",
+    "fleet_protocol_manifest.json",
+    "gcode_timing.js",
+    "moonraker_transport.py",
+    "offline_manifest.json",
+    "panel.js",
+    "protocol_reference/dashboard.js",
+    "protocol_reference/gcode_timing.js",
+    "protocol_reference/panel.js",
+    "protocol_reference/translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "translations.json"
+  ],
+  "unchangedExistingFiles": 1232,
+  "scope": "Optional Moonraker commanded G-code reference with conservative object-context and two-point cold join; estimated, never physical synchronization",
+  "physicalVerified": false,
+  "windowsInstallationVerified": false
+}

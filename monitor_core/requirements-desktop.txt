@@ -1,0 +1,16 @@
+flashforge-python-api==1.6.0
+websocket-client==1.9.0
+pywebview==6.2.1
+qrcode==8.2
+
+onnxruntime==1.23.2
+opencv-python-headless==4.13.0.92
+numpy==2.2.6
+
+Pillow==12.3.0
+
+aiortc==1.14.0
+
+paho-mqtt==2.1.0
+zeroconf==0.151.5
+ifaddr==0.2.0

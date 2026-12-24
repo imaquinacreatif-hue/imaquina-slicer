@@ -1,0 +1,38 @@
+IMAQUINA PRINT 2.2.19 — IDENTIFICACIÓN Y VERIFICACIÓN DE INSTALACIÓN
+
+La interfaz de las entregas 2.2.16 a 2.2.18 conservaba la etiqueta fija v2.2.15.
+Esa etiqueta no permitía determinar qué ejecutable estaba abierto. La captura
+recibida corresponde a ese rótulo. El instalador 2.2.18 sí contenía los archivos
+2.2.18, pero no hemos comprobado los archivos instalados en tu PC.
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_19_Actualizacion.exe.
+Completa el asistente y usa «Abrir Imaquina Print» al terminar.
+La esquina inferior consulta /api/version en el programa que realmente está
+abierto y debe mostrar v2.2.19. Ya no toma la versión de un texto fijo en HTML.
+Al pasar el ratón por la versión se muestra la compilación, la ubicación del
+EXE en ejecución y el resultado de la verificación de la copia instalada.
+El instalador compara la huella SHA256 del EXE compilado con la copia instalada
+antes de completar. Registra la versión y la huella; al abrir, el programa las
+comprueba de nuevo contra su propio ejecutable. Si no coinciden, la interfaz
+indica «copia sin verificar». Si no puede consultar el programa, muestra
+«Versión sin verificar». No presenta una actualización como comprobada en ese caso.
+Los accesos directos apuntan a LocalAppData/Programs/ImaquinaPrint/ImaquinaPrint.exe.
+Se conservan los equipos y datos y se guarda un respaldo antes de instalar.
+
+CÁMARA Y AVISOS
+Esta entrega conserva las correcciones de cámara, revisión auxiliar de objetos
+y avisos de 2.2.18. No se añade otra modificación experimental de la cámara.
+No está confirmado que corregir la versión visible elimine el lag ni explique
+los avisos ausentes. Descarga «Diagnóstico de cámara y avisos» con el extrusor en
+movimiento y el mensaje visible en la pantalla de la impresora y comparte el JSON.
+Ahora también contiene la versión del proceso, su ruta y la verificación del EXE.
+El G-code aprobado permanece intacto, al igual que el detector y la pausa aprobados.
+
+VALIDACIÓN
+Pasan 15 pruebas Python y cuatro suites JavaScript seleccionadas: sustitución de
+copia antigua, rechazo de copia corrupta, comprobación de identidad en ejecución,
+endpoint y caché, integridad del G-code, streaming/diagnóstico y avisos nativos;
+y versión dinámica, seguimiento del G-code, lector y visor de cámara.
+Se verifica la estructura del EXE Windows y la integridad de su código incluido.
+No se ejecutó el instalador en Windows ni se conectó una impresora física desde
+este entorno. La comprobación en tu PC y el diagnóstico siguen siendo necesarios.

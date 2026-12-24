@@ -1,0 +1,49 @@
+COMPARACIÓN VISUAL CON EL G-CODE — DISEÑO, NO FUNCIÓN ACTIVADA
+
+Objetivo: alertar por material sobrante, material faltante y objetos extraños;
+usar las mismas tres alertas y pausa protegida del trabajo activo.
+
+1. Archivo y sincronización
+Vincular el G-code al trabajo exacto. Interpretar extrusión relativa/absoluta,
+retracciones, movimientos sin extrusión, cambios de herramienta, soportes,
+balsa, borde y torre de purga. Comparar solo lo que ya debería estar impreso.
+El porcentaje global no indica con precisión qué trayectoria se completó.
+Usar capa o posición/offset real cuando el protocolo los entregue. En AD5X
+la descarga directa y el offset real aún no están integrados: hoy se utiliza
+captura del laminador y avance estimado. No habilitar comparación automática
+cuando el archivo o la sincronización no se puedan verificar.
+
+2. Cámara fija y calibración
+Registrar tamaño de placa, orientación, posición e intrínsecos de cámara,
+distorsión y una imagen de la placa vacía. Las esquinas calibran el plano de
+la placa, pero una homografía plana no alinea objetos elevados. Proyectar la
+geometría a su altura real y respetar las superficies que la cámara puede ver.
+Recalibrar tras mover cámara, cambiar placa o modificar encuadre.
+
+3. Cabezal y oclusión
+Localizar y segmentar el conjunto móvil en cada imagen. La posición G-code
+puede ayudar, pero no basta una máscara fija ni la posición simulada actual.
+Excluir cabezal, sombras y regiones ocultas de la evaluación de faltantes.
+Una zona tapada se marca como no observable, nunca como impresión correcta.
+Volver a evaluarla cuando se despeje. Esto impide garantizar ausencia de
+extrusión inmediata si el punto de deposición queda detrás del cabezal.
+
+4. Comparación
+Construir una representación esperada por capa con anchura de línea y altura.
+Segmentar material real, comparar bordes/silueta y regiones visibles, conservar
+incertidumbre de iluminación, perspectiva y sincronización. Detectar objetos
+en áreas observables no previstas; tolerar elementos propios de la placa y
+geometrías auxiliares presentes en el G-code. Identificar discrepancias en la
+imagen para que el operador decida. No confundir parecido visual con evidencia
+de adhesión, resistencia mecánica o flujo interno.
+
+5. Evidencia para implementar y validar en la AD5X
+Necesarios: G-code exacto de una impresión, dimensiones de placa, fotografía
+de cámara vacía sin moverla, y secuencia de la propia cámara durante impresión
+normal y fallo, con capa/telemetría y tiempos correspondientes. Una foto tomada
+con el teléfono no calibra la cámara instalada. Validar cabezal excluido,
+objeto extraño, falta de material, hilos, sombras, purga, soportes y oclusión.
+Medir detecciones omitidas, falsas alertas y latencia antes de habilitar la pausa.
+
+Estado de 2.2.1: solo se ha modificado la sensibilidad y el reloj del detector
+de espagueti existente. No hay aún un motor visual de comparación geométrica.

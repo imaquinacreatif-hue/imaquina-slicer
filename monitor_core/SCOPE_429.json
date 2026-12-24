@@ -1,0 +1,26 @@
+{
+  "version": "4.2.9-test",
+  "previous": "4.2.8-test",
+  "checkpointSha256": "a729b69b84bcf0bd587b91b7218aa4d3f60ff6980f114e876f08b7968cdfb54a",
+  "authorizedChanges": [
+    "AGENTS.md",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "dashboard.js",
+    "fleet_protocol_manifest.json",
+    "gcode_timing.js",
+    "offline_manifest.json",
+    "panel.js",
+    "protocol_reference/dashboard.js",
+    "protocol_reference/gcode_timing.js",
+    "protocol_reference/panel.js",
+    "protocol_reference/translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "translations.json"
+  ],
+  "unchangedExistingFiles": 1254,
+  "scope": "Continuous display of accepted commanded G-code intervals only; visual buffering explicit, base clock/geometry/matcher/camera unchanged",
+  "physicalVerified": false,
+  "windowsInstallationVerified": false
+}

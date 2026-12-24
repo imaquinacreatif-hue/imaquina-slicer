@@ -1,0 +1,33 @@
+IMAQUINA PRINT 2.0.7 — TARJETAS DE MONITOREO Y VISTA 3D
+
+NUEVA INTERFAZ
+- Una ficha compartida para cada equipo: cámara o pieza 3D a la izquierda; porcentaje destacado, tiempos, velocidad disponible, consumo estimado, temperaturas y materiales registrados a la derecha.
+- Selecciona una o varias impresoras desde el menú. Cada ficha conserva el control para desplegar u ocultar el monitoreo.
+- Pestañas Cámara / Pieza 3D sin modificar la configuración de conexión. El módulo Cámaras mantiene una sola vista por equipo.
+- Los colores son lecturas de materiales registrados, no una afirmación del slot que está extruyendo. Solo se resalta un slot si el adaptador entrega una señal de uso confirmada.
+- Se conservan historial, pesajes, calibración y protección de continuidad del contador de v2.0.6. Los gramos siguen siendo estimados; un seguimiento con cortes es parcial.
+
+SIMULACIÓN
+Carga el G-code exacto del trabajo desde Archivo 3D. La carga local no envía código a la impresora. Con una lectura activa y reciente, el archivo se vincula al nombre del trabajo de esa impresora, aunque el exportado tenga otro nombre.
+El visor muestra trayectorias y una silueta tenue de lo que falta. Sigue el porcentaje reportado o una capa fiable. En FlashForge usa porcentaje, evitando el dato de capa que en AD5X cambia durante purgas. No es la posición real de la boquilla ni una comprobación de que se imprimió material.
+Para equipos sin cámara queda disponible la simulación, pero no hay detección visual de fallas. G-code de texto de hasta 15 MB y 150 000 segmentos; los archivos con arcos G2/G3 requieren exportar movimientos lineales. Un 3MF de proyecto sin G-code no sirve para este visor.
+
+VIGILANCIA CONSERVADA
+Se conserva el detector Obico ML local opcional y su configuración. Funciona independientemente de la ficha abierta, la vista 3D o el módulo de cámaras, usando la cámara compartida del servidor.
+La vigilancia empieza cuando hay un trabajo activo y una lectura reciente con estado printing; no espera a una capa determinada. Analiza aproximadamente cada 8 segundos por equipo, con una sola inferencia simultánea para contener el uso de CPU. No es detección instantánea ni necesariamente reconoce un fallo en la primera imagen.
+Dos análisis con confianza de al menos 90% inician un incidente. Alertas al detectar, a los 3 segundos y a los 6 segundos. Si no se atiende, solicita pausa a los 9 segundos; nunca cancela. La orden requiere telemetría reciente y el mismo trabajo activo. La pausa se considera confirmada cuando la impresora informa paused.
+La ficha muestra el estado de vigilancia y permite consultar su alcance real.
+
+ALCANCE REAL DEL DETECTOR
+El modelo instalado detecta posibles fallos tipo spaghetti. Esta entrega no añade un modelo entrenado específicamente para falta de extrusión, torre de purga caída, soportes rotos, pieza adherida a la boquilla o primera capa ausente. Algunos pueden terminar en spaghetti y generar una alerta, pero no se garantiza ni identifica su causa.
+Para ampliar esas categorías se necesitan imágenes representativas con etiquetas, ejemplos correctos y fallidos desde la cámara de cada equipo y validar el detector antes de permitir pausas automáticas por esas categorías. La simulación y el contador de filamento no prueban por sí solos una falla de extrusión.
+Sin cámara o detector operativo, el monitoreo de datos continúa, pero no existe vigilancia visual activa. Revisa el indicador y Alcance de detección. La imagen, iluminación y encuadre deben permitir ver la pieza y la torre.
+
+INSTALACIÓN
+Descomprime en una carpeta nueva. Ejecuta COMPILAR_EXE.bat con Python 3.11+ x64 en Windows, cierra Imaquina Print e instala salida\Imaquina_Print_Setup.exe. Conserva configuración e historial. Recarga el panel del iPhone.
+No modifica firmware ni habilita cambios de material, temperatura o cancelación. La detección requiere la preparación del servicio local descrita en LEEME_v2_0_0.txt; no se activa por mostrar una vista 3D.
+
+VALIDACIÓN
+Pruebas del DOM de la página completa: pestañas, cámaras únicas y reutilizadas entre módulos, vínculo del G-code, progreso estimado FlashForge, ausencia de slot activo inventado, pausa sin cancelar, alertas visibles, selección de varias máquinas y 20 refrescos conservando el estado desplegado.
+Pruebas del backend: vinculación de G-code solo con trabajos recientes, 8 pruebas de monitoreo/control y reloj real de alertas a 3/6 segundos con una sola pausa a 9 segundos. Sintaxis JS y Python verificadas.
+No se pudo ejecutar una revisión visual en Chromium en este entorno por fallo de descarga del navegador. La apariencia y el funcionamiento físico de cámara, detector y EXE requieren comprobación en Windows e iPhone.

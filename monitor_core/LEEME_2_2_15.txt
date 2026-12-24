@@ -1,0 +1,44 @@
+IMAQUINA PRINT 2.2.15 — INSTALACIÓN LIMPIA Y CÁMARAS POR EQUIPO
+
+Ejecuta Imaquina_Print_2_2_15_Instalacion_Limpia.exe en Windows de 64 bits.
+Cierra previamente Imaquina Print. Pulsa Instalar desde cero y espera a que
+termine. La ventana muestra las etapas y una barra animada. Ver registro
+permite consultar el detalle si una descarga o compilación falla.
+Requiere internet. El instalador contiene las fuentes, prepara Python si falta,
+descarga dependencias y el detector aprobado, compila e instala por usuario.
+No necesitas ejecutar COMPILAR_EXE.bat ni descomprimir archivos manualmente.
+Al terminar pulsa Abrir Imaquina Print y registra tus impresoras nuevamente.
+
+La limpieza se realiza al final de una compilación e instalación satisfactorias.
+Borra los datos de Imaquina Print en LocalAppData e AppData: equipos, conexiones,
+trabajos e historial, calibraciones, modelos importados, cachés y respaldos.
+No elimina archivos de tus laminadores, documentos ni los datos del ERP.
+Si no hay registros anteriores, continúa normalmente. No solicita confirmación
+adicional. Abrir la aplicación desde el acceso directo NO repite la limpieza.
+
+CÁMARAS
+La cámara FlashForge exige lectura reciente y válida del equipo registrado.
+Una AD5X desconectada no muestra video de una IP que ahora corresponda a otra
+máquina. Se rechazan modelos reconocidos incompatibles y IP duplicadas.
+Las imágenes se identifican por impresora y el visor descarta respuestas de
+otro identificador. Cambios de conexión/modelo y pérdida de lectura recrean o
+cierran el visor. La negociación WebRTC y los streams revisan su conexión.
+La identificación depende de la telemetría autenticada de FlashForge; no se
+inventan verificaciones de hardware no disponibles en el protocolo.
+
+Se conserva la 2.2.14, incluida su revisión por capas y exclusión de cabezales.
+Después de registrar Creator configura Calibrar cámara para comparación por
+capas. Una cámara no permite medir material oculto ni garantizar 0.2 mm.
+
+VALIDACIÓN
+Pruebas locales: equipo desconectado, IP reasignada a otro modelo, IP duplicada,
+lectura obsoleta, separación de equipos, limpieza con datos ausentes, limpieza
+repetida, protección de archivos ajenos y enlaces, cámara HTTP continua,
+respuestas WebRTC descartadas tras cierre, consumo y vinculación G-code.
+Animación G-code verificada. Archivos camera.py, vision.py, alerts.py,
+native_detector.py, ff_materials.py, models.js y deteccion_aprobada.json son
+idénticos a los de 2.2.14.
+El EXE se generó como PE x64 con subsistema gráfico e imports Windows válidos;
+se comprobó su contenido ZIP integrado e integridad SHA-256.
+No se ejecutó este EXE en Windows ni se completó allí la compilación de la
+aplicación. No se comprobó el video con tu Creator/AD5X ni iPhone físicos.

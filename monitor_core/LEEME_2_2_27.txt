@@ -1,0 +1,20 @@
+IMAQUINA PRINT 2.2.27 — Actualización
+Cierra Imaquina Print y ejecuta el EXE. Compila e instala con el asistente Windows, verifica la versión y conserva las máquinas/datos actuales.
+
+ESPAGUETI Y MENSAJES
+Rutas aprobadas en 2.2.26, exclusiones y cámara conservadas byte por byte. No se alteran sus umbrales, sensores ni funcionamiento.
+
+CUERPOS EXTRAÑOS
+La captura enviada muestra comparación inactiva por falta de calibración. Configurar cama / cámara: impresión terminada, cama vacía sin piezas u objetos ajenos, dimensiones reales y cuatro esquinas según los ejes. Guarda esa referencia individualmente por máquina; no calibres con el cuerpo extraño presente. Mantén el G-code vinculado y la comparación activada. Espera a que desaparezca el estado de calibración pendiente; se necesitan imágenes concordantes y una vista registrada de la cama para generar una anomalía. La referencia de altura es opcional para objetos fuera de trayectorias. Ninguna prueba local establece detección física de la pieza blanca: falta validar en tu máquina.
+
+VELOCIDAD
+El panel incluye la velocidad reportada nativa actual y el porcentaje de ajuste separado. El firmware de la captura devuelve currentPrintSpeed=0 mientras imprime; se muestra 0 mm/s sin confirmar, no una velocidad inventada ni tomada del G-code. Esto no demuestra velocidad real cero y la lectura física sigue pendiente si ese campo no cambia.
+
+CAMBIOS DE CABEZAL EN G-CODE
+Detecta T diferentes después de iniciar la extrusión; selección inicial y T repetidos no añaden cambios. Usa machine_tool_change_time declarado por el G-code, o el tiempo medido guardado en Simular cambios de cabezal. No se asigna un valor arbitrario cuando falta ese dato: el panel avisa que falta configurar tiempo interno.
+El tiempo guardado es adicional por macro interna: NO incluir recorridos G0/G1 ni G4 ya escritos en el archivo. Sus movimientos se conservan y las esperas G4 dentro del bloque de cambio se cuentan una vez. Las posiciones opcionales X/Y de ambos cabezales permiten representar depósito, traslado, recogida y regreso; es un recorrido simulado simplificado, no medición real del firmware. Sin posiciones representa la espera y declara recorrido interno desconocido. Ajustar tiempo no garantiza sincronía exacta sin telemetría del movimiento real.
+Geometría de extrusión, carga, captura, vinculación, arcos, colores y seguimiento por capa conservados. El único cambio temporal corresponde al cambio de cabezal. No se envían movimientos ni cambios de herramienta a la impresora.
+La función está disponible para máquinas actuales y futuras; tiempos y posiciones, como calibración de cámara, se guardan por máquina. En máquinas con cambio de filamento sin cabezales independientes deja posiciones vacías.
+
+VALIDACIÓN
+Pruebas de geometría diferencial, tiempo de cambio, G4, posiciones, pausa/reanudación, Worker, configuración vía HTTP y aislamiento entre impresoras. Pruebas de regresión del detector, avisos, exclusiones, versión e instalación. Sin prueba física de impresora ni ejecución del asistente en Windows desde este entorno.

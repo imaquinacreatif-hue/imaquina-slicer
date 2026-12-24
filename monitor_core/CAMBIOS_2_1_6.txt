@@ -1,0 +1,5 @@
+Correccion de modelos antiguos: cada archivo queda vinculado al identificador de su impresion, aunque se reutilice el nombre. Se oculta el modelo anterior mientras falta el actual.
+FlashForge requiere miniatura y metadatos; no acepta por nombre un G-code local antiguo. Miniaturas base64 aceptan saltos de linea. Reintento cada 10 segundos.
+Exportar lectura y Descargar diagnostico incluyen el resultado de la captura automatica y su error.
+Compile con COMPILAR_EXE.bat e instale el EXE. Abra el programa antes de laminar. No cambie ni elimine su base de datos.
+La captura automatica en la impresora real requiere validacion: esta correccion no demuestra que la miniatura devuelta coincida con la del 3MF.

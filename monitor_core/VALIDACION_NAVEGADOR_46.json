@@ -1,0 +1,29 @@
+{
+  "version": "2.2.46",
+  "browser": "Chromium",
+  "realGcode": {
+    "layers": 93,
+    "segments": 73348,
+    "changes": 5
+  },
+  "rendered": [
+    "preview",
+    "deposit",
+    "pickup",
+    "purge",
+    "light"
+  ],
+  "app": [
+    "dashboard desktop/mobile",
+    "floor controls removed",
+    "native audio button hidden",
+    "LAN discovery from Inicio",
+    "LAN code pair",
+    "manual form from Inicio",
+    "no mobile overflow",
+    "late-join87 hides head and displays86 completed layers",
+    "observed88 starts native-layer animation"
+  ],
+  "pageErrors": [],
+  "limitations": "Mock API only; printer/Windows execution not physically validated"
+}

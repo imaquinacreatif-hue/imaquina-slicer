@@ -1,0 +1,76 @@
+{
+  "version": "3.2.0-dev",
+  "releaseStatus": "development-only",
+  "base": "3.1.4",
+  "scope": "native multibrand connector layer; existing animation/camera/inference preserved",
+  "connectors": [
+    {
+      "protocol": "creality",
+      "transport": "HTTP identity + WebSocket9999 + advertised native download",
+      "telemetry": true,
+      "job": true,
+      "automaticFileDownload": true,
+      "nativeCamera": false,
+      "liveXYZ": false,
+      "physicalHardwareVerified": false,
+      "notes": "Preserves3.1.4 native reader; discovery no longer requires simultaneous temperature/state."
+    },
+    {
+      "protocol": "prusalink",
+      "transport": "HTTP Digest or X-Api-Key APIv1",
+      "telemetry": true,
+      "job": true,
+      "automaticFileDownload": true,
+      "nativeCamera": false,
+      "liveXYZ": false,
+      "physicalHardwareVerified": false,
+      "notes": "Requires active job download reference; BGCode decoding implemented; positions available only while stationary are not live motion."
+    },
+    {
+      "protocol": "bambu",
+      "transport": "MQTT TLS8883 + implicitFTPS990",
+      "telemetry": true,
+      "job": true,
+      "automaticFileDownload": true,
+      "nativeCamera": false,
+      "liveXYZ": false,
+      "physicalHardwareVerified": false,
+      "notes": "Requires actual native storage path and unambiguous plate; serial/accesscode and firmware authorization may be required."
+    },
+    {
+      "protocol": "snapmaker-sacp",
+      "transport": "Authorized persistentTCP8888",
+      "telemetry": true,
+      "job": true,
+      "automaticFileDownload": false,
+      "nativeCamera": false,
+      "liveXYZ": false,
+      "physicalHardwareVerified": false,
+      "notes": "SACP supported families only, not U1 nativeMQTT. Current job name/line/time implemented; automatic file retrieval unimplemented."
+    },
+    {
+      "protocol": "sdcp",
+      "transport": "UDP3000 + WebSocket3030",
+      "telemetry": true,
+      "job": true,
+      "automaticFileDownload": false,
+      "nativeCamera": false,
+      "liveXYZ": false,
+      "physicalHardwareVerified": false,
+      "notes": "SDCP3 status/job; resin files are not FDM Gcode."
+    }
+  ],
+  "preservedConnectors": [
+    "flashforge",
+    "moonraker",
+    "octoprint"
+  ],
+  "unimplemented": [
+    "snapmaker-u1-native-mqtt",
+    "bambu-native-video",
+    "sacp-job-download",
+    "sdcp-job-download"
+  ],
+  "capabilityMeaning": "Implemented connector operation, not physical certification or guaranteed firmware permission",
+  "installerReady": false
+}

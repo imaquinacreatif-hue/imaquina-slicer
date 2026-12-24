@@ -1,0 +1,5 @@
+El JSON confirma captura de cuatro archivos pero rechazo de miniatura. Se agregan miniaturas incrustadas en el G-code y plate_no_light. Se compara tambien igualdad exacta de pixeles mediante OpenCV cuando cambia compresion o metadatos del PNG, sin similitud aproximada. La coincidencia debe ser unica y los metadatos seguir coincidiendo.
+Las copias anteriores se revisan automaticamente con el nuevo lector: no necesita exportar archivos ni borrar datos.
+Compile e instale como antes. Mantenga Imaquina abierto antes de laminar. Si una impresion ya esta activa y el archivo esta capturado, se reintentara automaticamente.
+Conserva limpieza al terminar, detector nativo, camaras y alertas. La prueba local de miniatura incrustada pasa; queda pendiente comprobar la respuesta fisica de la AD5X. La comparacion de pixeles requiere OpenCV, ya incluido en las dependencias del detector nativo.
+Si no vincula: Conexiones > Exportar lectura durante la impresion y Diagnostico > Descargar diagnostico.

@@ -1,0 +1,94 @@
+{
+  "version": "2.2.28",
+  "tests": [
+    {
+      "test": "test_iphone_camera_28.cjs",
+      "passed": true,
+      "output": "PASS: iPhone/iPad native MJPEG; healthy stream retained; first-frame dimensions without onload; background stop/resume and stale callback guard; PC Worker retained; async failure, Worker error and no-frame timeout switch to native once; late bitmaps released.\n"
+    },
+    {
+      "test": "test_camera_surface_18.cjs",
+      "passed": true,
+      "output": "PASS: worker canvas displays frames and measured latency, healthy checks keep connection, old workers discarded, every bitmap released, hidden surface stopped; G-code DOM untouched.\n"
+    },
+    {
+      "test": "test_camera_worker_18.cjs",
+      "passed": true,
+      "output": "PASS: split multipart headers and bodies, continuous reading while UI stalls, 100 queued source frames reduced to the newest, one bitmap in flight, no decoder queue.\n"
+    },
+    {
+      "test": "test_live_17.cjs",
+      "passed": true,
+      "output": "PASS: one continuous JPEG connection, 20 checks preserve stream, measured source FPS, stale source labeled, failure reconnects, hidden camera stops, printer ownership retained; no WebRTC or snapshot polling.\n"
+    },
+    {
+      "test": "test_creator_ui.cjs",
+      "passed": true,
+      "output": "PASS: Creator continuous MJPEG, healthy stream kept, age text absent, short outage retained, hidden stream stopped and reopened, normalized zones, summed heads, escaped floating notice, attending closes notice.\n"
+    },
+    {
+      "test": "test_follow_v16.cjs",
+      "passed": true,
+      "output": "PASS: layer telemetry wins over percent, initial purge excluded, animated path bounded to current layer, pause freezes and resumes, 20 state updates never detach live camera, camera/model identities stay separate.\n"
+    },
+    {
+      "test": "test_tool_changes_27.cjs",
+      "passed": true,
+      "output": "PASS: initial/repeated T ignored; internal change and explicit G4 counted once; docks and return simulated without extrusion; layer-start change played; pause/resume; Worker supports old and new inputs; arcs, geometry and non-change timing identical to 2.2.26.\n"
+    },
+    {
+      "test": "test_alert_exclusions_21.cjs",
+      "passed": true,
+      "output": "PASS: alert action, exact capture, acknowledgment before drawing, persistent zones, printer isolation, stale incident and pause race guards, generic machine dock hidden.\n"
+    },
+    {
+      "test": "test_detection_camera_25.py",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.029s\n\nOK\n"
+    },
+    {
+      "test": "test_uncalibrated_spaghetti_26.py",
+      "passed": true,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.023s\n\nOK\n"
+    },
+    {
+      "test": "test_checks_endpoint_26.py",
+      "passed": true,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.515s\n\nOK\n"
+    },
+    {
+      "test": "test_version_19.py",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.516s\n\nOK\n"
+    }
+  ],
+  "protectedFilesIdenticalTo27": [
+    "panel.js",
+    "models.js",
+    "parse_worker.js",
+    "bridge.py",
+    "vision.py",
+    "alerts.py",
+    "native_detector.py",
+    "creator_inference.py",
+    "creator_support.py",
+    "creator_ui.js",
+    "vision_regions.py",
+    "creator_checks.py",
+    "creator_checks.js",
+    "tool_changes.py",
+    "tool_changes.js",
+    "layer_audit.py",
+    "layer_camera.py",
+    "layer_inspection.py",
+    "camera.py",
+    "creator_camera.py",
+    "camera_stream_worker.js",
+    "creator_consumption.py",
+    "ff_materials.py",
+    "ImaquinaPrint.spec"
+  ],
+  "actualIphoneTest": false,
+  "windowsGuiTest": false,
+  "MLScoreStubUsedInPipelineTests": true
+}

@@ -1,0 +1,16 @@
+IMAQUINA PRINT 2.1.10 — CONEXIÓN GUIADA
+
+1. Extrae el ZIP en una carpeta nueva. Ejecuta COMPILAR_EXE.bat en Windows.
+2. Al terminar, cierra Imaquina Print e instala salida/Imaquina_Print_Setup.exe.
+   El instalador conserva la base de datos del usuario.
+3. En Configurar / Agregar impresora, escribe una marca o modelo y selecciona una sugerencia.
+4. Introduce la IP local. FlashForge necesita serie y código LAN; Moonraker/OctoPrint piden clave API solo si su servidor la requiere.
+5. Usa Probar conexión o Conectar y guardar. Guardar sin probar permite registrar equipos apagados.
+
+Catálogo: 54 perfiles identificables, con indicación explícita del adaptador disponible.
+No todos los perfiles permiten conexión directa. Bambu Lab, Prusa directa y otros equipos pendientes solo se registran manualmente. Moonraker requiere que ese servidor esté instalado y accesible; no se instala firmware. Creality original sigue siendo experimental, sin pausa automática.
+La búsqueda al escribir reconoce perfiles del catálogo; no identifica físicamente una impresora escaneando la red.
+La prueba solo consulta la IP introducida; no inicia impresiones, no pausa y no activa cámaras. Para Moonraker puede comprobar 80, 7125 y 4408 si la opción está marcada. Se guarda el puerto que responde.
+La IA nativa y sus alertas se conservan. Una conexión correcta no confirma que la cámara ni la IA estén listas: usa sus pruebas independientes.
+No se incluyó ni ejecutó código de PrintFloor. Esta interfaz y el comprobador son código propio.
+Este paquete contiene fuentes y el compilador de Windows, no un EXE ya compilado. Las pruebas de software usan servicios simulados: la conexión física con tu AD5X debe comprobarse en tu PC.

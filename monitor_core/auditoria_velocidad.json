@@ -1,0 +1,51 @@
+{
+  "implementations": [
+    {
+      "version": "Imaquina_Print_v2_2_26",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_27",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_28",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_29",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_30",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_31",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_31a",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_32",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_33",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_34",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    },
+    {
+      "version": "Imaquina_Print_v2_2_35",
+      "readSpeedSHA": "c190c06fc789199fa7ab695411b38c6002a4aaf5ebfd5fc85107f543b089a7fe"
+    }
+  ],
+  "historicalConfirmation": "150 mm/s; versión exacta no recuperada",
+  "nativeEvidence": "diagnósticos9 y10: currentPrintSpeed0 mientras imprime; ajuste100%",
+  "resolution": "No se declara velocidad recuperada sin lectura positiva verificada."
+}

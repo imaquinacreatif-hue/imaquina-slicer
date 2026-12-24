@@ -1,0 +1,763 @@
+{
+  "schema": 1,
+  "core": "alfa.1",
+  "profiles": {
+    "flashforge-ad5x": {
+      "id": "flashforge-ad5x",
+      "name": "FlashForge AD5X",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": [
+        220,
+        220,
+        220
+      ],
+      "renderer": "approved-4226",
+      "kinematics": "corexy-bed-z",
+      "status": "integrated",
+      "scene": null
+    },
+    "flashforge-adventurer-5m": {
+      "id": "flashforge-adventurer-5m",
+      "name": "FlashForge Adventurer 5M",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "flashforge-adventurer-5m-pro": {
+      "id": "flashforge-adventurer-5m-pro",
+      "name": "FlashForge Adventurer 5M Pro",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "flashforge-creator-5": {
+      "id": "flashforge-creator-5",
+      "name": "FlashForge Creator 5",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "protected-4226",
+      "kinematics": "approved-c5p",
+      "status": "integrated",
+      "scene": null
+    },
+    "flashforge-creator-5-pro": {
+      "id": "flashforge-creator-5-pro",
+      "name": "FlashForge Creator 5 Pro",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "protected-4226",
+      "kinematics": "approved-c5p",
+      "status": "integrated",
+      "scene": null
+    },
+    "snapmaker-u1": {
+      "id": "snapmaker-u1",
+      "name": "Snapmaker U1",
+      "revision": 1,
+      "physicalHeads": 4,
+      "bedSize": [
+        270,
+        270,
+        270
+      ],
+      "renderer": "approved-4226",
+      "kinematics": "corexy-bed-z",
+      "status": "integrated",
+      "scene": null
+    },
+    "elegoo-neptune-4": {
+      "id": "elegoo-neptune-4",
+      "name": "Elegoo Neptune 4",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "elegoo-neptune-4-pro": {
+      "id": "elegoo-neptune-4-pro",
+      "name": "Elegoo Neptune 4 Pro",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "elegoo-neptune-4-plus": {
+      "id": "elegoo-neptune-4-plus",
+      "name": "Elegoo Neptune 4 Plus",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "elegoo-neptune-4-max": {
+      "id": "elegoo-neptune-4-max",
+      "name": "Elegoo Neptune 4 Max",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "sovol-sv06-ace": {
+      "id": "sovol-sv06-ace",
+      "name": "Sovol SV06 ACE",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "sovol-sv07": {
+      "id": "sovol-sv07",
+      "name": "Sovol SV07",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "sovol-sv07-plus": {
+      "id": "sovol-sv07-plus",
+      "name": "Sovol SV07 Plus",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "sovol-sv08": {
+      "id": "sovol-sv08",
+      "name": "Sovol SV08",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "voron-0": {
+      "id": "voron-0",
+      "name": "Voron 0",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "voron-2.4": {
+      "id": "voron-2.4",
+      "name": "Voron 2.4",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "voron-trident": {
+      "id": "voron-trident",
+      "name": "Voron Trident",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "voron-switchwire": {
+      "id": "voron-switchwire",
+      "name": "Voron Switchwire",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "ratrig-v-core-3": {
+      "id": "ratrig-v-core-3",
+      "name": "RatRig V-Core 3",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "ratrig-v-core-4": {
+      "id": "ratrig-v-core-4",
+      "name": "RatRig V-Core 4",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "qidi-x-plus-3": {
+      "id": "qidi-x-plus-3",
+      "name": "Qidi X-Plus 3",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "qidi-x-max-3": {
+      "id": "qidi-x-max-3",
+      "name": "Qidi X-Max 3",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "qidi-x-smart-3": {
+      "id": "qidi-x-smart-3",
+      "name": "Qidi X-Smart 3",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "creality-k1": {
+      "id": "creality-k1",
+      "name": "Creality K1",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "creality-k1-max": {
+      "id": "creality-k1-max",
+      "name": "Creality K1 Max",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "creality-k1c": {
+      "id": "creality-k1c",
+      "name": "Creality K1C",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "creality-k2-plus": {
+      "id": "creality-k2-plus",
+      "name": "Creality K2 Plus",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "creality-hi": {
+      "id": "creality-hi",
+      "name": "Creality Hi",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "creality-ender-3-v3-ke": {
+      "id": "creality-ender-3-v3-ke",
+      "name": "Creality Ender-3 V3 KE",
+      "revision": 1,
+      "physicalHeads": 1,
+      "bedSize": [
+        220,
+        220,
+        240
+      ],
+      "renderer": "cartesian-bed-y",
+      "kinematics": "bed-y-head-xz",
+      "status": "alfa-test",
+      "scene": {
+        "image": "/assets/printers/creality-ender-3-v3-ke-scene-alfa1.png",
+        "imageSha256": "55114e6d32b90e3983070714c03becbaf95f46abd83d328264ea4feaf4734152",
+        "bedQuad": [
+          [
+            0.329,
+            0.811
+          ],
+          [
+            0.665,
+            0.811
+          ],
+          [
+            0.645,
+            0.725
+          ],
+          [
+            0.351,
+            0.725
+          ]
+        ],
+        "bedMask": [
+          [
+            0.327,
+            0.812
+          ],
+          [
+            0.351,
+            0.721
+          ],
+          [
+            0.647,
+            0.721
+          ],
+          [
+            0.669,
+            0.818
+          ],
+          [
+            0.666,
+            0.825
+          ],
+          [
+            0.328,
+            0.825
+          ]
+        ],
+        "clearBedMask": [
+          [
+            0.323,
+            0.831
+          ],
+          [
+            0.323,
+            0.807
+          ],
+          [
+            0.347,
+            0.717
+          ],
+          [
+            0.651,
+            0.717
+          ],
+          [
+            0.675,
+            0.808
+          ],
+          [
+            0.675,
+            0.831
+          ]
+        ],
+        "zScale": 0.00163,
+        "gantryX": [
+          0.319,
+          0.674
+        ],
+        "gantryY": 0.788,
+        "spool": {
+          "cx": 0.499,
+          "cy": 0.144,
+          "rx": 0.124,
+          "ry": 0.131
+        }
+      }
+    },
+    "creality-klipper---moonraker-instalado": {
+      "id": "creality-klipper---moonraker-instalado",
+      "name": "Creality Klipper / Moonraker instalado",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "anycubic-kobra-2---3---s1-con-rinkhals": {
+      "id": "anycubic-kobra-2---3---s1-con-rinkhals",
+      "name": "Anycubic Kobra 2 / 3 / S1 con Rinkhals",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "prusa-mk4": {
+      "id": "prusa-mk4",
+      "name": "Prusa MK4",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "prusa-mk4s": {
+      "id": "prusa-mk4s",
+      "name": "Prusa MK4S",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "prusa-core-one": {
+      "id": "prusa-core-one",
+      "name": "Prusa CORE One",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "prusa-xl": {
+      "id": "prusa-xl",
+      "name": "Prusa XL",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "prusa-miniplus": {
+      "id": "prusa-miniplus",
+      "name": "Prusa MINI+",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-a1": {
+      "id": "bambu-lab-a1",
+      "name": "Bambu Lab A1",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-a1-mini": {
+      "id": "bambu-lab-a1-mini",
+      "name": "Bambu Lab A1 mini",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-p1p": {
+      "id": "bambu-lab-p1p",
+      "name": "Bambu Lab P1P",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-p1s": {
+      "id": "bambu-lab-p1s",
+      "name": "Bambu Lab P1S",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-x1-carbon": {
+      "id": "bambu-lab-x1-carbon",
+      "name": "Bambu Lab X1 Carbon",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-p2s": {
+      "id": "bambu-lab-p2s",
+      "name": "Bambu Lab P2S",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-h2d": {
+      "id": "bambu-lab-h2d",
+      "name": "Bambu Lab H2D",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-a2l": {
+      "id": "bambu-lab-a2l",
+      "name": "Bambu Lab A2L",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-x2d": {
+      "id": "bambu-lab-x2d",
+      "name": "Bambu Lab X2D",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-h2d-pro": {
+      "id": "bambu-lab-h2d-pro",
+      "name": "Bambu Lab H2D Pro",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-h2s": {
+      "id": "bambu-lab-h2s",
+      "name": "Bambu Lab H2S",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-x1e": {
+      "id": "bambu-lab-x1e",
+      "name": "Bambu Lab X1E",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-x1": {
+      "id": "bambu-lab-x1",
+      "name": "Bambu Lab X1",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "bambu-lab-h2c": {
+      "id": "bambu-lab-h2c",
+      "name": "Bambu Lab H2C",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "elegoo-centauri-carbon": {
+      "id": "elegoo-centauri-carbon",
+      "name": "Elegoo Centauri Carbon",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "elegoo-centauri-carbon-2": {
+      "id": "elegoo-centauri-carbon-2",
+      "name": "Elegoo Centauri Carbon 2",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "elegoo-saturn-ultra---mars-ultra": {
+      "id": "elegoo-saturn-ultra---mars-ultra",
+      "name": "Elegoo Saturn Ultra / Mars Ultra",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "flashforge-adventurer-3": {
+      "id": "flashforge-adventurer-3",
+      "name": "FlashForge Adventurer 3",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "flashforge-adventurer-4": {
+      "id": "flashforge-adventurer-4",
+      "name": "FlashForge Adventurer 4",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "flashforge-finder": {
+      "id": "flashforge-finder",
+      "name": "FlashForge Finder",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "flashforge-guider": {
+      "id": "flashforge-guider",
+      "name": "FlashForge Guider",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "otro---servidor-octoprint": {
+      "id": "otro---servidor-octoprint",
+      "name": "Otro / servidor OctoPrint",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "otro---servidor-klipper---moonraker": {
+      "id": "otro---servidor-klipper---moonraker",
+      "name": "Otro / servidor Klipper / Moonraker",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    },
+    "otro---servidor-registro-manual": {
+      "id": "otro---servidor-registro-manual",
+      "name": "Otro / servidor Registro manual",
+      "revision": 1,
+      "physicalHeads": null,
+      "bedSize": null,
+      "renderer": "generic",
+      "kinematics": "unconfirmed",
+      "status": "profile-required",
+      "scene": null
+    }
+  }
+}

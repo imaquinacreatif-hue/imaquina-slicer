@@ -1,0 +1,71 @@
+{
+  "mode": "Legacy paths tested with LAN reception disabled; LAN enabled paths tested separately in test_lan_reception_36",
+  "results": [
+    {
+      "test": "test_approved_baseline_31",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.069s\n\nOK\n"
+    },
+    {
+      "test": "test_auto_gcode",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.005s\n\nOK\n"
+    },
+    {
+      "test": "test_model_binding",
+      "passed": true,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nOK\n"
+    },
+    {
+      "test": "test_flashforge_refresh",
+      "passed": true,
+      "output": "Ran 3 tests; OK. Retested after installing the existing pinned SDK1.6.0 in the isolated QA directory.",
+      "initialEnvironmentIssue": "SDK was absent in QA; application dependencies unchanged."
+    },
+    {
+      "test": "test_ring_identity_consumption_34",
+      "passed": true,
+      "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.450s\n\nOK\n"
+    },
+    {
+      "test": "test_tool_changes_27",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.521s\n\nOK\n"
+    },
+    {
+      "test": "test_current_job_74",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.810s\n\nOK\n"
+    },
+    {
+      "test": "test_checks_26",
+      "passed": true,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "test": "test_native_notices_18",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.022s\n\nOK\n"
+    },
+    {
+      "test": "test_flashstudio_relay_35",
+      "passed": true,
+      "output": ".............\n----------------------------------------------------------------------\nRan 13 tests in 9.083s\n\nOK\n"
+    },
+    {
+      "test": "test_creator_thumbnail_fallback",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 1.358s\n\nOK\n"
+    },
+    {
+      "test": "test_vision_guard",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 3.161s\n\nOK\n"
+    },
+    {
+      "test": "test_uncalibrated_spaghetti_26",
+      "passed": true,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.029s\n\nOK\n"
+    }
+  ]
+}

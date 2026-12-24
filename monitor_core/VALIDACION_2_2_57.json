@@ -1,0 +1,91 @@
+{
+  "version": "2.2.57",
+  "base": "2.2.56",
+  "tests": [
+    {
+      "test": "background_lead_57",
+      "passed": true,
+      "output": "PASS57:56 offscreen/hidden render gap reproduced; loaded Creator clocks continue independently of canvas/navigation, same-layer return immediate; pause/stale/binding/new-model/demo/AD5X guards; per-machine isolation;3.5s display-only lead at rates.25/1/3 and fixed2s pickup, prefix1:1, no timing-bank mutation or cumulative lead. Browser suspension/network loss still governed by freshness."
+    },
+    {
+      "test": "first_boundary_56",
+      "passed": true,
+      "output": "PASS56: captured98->21->1->2 startup and actual first-layer end281.961s reproduce55 prefill at13s;56 keeps first path continuous with native2 unchanged; no early prefill, pacing training or stale packet bypass; full first-path playback before boundary; new-job index isolated.98-layer XY geometry not attached; physical timing not verified."
+    },
+    {
+      "test": "file_origin_55",
+      "passed": true,
+      "output": "PASS55: actual optimized Mazapan49 file; captured startup poll values/spacing; file starts0 including16.85s prefix; no first-layer prefill; local2->1 mapping; native input immutable; prefix1:1; pause/stale/reconnect/elapsed reset/new job/late join/AD5X guards; original parsed model exact. Physical timing remains estimated."
+    },
+    {
+      "test": "native_counter_validation_54",
+      "passed": true,
+      "output": "PASS54: exact captured49->27->2->4->2 values validated; false initial counters and isolated4 do not move confirmed layer or reset clock; normal consecutive progress immediate; confirmed jumps accepted; raw data immutable; stale/count/elapsed safeguards; compressed integration remains tracking. Actual mazapan geometry/continuous physical timing not provided."
+    },
+    {
+      "test": "preparation_start_53",
+      "passed": true,
+      "output": "PASS53: controlled preparation sequence reproduces52 premature start then regression wait;53 starts on positive native print time even layer2 after higher prep counter; layer0/elapsed0 latch; late-join/short-layer/rollback guards; no mid-print zero-counter replay. Exact physical intermediate trace unavailable."
+    },
+    {
+      "test": "short_layer_continuity_52",
+      "passed": true,
+      "output": "PASS52: real lavadero102 geometry; controlled skipped-poll trace reproduces51 repeated waits and52 keeps current-layer playback; real layer41-45 ranges at controlled4.6s duration complete and train; partial/skipped layers never train; generic clock unchanged; bounded reset reasons. Physical timing trace not available."
+    },
+    {
+      "test": "single_tool_assignment_51",
+      "passed": true,
+      "output": "PASS51: real lavadero T2 and102 layers; two fresh corroborated polls map to physicalT4/grey; repeated/stale/contradictory/multitool data rejected; same XY/timing/parser/geometry; one activeT4 + parkedT1/T2/T3; correct completed/current color; diagnostic export includes mapping."
+    },
+    {
+      "test": "monotonic_start_50",
+      "passed": true,
+      "output": "PASS50: reproduces49 repeated wait using corrected-time jitter; fresh layer boundary starts Creator animation; monotonic movement unaffected by offset updates; pause/stale gates preserved; AD5X/default clock identical. Reading3/273 is real; jitter/preceding trace/model geometry are controlled."
+    },
+    {
+      "test": "tool_pattern_pacing_49",
+      "passed": true,
+      "output": "{\"pass\":true,\"layers\":50,\"changes\":22,\"controlledReplay\":true,\"oldEightSecondFreezes\":7,\"oldTruncatedLayers\":7,\"newTrainedLayers\":15,\"physicalTimingVerified\":false}"
+    },
+    {
+      "test": "join_running_46",
+      "passed": true,
+      "output": "PASS46: late start/load hides unknown partial layer; fresh observed boundary starts correct current tool change; normal preparation-to-first-layer; stale/reconnect/new job/reset invalidate;52 forward skip follows current layer; pause/resume; layer count guard; completed geometry only; AD5X unaffected."
+    },
+    {
+      "test": "active_head_45",
+      "passed": true,
+      "output": "PASS45: reproduces44 overlay with stale/default T1; fixes pickup/return/purge/extrusion for all4 tools; one active glyph +3 parked, correct color/label, repeated frames; entire parser output/timing unchanged; AD5X/native telemetry untouched."
+    },
+    {
+      "test": "pickup_pause_44",
+      "passed": true,
+      "output": "PASS44: stationary pickup exactly2s per true Creator change; T0-T3; duration grows2s/change; explicit immediate G4 reused; later purge wait preserved; fixed clock .25/1/3 rates; measured-pose hold; no geometry/scene/AD5X changes."
+    },
+    {
+      "test": "layer_playback_40",
+      "passed": true,
+      "output": "PASS: native ETA pacing, measured consecutive layers, no training partial layers, per-printer/job state, pause/resume, clock reset, skipped/regressing layers, stale freeze, unchanged geometry."
+    }
+  ],
+  "baseline": "Funciones aprobadas de base 2.2.28: verificadas",
+  "userConfirmation": "56 appears correct; constant3.5s lag; scrolling/navigation stops animation until next layer",
+  "changes": [
+    "pure3.5 wall-second display lead capped at current known layer end, rate/fixed timing respected",
+    "loaded Creator tracking independent of canvas visibility, every shared timer tick and HTTP/SSE state delivery",
+    "paint still only visible; background computation skips demo, blocked binding, replaced model, AD5X/generic"
+  ],
+  "preserved": [
+    "models.js byte-identical; parser/geometry/XY/duration/tool pickup unchanged",
+    "all original56 clock/anchor/origin/validator bodies byte-identical",
+    "all functional Python/backend byte-identical",
+    "native data/IA/camera/alerts/consumption/speed/control unchanged"
+  ],
+  "limitations": [
+    "3.5s user-measured compensation is visual estimation, no native XY speed added",
+    "Lead is capped at current layer; cannot display an unconfirmed future layer",
+    "Background follows loaded matching Creator jobs while browser code/telemetry run; OS/browser suspension or actual disconnect cannot be bypassed and freshness guards still apply",
+    "Controlled viewport/hidden/state-delivery tests, not physical Windows/iPhone execution"
+  ],
+  "backendTests": "146 passed on49; functional backend unchanged; not rerun on57"
+}

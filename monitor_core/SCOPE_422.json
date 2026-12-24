@@ -1,0 +1,35 @@
+{
+  "previous": "4.2.1-test",
+  "allowedChanged": [
+    "AGENTS.md",
+    "models.js",
+    "video_recording.py",
+    "recording_ui.js",
+    "desktop.py",
+    "bridge.py",
+    "ImaquinaPrint.spec",
+    "dashboard.css",
+    "translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "offline_manifest.json",
+    "fleet_protocol_manifest.json",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "protocol_reference/models.js",
+    "protocol_reference/recording_ui.js",
+    "protocol_reference/dashboard.css",
+    "protocol_reference/translations.json",
+    "panel.js",
+    "protocol_reference/panel.js"
+  ],
+  "checkpointSha256": "3dce029ce06b2c1c7343bb9a1758667a5593fcf46dddbbd30b2b4064c16ba677",
+  "newRuntime": [
+    "recording_destinations.py"
+  ],
+  "limitations": [
+    "Clock, validation and thermal recovery exact421; raw native63\u219265\u219263 is not rewritten",
+    "Folder selection explicit per print context; no printer command dependency",
+    "Physical printers/Windows not tested"
+  ]
+}

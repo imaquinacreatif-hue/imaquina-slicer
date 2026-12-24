@@ -1,0 +1,51 @@
+{
+  "version": "2.2.52",
+  "base": "2.2.51",
+  "changedFunctionalFiles": [
+    "layer_playback_clock.js"
+  ],
+  "realReading": {
+    "layer": 45,
+    "layers": 102,
+    "parsedLayers": 102,
+    "fresh": true,
+    "anchorReady": false,
+    "clock": null,
+    "visualToolMap": {
+      "logical": 2,
+      "physical": 3,
+      "corroborated": true
+    }
+  },
+  "testsPassed": [
+    "test_short_layer_continuity_52.cjs",
+    "test_single_tool_assignment_51.cjs",
+    "test_monotonic_start_50.cjs",
+    "test_tool_pattern_pacing_49.cjs",
+    "test_join_running_46.cjs",
+    "test_active_head_45.cjs",
+    "test_pickup_pause_44.cjs",
+    "test_layer_playback_40.cjs"
+  ],
+  "scope": [
+    "fresh forward skipped native layers follow current layer without another whole-layer wait",
+    "do not train incomplete/skipped layers",
+    "Creator fully observed short layers are valid learning evidence; ETA speedup allowed within existing learned max4",
+    "existing diagnostic records up to24 reset/boundary events"
+  ],
+  "preserved": [
+    "T4 visual map51",
+    "2s pickup and fixed travel/purge timing",
+    "whole panel and model/parser/XYZ/duration byte-identical",
+    "all functional Python/backend byte-identical",
+    "generic/AD5X clock unchanged in controlled comparison"
+  ],
+  "limitations": [
+    "Actual reading has no previous reset-event history; exact cause of incident cannot be established from snapshot alone",
+    "Skipped sample sequence and4.6s layer timing are controlled, not measured from physical incident",
+    "Fresh skipped boundary yields estimated current-layer start; native XY is still unavailable",
+    "No Windows/printer execution; pauses at estimated end can still occur without exact native intra-layer position"
+  ],
+  "historicalTestChange": "test_join_running_46 skip expectation intentionally superseded: now follows current fresh forward layer; all other assertions preserved",
+  "backendTests": "146 passed on49; backend unchanged, not rerun on52"
+}

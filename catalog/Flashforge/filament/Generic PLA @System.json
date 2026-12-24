@@ -1,0 +1,10 @@
+{
+ "type": "filament",
+ "setting_id": "RcBNzytWgwRrwXXz",
+ "name": "Generic PLA @System",
+ "from": "system",
+ "instantiation": "false",
+ "renamed_from": "My Generic PLA",
+ "inherits": "fdm_filament_pla",
+ "compatible_printers": []
+}

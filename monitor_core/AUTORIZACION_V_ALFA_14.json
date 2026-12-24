@@ -1,0 +1,47 @@
+{
+  "base": "0.1.0-alpha.13",
+  "version": "0.1.0-alpha.14",
+  "authorization": "Continúa con la entrega; reporte de movimiento discontinuo U1 revisión13.",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "540d3aff58fc8aafe77256ccb9ce3476c68d52833414a2d86f37262b606156bf",
+      "after": "b9c587c983b602e20542072eeecc9b2e91c1af8bca825c1500670dff4f4dfc6a"
+    },
+    {
+      "path": "ImaquinaPrint.spec",
+      "before": "ef7043f47f684cb954bf479e8c48d805b5ad7034ff1e5139a4b85faafdd1c1d1",
+      "after": "446a8f6f4f6ce652da0097a2ea59b9fa4b57ca18e4a92002772d2c60a693cab2"
+    },
+    {
+      "path": "bridge.py",
+      "before": "d87b02627dce7fbb700606c601187dc2e52bb95174422177a6e3d82435828f9e",
+      "after": "512fb7ea6fe4912d8ce8d7f6f3b6838d10d947b653526a0d1c35e6b747f5a083"
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "d82d8cebb59cdd511503693742e48939db7f82bbda86785017c6e46ee9fb80ee",
+      "after": "24c91d1e770372c2d85550967811e14ee3faef0c5b49170c50d5019b419d354b"
+    },
+    {
+      "path": "panel.html",
+      "before": "fc9bc8e3083b545f656911d7b08a7b44a6b4a793501e13f29a1c7ee26486c4e4",
+      "after": "0d8337153c61d41ce769b178268e2ff88d73bd4ff0fc9dfc4335fb915e7f868f"
+    },
+    {
+      "path": "protocol_reference/panel.html",
+      "before": "fc9bc8e3083b545f656911d7b08a7b44a6b4a793501e13f29a1c7ee26486c4e4",
+      "after": "0d8337153c61d41ce769b178268e2ff88d73bd4ff0fc9dfc4335fb915e7f868f"
+    },
+    {
+      "path": "release_info.py",
+      "before": "8a8198421fad2c30d30cf6f87b74a8a66f1a0e2f6eeeefc66cf8c3d9dc2affdb",
+      "after": "713ade3025aabb2a358c67c0bdda29d17c33bd8e1662d888e214c3643505d07e"
+    }
+  ],
+  "newModules": [
+    "u1_motion_smoothing.js"
+  ],
+  "physicalVerified": false,
+  "windowsVerified": false
+}

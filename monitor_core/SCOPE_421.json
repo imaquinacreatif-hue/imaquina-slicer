@@ -1,0 +1,30 @@
+{
+  "previous": "4.2.0-test",
+  "allowedChanged": [
+    "AGENTS.md",
+    "gcode_timing.js",
+    "layer_playback_clock.js",
+    "models.js",
+    "panel.js",
+    "dashboard.js",
+    "translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "offline_manifest.json",
+    "fleet_protocol_manifest.json",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "protocol_reference/gcode_timing.js",
+    "protocol_reference/layer_playback_clock.js",
+    "protocol_reference/models.js",
+    "protocol_reference/panel.js",
+    "protocol_reference/dashboard.js",
+    "protocol_reference/translations.json"
+  ],
+  "checkpointSha256": "63046b3b6f445f3b362fa4f45ea2d8a248515e52194e752c317f20ec60296c7b",
+  "limitations": [
+    "No physical XYZ confirmation or universal bug repair",
+    "Recovery needs three distinct target changes with unique file match",
+    "No changes to AI/camera/recording/control/acquisition/calibration/time arithmetic"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "base": "2.2.28",
+  "release": "2.2.31",
+  "unchangedFiles": [
+    "alerts.py",
+    "auto_gcode.py",
+    "calibration.py",
+    "camera.py",
+    "camera_binding.py",
+    "camera_stream_worker.js",
+    "connection_setup.py",
+    "creator_camera.py",
+    "creator_checks.js",
+    "creator_checks.py",
+    "creator_consumption.py",
+    "creator_heads.py",
+    "creator_inference.py",
+    "creator_inspection.js",
+    "creator_live.js",
+    "creator_live.py",
+    "creator_optics.py",
+    "creator_support.py",
+    "creator_ui.js",
+    "desktop.py",
+    "desktop_audio.py",
+    "ff_materials.py",
+    "fresh_start.py",
+    "install_reset.py",
+    "installer.py",
+    "layer_audit.py",
+    "layer_camera.py",
+    "layer_geometry.py",
+    "layer_inspection.py",
+    "layer_runner.py",
+    "models.js",
+    "monitoring.py",
+    "panel.css",
+    "panel.html",
+    "panel.js",
+    "parse_worker.js",
+    "preparar_detector.ps1",
+    "preparar_modelo_nativo.py",
+    "tool_changes.js",
+    "tool_changes.py",
+    "version_badge.js",
+    "vision.py",
+    "vision_regions.py"
+  ],
+  "changedRuntimeFiles": [
+    "ImaquinaPrint.spec",
+    "bridge.py",
+    "creator_gcode.py",
+    "native_detector.py",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "slicer_cache.py",
+    "slicer_capture.py"
+  ],
+  "speedCodeIdentical": true,
+  "knownLimitation": "Creator currentPrintSpeed zero while printing remains unresolved",
+  "realModelResults": [
+    {
+      "name": "original",
+      "score": 0.13951444625854492,
+      "ms": 1004
+    },
+    {
+      "name": "exclusions",
+      "score": 0.12586233019828796,
+      "ms": 550
+    },
+    {
+      "name": "healthy-and-left-bed",
+      "score": 0.0,
+      "ms": 278
+    },
+    {
+      "name": "healthy-part",
+      "score": 0.0,
+      "ms": 236
+    },
+    {
+      "name": "empty-bed",
+      "score": 0.0,
+      "ms": 239
+    },
+    {
+      "name": "spaghetti-explicitly-excluded",
+      "score": 0.0,
+      "ms": 239
+    }
+  ],
+  "approvalRegistry": "Registro_de_aprobaciones.md",
+  "compilationGuard": "verify_baseline.py",
+  "regressionChecks": {
+    "creator_update": 17,
+    "capture": 4,
+    "capture_diagnostic": 1,
+    "baseline_guard": 1,
+    "real_model": 3
+  },
+  "guardTestBlockedUnauthorizedRendererChange": true,
+  "artifactStatus": "reviewable source consolidation; not final installer",
+  "limitations": [
+    "Creator live speed response zero during printing remains unresolved",
+    "Foreign-object approval in 2.2.9 belongs to original generic failure model; not a verified layer-inspection algorithm",
+    "Colour detail extension validated on provided red-filament image only"
+  ]
+}

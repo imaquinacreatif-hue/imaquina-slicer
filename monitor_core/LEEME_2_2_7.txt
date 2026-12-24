@@ -1,0 +1,9 @@
+Captura, detección, modelo, umbrales, rearme y pausa: idénticos a la base 2.2.5 aprobada.
+Audio por defecto y ganancia +30%; navegador puede exigir primer clic/toque.
+Captura automática de 3MF en carpetas alternativas y subcarpetas del laminador;
+se incluyen archivos rescatados por el diagnóstico. Datos opcionales todavía
+no disponibles no bloquean una miniatura exacta con G-code único. Se rechazan
+miniaturas distintas, metadatos presentes incompatibles y recorridos ambiguos.
+No se ha confirmado la causa del fallo en la PC del usuario sin lectura actual.
+La detección de protuberancias por encima de la capa NO está implementada ni
+validada. Una imagen monocular no aporta por sí sola la altura en milímetros.

@@ -1,0 +1,34 @@
+IMAQUINA PRINT 2.2.22 — RESTAURACIÓN DEL LECTOR DE CÁMARA AD5X
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_22_Actualizacion.exe.
+Se conservan tus equipos, exclusiones y registros. El G-code aprobado
+de 2.2.16 conserva sus archivos y funciones sin cambios.
+
+Se compararon las fuentes anteriores. En 2.2.15 y en la base 2.2.9, la
+AD5X usaba CameraHub; solo la Creator usaba CreatorCameraHub. Desde 2.2.16
+se asignó CreatorCameraHub a todos los equipos. Esa sustitución se revierte:
+la AD5X y otros modelos recuperan el lector original; Creator 5 y Creator
+5 Pro mantienen su lector específico. El cuerpo de CameraHub conserva
+exactamente la implementación anterior. No se altera panel.js ni G-code.
+
+La revisión auxiliar admite ambos lectores. La imagen y su fecha se toman
+bajo el mismo bloqueo para impedir asociar un JPEG con la fecha del siguiente.
+Cambiar el modelo de un registro reemplaza el lector que ya no corresponde.
+Los cambios de dirección de cámara siguen invalidando su conexión anterior.
+El diagnóstico descargable identifica reader: original o creator-latest-frame.
+
+Las opciones de exclusión de la 2.2.21 se conservan para todos los equipos,
+actuales y futuros. Se guarda una geometría distinta por máquina.
+
+ALCANCE COMPROBADO
+La regresión encontrada afecta la selección del lector de la AD5X. Su corrección
+no demuestra que se elimine el retraso de Creator: también apareció en el
+flujo directo y el diagnóstico anterior midió 1.25 imágenes recibidas por segundo.
+La investigación no permite atribuirlo todavía al hardware, firmware o Wi-Fi.
+El formato EXE por sí solo no prueba la causa; se ha corregido un cambio real
+de código introducido durante esas entregas.
+
+Pasaron 27 pruebas Python y cuatro suites JavaScript: selección por modelo,
+aislamiento de cámaras, cambio de fuente, revisión con ambos lectores,
+integridad del G-code, datos preservados y exclusión desde la captura de alerta.
+No hay acceso a las impresoras ni a Windows para verificar video físico.

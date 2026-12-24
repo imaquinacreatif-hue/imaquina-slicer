@@ -1,0 +1,32 @@
+{
+  "version": "2.2.50",
+  "base": "2.2.49",
+  "changedFunctionalFiles": [
+    "layer_playback_clock.js",
+    "panel.js"
+  ],
+  "nativeReading": {
+    "filename": "lavadero.3mf",
+    "layer": 3,
+    "layers": 273,
+    "activeBinding": true,
+    "receivedExactLan": true
+  },
+  "tests": [
+    "test_monotonic_start_50.cjs",
+    "test_tool_pattern_pacing_49.cjs",
+    "test_join_running_46.cjs",
+    "test_active_head_45.cjs",
+    "test_pickup_pause_44.cjs",
+    "test_layer_playback_40.cjs"
+  ],
+  "validationScope": "actual reading fields; controlled preceding samples/server-offset jitter and model273 fixture; actual Top50 Gcode in49 timing regression",
+  "allOtherFunctionalApplicationFilesIdentical": true,
+  "limitations": [
+    "Not physical printer/Windows validation",
+    "No historical browser clock trace from incident; jitter is controlled, exact physical cause unconfirmed",
+    "Late join still waits for next valid native layer boundary",
+    "Intra-layer XY remains estimated"
+  ],
+  "backendTests": "146 passed on49, backend identical except version metadata; not rerun on50"
+}

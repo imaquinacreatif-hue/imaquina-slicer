@@ -1,0 +1,55 @@
+IMAQUINA PRINT 2.2.23 — COMPROBACIÓN POR ESTRUCTURA E HISTORIAL DE REVISIÓN
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_23_Actualizacion.exe.
+Conserva máquinas, registros, exclusiones, color/spool y G-code aprobado.
+
+Se corrige la comprobación auxiliar de falta de material: además del porcentaje
+global, se revisa cada estructura separada de la geometría prevista. Una torre
+pequeña o una pieza ausente ya no queda diluida por el área de las piezas grandes.
+Se requiere suficiente superficie visible, tamaño mínimo y confirmación en dos
+imágenes. Las zonas excluidas no generan esta alerta. El mensaje es estructura
+prevista ausente: no identifica como torre algo que el G-code no etiqueta.
+La confirmación de esa ausencia puede mantenerse entre capas sucesivas si
+permanece en la misma región; cambiar trabajo o configuración la reinicia.
+Los objetos fuera de las trayectorias y la altura visual siguen usando la revisión
+existente. El detector y la cuenta regresiva de alertas aprobados no cambian.
+
+El lector auxiliar consulta la imagen reciente cada 0.2 segundos, con una sola
+tarea por impresora y sin cola de imágenes. Omite imágenes ya analizadas y no
+espera a que termine el detector de espagueti. No garantiza leer todas las capas
+si la cámara no aporta suficientes imágenes o la geometría está oculta.
+
+Se conservan los últimos 32 resultados distintos de revisión por impresora
+en los registros de la app, también después de cerrar y volver a abrirla.
+El diagnóstico descargable incluye inspectionHistory. Se puede descargar
+después de terminar una impresión; ese botón no exige un trabajo activo.
+El nuevo historial no recupera retroactivamente análisis de versiones anteriores.
+
+Si faltan referencia de cama, G-code vinculado o registro óptico válido,
+se muestra COMPARACIÓN DE CAPAS INACTIVA con la causa. No se presenta como
+vigilancia activa una revisión que no puede realizarse.
+
+Configuración necesaria: guarda una referencia con la cama vacía y sus cuatro
+esquinas. La referencia vertical de alturas conocidas es necesaria para estimar
+altura; la resolución de una cámara monocular limita lo que se puede medir.
+La comparación de capas no modifica el visor, parser o seguimiento aprobados.
+
+LÍMITES PENDIENTES
+La pieza blanca de la captura no pudo validarse contra la geometría del trabajo
+sin el G-code y la calibración reales de esa máquina. Las pruebas sintéticas no
+demuestran detección física de esa pieza. No se elimina el requisito geométrico
+ni se usa una fotografía de una cama con objetos como si estuviera vacía.
+
+La cámara continúa en MJPEG por LAN: es una transmisión continua de JPEGs.
+Esta entrega no cambia el formato de la fuente ni demuestra eliminar los
+1.25 imágenes/s o el retraso observado en el video directo. El lector original
+AD5X restaurado en 2.2.22 se conserva. No se cambian firmware ni red.
+Los avisos nativos conservan su captura y ventana existentes. No se ha demostrado
+recibir todos los textos de la pantalla de Creator por su API. No se inventan
+avisos para afirmar esa compatibilidad.
+
+VALIDACIÓN
+51 pruebas Python y cinco suites JavaScript: estructuras pequeñas ausentes,
+oclusiones, ruido, historial acotado y separado por equipo, geometría proyectada,
+objetos extraños, lectores por modelo, G-code intacto, exclusiones e instalación.
+No se ejecutó Windows ni una impresión física en este entorno.

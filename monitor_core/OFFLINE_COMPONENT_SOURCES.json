@@ -1,0 +1,37 @@
+[
+  {
+    "name": "python-3.13.13-amd64.exe",
+    "url": "https://www.python.org/ftp/python/3.13.13/python-3.13.13-amd64.exe",
+    "bytes": 29143512,
+    "sha256": "3c9c81d80f91c002ced86d645422d81432c68c7d9b6b0e974768ca2e449a4d00",
+    "pinned": false
+  },
+  {
+    "name": "spaghetti.onnx",
+    "url": "https://www.obico.io/static_pub/ml-models/model-weights-5a6b1be1fa.onnx",
+    "bytes": 202223918,
+    "sha256": "0a6ebd8e30dbf6a450c50f9c0a5406f04ba7eb1c99fd5996e888c78bb383b9aa",
+    "pinned": true
+  },
+  {
+    "name": "MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
+    "url": "https://go.microsoft.com/fwlink/?linkid=2124701",
+    "bytes": 214156024,
+    "sha256": "0625fb5c1e75be58a164e14f95aa58a3e5badb859b3d17c952385f3e4a9ff3e8",
+    "pinned": false
+  },
+  {
+    "name": "VC_redist.x64.exe",
+    "url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+    "bytes": 25635768,
+    "sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+    "pinned": false
+  },
+  {
+    "name": "dotnet48-offline.exe",
+    "url": "https://go.microsoft.com/fwlink/?linkid=2088631",
+    "bytes": 121346568,
+    "sha256": "0a3a390c47e639d0f7fc65b21195fee6b7f65b066f80f70c60fab191d14b7e40",
+    "pinned": false
+  }
+]

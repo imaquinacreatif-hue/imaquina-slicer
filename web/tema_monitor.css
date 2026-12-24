@@ -1,0 +1,124 @@
+/* 052 · Diseño «Estudio» dentro del Monitor (Impresoras, Cámaras, G-code, Diagnóstico), como el render aprobado.
+   Solo aspecto: monitor_core no se modifica; esta hoja se inyecta en su marco. */
+:root{--m-bg:#0f1820;--m-card:#16222d;--m-card2:#1c2a36;--m-ink:#e6edf3;--m-mute:#93a4b5;--m-line:#2c3d4d;--m-soft:#1f2d3a;--m-act:#2a8a83;--m-band:#223142;--m-band-ink:#eef3f8}
+body.light{--m-bg:#dfe4ea;--m-card:#f6f7f9;--m-card2:#eef1f4;--m-ink:#1c2633;--m-mute:#5f6b79;--m-line:#cfd6de;--m-soft:#e8ecf0;--m-act:#0f5c63;--m-band:#e1e6ec;--m-band-ink:#16212c;
+ --bg:#dfe4ea;--surface:#f6f7f9;--elev:#eef1f4;--border:#cfd6de;--text:#1c2633;--muted:#5f6b79;background:#dfe4ea!important}
+body.light main,body.light .content{background:#dfe4ea!important;background-image:none!important}
+
+/* Encabezado de página compacto: título y explicación en una línea */
+.content>.page-heading{display:flex;align-items:center;gap:16px;margin:0 0 12px;padding:0;min-height:0}
+.content>.page-heading>div{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.content>.page-heading .eyebrow{display:none}
+.content>.page-heading h1{font-size:24px!important;letter-spacing:-.4px;margin:0;line-height:1.2}
+.content>.page-heading #subtitle{margin:0;font-size:13.5px;color:var(--m-mute)}
+.content>#notice{padding:8px 14px;margin:0 0 10px}
+
+/* ---------- Impresoras ---------- */
+#dashboard-view .home-hero{display:flex;align-items:center;gap:14px;padding:12px 16px!important;min-height:0!important;margin:0 0 12px;border-radius:16px}
+#dashboard-view .home-hero .home-eyebrow{display:none}
+#dashboard-view .home-hero>div{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;flex:1}
+#dashboard-view .home-hero h2{font-size:21px!important;margin:0;letter-spacing:-.3px}
+#dashboard-view .home-hero p{margin:0;font-size:13px;max-width:none}
+#dashboard-view .home-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 14px}
+#dashboard-view .home-metric{display:flex;flex-direction:column-reverse;align-items:flex-start;justify-content:center;gap:2px;padding:16px 18px!important;min-height:0!important;border-radius:16px}
+#dashboard-view .home-metric strong{font-size:24px!important;line-height:1.1}
+#dashboard-view .home-metric span{font-size:13px;letter-spacing:0!important;text-transform:none!important;color:var(--m-mute)}
+#dashboard-view .home-group-title{border:0!important;margin:6px 0 8px;padding:0}
+#dashboard-view .home-group-title h2{font-size:15px!important;color:var(--m-mute)!important;font-weight:700}
+#dashboard-view .home-machine-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(440px,1fr))!important;gap:12px}
+#dashboard-view .home-machine{border-radius:16px;padding:12px!important;display:flex;flex-direction:column;gap:10px}
+#dashboard-view .home-open-machine{display:grid!important;grid-template-columns:150px minmax(0,1fr);grid-template-areas:"img title" "img top" "img job" "img addr" "img hint";grid-template-rows:auto auto auto auto 1fr;column-gap:14px;row-gap:4px;align-items:start;text-align:left;padding:0!important;background:none!important;border:0!important;min-height:0!important}
+#dashboard-view .home-machine-image{grid-area:img;width:150px!important;height:112px!important;min-height:0!important;margin:0!important;border-radius:12px;overflow:hidden}
+#dashboard-view .home-machine-image img,#dashboard-view .home-machine-image canvas,#dashboard-view .home-machine-image svg{width:100%!important;height:100%!important;object-fit:cover}
+#dashboard-view .home-machine-title{grid-area:title;order:0;margin:0!important;padding:6px 10px!important;border-radius:9px;background:var(--m-band)!important;border-left:4px solid var(--m-act);color:var(--m-band-ink)}
+#dashboard-view .home-machine-title h3{font-size:15px!important;margin:0;color:var(--m-band-ink)!important;letter-spacing:0!important}
+#dashboard-view .home-machine-title :is(span,small){color:var(--m-mute)!important}
+#dashboard-view .home-machine-top{grid-area:top;margin:0!important;font-size:12px}
+#dashboard-view .home-machine-job{grid-area:job;margin:0!important;font-size:12.5px}
+#dashboard-view .home-machine-address{grid-area:addr;margin:0!important;font-size:11.5px;color:var(--m-mute)}
+#dashboard-view .home-open-hint{grid-area:hint;margin:0!important;font-size:11.5px;color:var(--m-act)}
+#dashboard-view .home-machine-links{display:flex;flex-wrap:wrap;gap:6px;margin:0!important;padding:0!important;border:0!important}
+#dashboard-view .home-machine-links button{height:32px;padding:0 12px;border-radius:9px;font-size:12.5px}
+
+/* ---------- Cámaras ---------- */
+#cameras-view>#camera-view-note{margin:0 0 10px}
+#cameras-view .camera-grid{gap:12px}
+#cameras-view .camera-grid>*{border-radius:16px;overflow:hidden}
+
+/* ---------- G-code ---------- */
+#gcodes-view>p.muted{margin:0 0 10px}
+#gcodes-view .gcode-wall{gap:12px}
+.gcode-wall-card{border-radius:16px!important;padding:12px!important}
+.gcode-wall-card>h2{background:var(--m-band)!important;color:var(--m-band-ink)!important;border-left:4px solid var(--m-act);border-radius:9px;padding:7px 12px;margin:0 0 10px;font-size:15px!important}
+
+/* ---------- Diagnóstico ---------- */
+#diagnostics-view .diagnostic-machine{border-radius:16px;padding:14px!important}
+#diagnostics-view .diagnostic-machine>h2,#diagnostics-view .diagnostic-machine h2:first-child{background:var(--m-band)!important;color:var(--m-band-ink)!important;border-left:4px solid var(--m-act);border-radius:9px;padding:7px 12px;font-size:15px!important}
+#diagnostics-view .diagnostic-section{border-radius:12px}
+
+/* ---------- Tema claro: tarjetas gris claro, sin degradados ni brillos ---------- */
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) :is(.home-hero,.home-metric,.home-machine,.home-shortcut,.gcode-wall-card,.camera-only-card,.diagnostic-machine,.printer-card,.summary,.job-row,.table-wrap,.toolbar,.station-deck){background:var(--m-card)!important;background-image:none!important;border:1px solid var(--m-line)!important;box-shadow:none!important}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) :is(.diagnostic-section,.model-panel,.machine-activity-panel){background:var(--m-card2)!important;background-image:none!important;border-color:var(--m-line)!important;box-shadow:none!important}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) :is(.home-hero,.home-machine,.printer-card,.camera-only-card,.gcode-wall-card,.diagnostic-machine,.home-metric)::before,body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) :is(.home-hero,.home-machine,.home-metric,.gcode-wall-card)::after{display:none!important}
+body.light .home-hero h2,body.light .home-group-title h2,body.light .home-metric strong{color:var(--m-ink)!important}
+body.light .home-machine-image{background:var(--m-soft)!important}
+body.light h1,body.light h2{color:var(--m-ink)}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) :is(.model-surface,.model-panel canvas){background:#e9ecf0!important;background-image:none!important}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) .model-empty{background:none!important}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) .model-empty,body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) .model-empty *{color:var(--m-mute)!important}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) .model-top{background:transparent!important;background-image:none!important}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) .model-top,body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) .model-top *{color:var(--m-mute)!important}
+body.light :is(#dashboard-view,#gcodes-view,#cameras-view,#diagnostics-view,#records-view,main) .gcode-progress{background:transparent!important;background-image:none!important}
+body.light button.primary,body.light .small-btn{background-image:none!important}
+body.light button.primary{background:var(--m-act)!important;color:#fff!important;border-color:var(--m-act)!important}
+body.light .small-btn,body.light .home-machine-links button,body.light .text-btn{background:var(--m-card)!important;color:var(--m-ink)!important;border:1px solid var(--m-line)!important}
+/* Impresoras: «Buscar LAN / Wi-Fi» y «Compatibilidad» en la misma fila del título, junto a «Agregar impresora» */
+#dashboard-view{position:relative}
+#dashboard-view>div:first-child{position:absolute;z-index:3;top:13px;right:230px;display:flex;gap:8px;margin:0}
+#dashboard-view>div:first-child button{height:38px}
+#dashboard-view .home-hero p{display:none}
+#dashboard-view .home-hero{min-height:64px!important}
+.content{padding-top:12px!important}
+/* Misma letra que el resto del programa, para leer igual en todos los módulos */
+body,body :is(h1,h2,h3,h4,p,span,button,label,strong,small,div,input,select){font-family:'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif!important;letter-spacing:0!important}
+.content>.page-heading h1{text-transform:none!important}
+.content>.page-heading h1 .mint{display:none}
+body.light :is(#gcodes-view,#dashboard-view) .model-surface{border-color:var(--m-line)!important;box-shadow:none!important}
+
+/* ==== 053 · Solo modo oscuro, con contraste: cada área en su tarjeta con borde, banda de título y texto claro ==== */
+:root{--m-bg:#0a1017;--m-card:#17212c;--m-card2:#223142;--m-ink:#f1f5f9;--m-mute:#b9c7d4;--m-line:#46596d;--m-soft:#1d2936;--m-act:#1f7a74;--m-band:#223142;--m-band-ink:#f1f5f9}
+body,main,.content{background:#0a1017!important;background-image:none!important;color:#f1f5f9}
+.content{max-width:none!important}
+article.printer-card{background:#17212c!important;border:1px solid #46596d!important;box-shadow:0 2px 8px #0008!important}
+article.printer-card .card-head{background:#223142!important;border-bottom:1px solid #46596d!important;border-left:6px solid #1f7a74!important}
+article.printer-card .card-head h3{color:#f1f5f9!important;font-weight:700!important}
+article.printer-card .card-head small{color:#5fd3c2!important;font-weight:700}
+article.printer-card .console-compact{background:#121b25!important;border-bottom:1px solid #33455a!important}
+article.printer-card .console-compact strong,article.printer-card .vision-note strong{color:#f1f5f9!important}
+article.printer-card details.machine-profile-alfa{background:#121b25!important;border:1px solid #46596d!important}
+article.printer-card details.machine-data>summary{background:#1f7a74!important;color:#fff!important;font-weight:700}
+article.printer-card details.machine-data>summary *{color:#fff!important}
+article.printer-card .station-deck{display:grid!important;gap:12px!important;padding:12px!important;background:#0e151d!important;border:0!important}
+article.printer-card .station-visual,article.printer-card .station-telemetry{background:#17212c!important;border:1px solid #46596d!important;border-radius:10px!important;padding:12px!important}
+article.printer-card .visual-tabs{background:#0e151d!important;border:1px solid #46596d!important}
+article.printer-card .visual-tabs button{color:#dfe7ee!important;font-weight:600}
+article.printer-card .visual-tabs button.selected{background:#1f7a74!important;color:#fff!important}
+article.printer-card .model-panel{background:#121b25!important;border:1px solid #33455a!important}
+article.printer-card .station-progress>span,article.printer-card dt{color:#b9c7d4!important;font-weight:600;letter-spacing:0!important;text-transform:none!important}
+article.printer-card .station-progress strong,article.printer-card dd{color:#f1f5f9!important;font-family:'Segoe UI',system-ui,sans-serif!important;font-weight:700!important}
+article.printer-card .station-metrics>div{background:#121b25!important;border:1px solid #33455a!important;border-radius:8px;padding:8px 10px!important}
+article.printer-card .measurement-note,article.printer-card .model-top,article.printer-card .gcode-progress{color:#d3dde6!important}
+article.printer-card .progress-track{background:#0e151d!important;border:1px solid #46596d}
+article.printer-card .progress-fill{background:#2fb3a5!important}
+article.printer-card table th{background:#223142!important;color:#f1f5f9!important}
+article.printer-card table td{color:#f1f5f9!important;border-color:#33455a!important}
+article.printer-card .card-footer{background:#223142!important;color:#dfe7ee!important;border-top:1px solid #46596d!important}
+.small-btn{background:#223142!important;border:1px solid #5a6e83!important;color:#f1f5f9!important;font-weight:600}
+.small-btn.danger-button{border-color:#a8455e!important}
+.status{border:1px solid #5a6e83!important;color:#f1f5f9!important}
+.card,.home-machine,.home-metric,.home-hero,.connection-card{border:1px solid #46596d!important}
+p,small,.muted,.hint{color:#c3cfda}
+/* 056 punto 11: la regla general de texto pequeño (gris claro) no aplica dentro de los recuadros de temperatura:
+   el texto hereda el color del recuadro («Manteniendo temperatura» sobre amarillo pasaba de 1:1 a 11:1). */
+.thermal-console .thermal-reading small{color:inherit!important;opacity:1}
+.home-open-hint{color:#5fd1c4!important}

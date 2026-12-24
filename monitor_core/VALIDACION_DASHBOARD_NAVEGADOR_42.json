@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "errors": [],
+  "checks": [
+    "desktop brands",
+    "existing console",
+    "per-machine jobs/history",
+    "all cameras",
+    "manual connection",
+    "LAN discovery table and code only",
+    "390px no overflow",
+    "light theme"
+  ],
+  "limitation": "Mock printer API in real Chromium; no physical printer/Windows installer run."
+}

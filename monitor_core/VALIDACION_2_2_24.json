@@ -1,0 +1,69 @@
+{
+  "version": "2.2.24",
+  "tests": [
+    {
+      "test": "test_video_latency_24.py",
+      "passed": true,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.061s\n\nOK\n"
+    },
+    {
+      "test": "test_release_17.py",
+      "passed": true,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.623s\n\nOK\n"
+    },
+    {
+      "test": "test_camera_routing_22.py",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.029s\n\nOK\n"
+    },
+    {
+      "test": "test_review_18.py",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.025s\n\nOK\n"
+    },
+    {
+      "test": "test_creator_endpoints.py",
+      "passed": true,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.525s\n\nOK\n"
+    },
+    {
+      "test": "test_version_19.py",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.512s\n\nOK\n"
+    },
+    {
+      "test": "test_source_rate_21.py",
+      "passed": true,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+    },
+    {
+      "test": "test_video_latency_24.cjs",
+      "passed": true,
+      "output": "PASS: newest frame first in burst, slow decoder drops old image, UI backlog drops 2.1-second-old bitmap, fresh image displayed and every bitmap released.\n"
+    },
+    {
+      "test": "test_camera_worker_18.cjs",
+      "passed": true,
+      "output": "PASS: split multipart headers and bodies, continuous reading while UI stalls, 100 queued source frames reduced to the newest, one bitmap in flight, no decoder queue.\n"
+    },
+    {
+      "test": "test_camera_surface_18.cjs",
+      "passed": true,
+      "output": "PASS: worker canvas displays frames and measured latency, healthy checks keep connection, old workers discarded, every bitmap released, hidden surface stopped; G-code DOM untouched.\n"
+    },
+    {
+      "test": "test_follow_v16.cjs",
+      "passed": true,
+      "output": "PASS: layer telemetry wins over percent, initial purge excluded, animated path bounded to current layer, pause freezes and resumes, 20 state updates never detach live camera, camera/model identities stay separate.\n"
+    },
+    {
+      "test": "test_alert_exclusions_21.cjs",
+      "passed": true,
+      "output": "PASS: alert action, exact capture, acknowledgment before drawing, persistent zones, printer isolation, stale incident and pause race guards, generic machine dock hidden.\n"
+    }
+  ],
+  "physicalPrinterTest": false,
+  "windowsGuiTest": false,
+  "maximumReceiptAgeMs": 500,
+  "captureToReceiptLatencyUnknown": true
+}

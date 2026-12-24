@@ -1,0 +1,83 @@
+{
+  "version": "4.2.5-test",
+  "predecessor": "4.2.4-test",
+  "changedExistingFiles": [
+    "AGENTS.md",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "ImaquinaPrint.spec",
+    "bridge.py",
+    "creator_inspection.js",
+    "fleet_protocol_manifest.json",
+    "moonraker_materials.py",
+    "network_discovery.py",
+    "network_recovery.py",
+    "offline_manifest.json",
+    "panel.js",
+    "protocol_reference/creator_inspection.js",
+    "protocol_reference/panel.js",
+    "protocol_reference/translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "translations.json"
+  ],
+  "unchangedExistingFiles": 1190,
+  "changedPythonDefinitions": {
+    "bridge.py": [
+      "Handler",
+      "loop_thread",
+      "state_payload"
+    ],
+    "network_recovery.py": [
+      "learn"
+    ],
+    "network_discovery.py": [
+      "pair"
+    ],
+    "moonraker_materials.py": [
+      "metadata"
+    ]
+  },
+  "explicitlyVerifiedUnchanged": [
+    "camera.py",
+    "creator_camera.py",
+    "moonraker_camera.py",
+    "native_detector.py",
+    "vision.py",
+    "alerts.py",
+    "layer_inspection.py",
+    "layer_runner.py",
+    "models.js",
+    "gcode_timing.js",
+    "parse_worker.js",
+    "recovery_engine.py",
+    "auto_gcode.py",
+    "creator_gcode.py",
+    "recording_destinations.py",
+    "temperature_control.py",
+    "fan_control.py",
+    "moonraker_transport.py"
+  ],
+  "newEngine": "connection_assistant.py",
+  "manualCommandsRequired": false,
+  "automaticIdentityRule": "Previously learned unambiguous local MAC + two failed stock polls + fresh valid native Moonraker response + final identity/config recheck",
+  "fallback": "In-app same-machine confirmation; no IP/name-only merges",
+  "cleanDataCases": [
+    "empty SQLite",
+    "native discovery and registration",
+    "JSON file material arrays",
+    "HTTP G-code download",
+    "MJPEG frame reception",
+    "restart metadata/hub reset",
+    "new filename creates a new job binding",
+    "duplicate IP rejected"
+  ],
+  "notImplemented": [
+    "general unknown-error code repair",
+    "firmware modification",
+    "physical delay correction",
+    "remote internet monitoring"
+  ],
+  "physicalValidation": false,
+  "windowsExecution": false
+}

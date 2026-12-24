@@ -1,0 +1,42 @@
+{
+  "version": "3.1.3",
+  "base": "3.1.2",
+  "authorizedExistingFiles": [
+    "bridge.py",
+    "dashboard.js",
+    "printer_discovery.js",
+    "printer-catalog.json",
+    "ImaquinaPrint.spec",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "translations.json",
+    "installer_translations.json",
+    "offline_manifest.json",
+    "fleet_protocol_manifest.json",
+    "protocol_reference/translations.json",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "AGENTS.md"
+  ],
+  "protectedModules": [
+    "G-code",
+    "animation",
+    "AI",
+    "camera",
+    "controls",
+    "calibration"
+  ],
+  "physicalPrinterVerified": false,
+  "windowsExecutionVerified": false,
+  "protocols": [
+    "flashforge",
+    "creality",
+    "moonraker",
+    "octoprint"
+  ],
+  "limitations": [
+    "Automatic recognition requires an identifiable local service. Catalog membership alone is not proof of a compatible API.",
+    "Unsupported advertised printers are pending; they do not acquire working monitoring automatically.",
+    "Bounded scan: up to 512 private IPv4 addresses and 25 seconds; exact IP check available."
+  ]
+}

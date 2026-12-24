@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "sourceSha256": "92b3be46b4b4eed5b6f186ee92c8642b667511f3355435f2aab35bd1c956e4c4",
+  "realUserFile": true,
+  "layers": 425,
+  "segments": 1094950,
+  "geometryTimingColumnsBefore": "9db71ea5797656d1688ef4e2fefe64cf83da329afadd3f336d76053ceeb15a4f",
+  "geometryTimingColumnsAfter": "9db71ea5797656d1688ef4e2fefe64cf83da329afadd3f336d76053ceeb15a4f",
+  "reports": [
+    {
+      "profile": "flashforge-ad5x",
+      "frames": 40,
+      "firstFrameLayers": 0,
+      "lastFrameLayers": 425,
+      "geometrySegments": 1094950,
+      "maxFrameMs": 451.60426500000176,
+      "medianFrameMs": 221.04269199999544,
+      "steadyMeanMs": 9.558416277776107
+    },
+    {
+      "profile": "snapmaker-u1",
+      "frames": 40,
+      "firstFrameLayers": 0,
+      "lastFrameLayers": 425,
+      "geometrySegments": 1094950,
+      "maxFrameMs": 427.38220200000796,
+      "medianFrameMs": 216.04325800000515,
+      "steadyMeanMs": 8.608279833333249
+    }
+  ],
+  "scope": "Accelerated offline visual preview from real file; no printer commands or physical test",
+  "browserVerified": false,
+  "physicalPrinterVerified": false
+}

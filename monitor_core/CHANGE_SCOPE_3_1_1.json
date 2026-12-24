@@ -1,0 +1,28 @@
+{
+  "changes": {
+    "AGENTS.md": "Autorización y límites de esta solicitud.",
+    "creator_gcode.py": "Recuperar copias LAN y último modelo persistente al abrir durante impresión, revalidando identidad actual.",
+    "FUNCIONES_APROBADAS_BASE_28.json": "Autorizar exclusivamente la nueva huella de creator_gcode bajo esta instrucción; históricos intactos.",
+    "release_gate.py": "Comparación obligatoria con V3.1 y pruebas nuevas, sin cambiar pruebas previas.",
+    "release_info.py": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "setup_windows.ps1": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "setup_worker.ps1": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "translations.json": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "installer_translations.json": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "offline_manifest.json": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "fleet_protocol_manifest.json": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "protocol_reference/translations.json": "Identificación coherente V3.1.1; solo versión y huella de catálogo correspondiente.",
+    "lan_reception.py": "Mensaje de recuperación sin exigir nuevo envío; sesiones/recepción intactas."
+  },
+  "additions": {
+    "PREVIOUS_RELEASE_3_1_0.json": "Inventario exacto e inmutable de entrega anterior.",
+    "CHANGE_SCOPE_3_1_1.json": "Razones por archivo autorizadas para la revisión.",
+    "compare_previous.py": "Bloqueo de cambios no solicitados, borrados y añadidos.",
+    "tests/test_previous_release_311.py": "Pruebas negativas de preservación y referencia inmutable.",
+    "tests/test_retained_recovery_311.py": "Recuperación con impresión iniciada, sesión anterior, ambigüedad y corrupción.",
+    "ESTADO_3_1_1.md": "Comportamiento, límites y validación real de la actualización.",
+    "VALIDACION_3_1_1.json": "Resultados de regresiones y comparación de preservación de V3.1.1.",
+    "packaging/package311.py": "Empaquetador V3.1.1; comparación obligatoria y fuentes congeladas tras gate.",
+    "tests/test_http_311.py": "Sucesor de prueba HTTP31 con única diferencia de versión esperada."
+  }
+}

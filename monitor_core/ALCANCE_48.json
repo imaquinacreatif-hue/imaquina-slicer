@@ -1,0 +1,22 @@
+{
+  "auto_gcode.py": {
+    "changed": [
+      "acquire"
+    ],
+    "added": []
+  },
+  "creator_gcode.py": {
+    "changed": [
+      "match"
+    ],
+    "added": [
+      "recovery_needed"
+    ]
+  },
+  "slicer_cache.py": {
+    "changed": [
+      "worker"
+    ],
+    "added": []
+  }
+}

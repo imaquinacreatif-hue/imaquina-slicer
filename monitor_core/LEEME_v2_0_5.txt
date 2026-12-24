@@ -1,0 +1,15 @@
+IMAQUINA PRINT 2.0.5
+
+Vista simplificada y corrección de Cámaras:
+- Solo se genera un panel de cámara por impresora en la vista activa. El mismo panel y su imagen se trasladan entre Mis impresoras y Cámaras. Antes coexistían dos paneles y el vídeo se conectaba al oculto.
+- Se conservan selección de impresoras, información desplegable, cámaras, progreso, tiempos disponibles, velocidad reportada, temperaturas disponibles y consumo global estimado en gramos.
+- Se ocultan bloques de slots sin reparto confirmado, consumo duplicado por cabezal, indicador de slot no reportado, flujo vacío, estimación de archivo vacía y gráficos de temperatura.
+- La potencia solo se muestra si la lectura del equipo contiene un valor numérico. Se omiten filas térmicas de cero sin objetivo.
+- Se oculta la capa en esta vista simplificada: en la captura AD5X el dato variaba durante movimientos de purga, sin identificar una capa real fiable.
+- Se mantienen resúmenes de trabajos terminados y captura de pieza/residuos para comparar y calibrar el consumo.
+
+El consumo global se obtiene del contador de filamento; su conversión a gramos es estimada. No se distribuye entre colores. El contador AD5X avanza en bloques y esta actualización no lo convierte en una medición continua ni en un pesaje en vivo. No se modifica firmware ni se añaden consultas TCP/Moonraker.
+
+Actualización: descomprime en una carpeta nueva, ejecuta COMPILAR_EXE.bat, cierra Imaquina Print y ejecuta salida/Imaquina_Print_Setup.exe. Conserva la configuración existente. PC e iPhone deben usar el panel local actualizado; recarga la página del iPhone.
+
+Validación: sintaxis JavaScript; prueba DOM con la página completa (cámara única, misma imagen y URL al cambiar de vista, 20 refrescos, datos vacíos ocultos, gramos visibles, potencia real preservada). Vídeo físico y Windows pendientes de comprobar en el taller.

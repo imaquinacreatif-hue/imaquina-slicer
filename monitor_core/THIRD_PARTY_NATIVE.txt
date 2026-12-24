@@ -1,0 +1,6 @@
+Native engine dependencies: ONNX Runtime (MIT), OpenCV (Apache 2.0), NumPy (BSD). Dependencies retain their bundled licenses.
+Spaghetti model: Obico / The Spaghetti Detective. Source and original metadata:
+https://github.com/TheSpaghettiDetective/obico-server/tree/6f938964c63892df2b6d5b68d99ea783fc1a7c78/ml_api
+Model URL: https://www.obico.io/static_pub/ml-models/model-weights-5a6b1be1fa.onnx
+SHA-256: 0a6ebd8e30dbf6a450c50f9c0a5406f04ba7eb1c99fd5996e888c78bb383b9aa
+Upstream repository license is included as LICENSE_OBICO.txt. Model weights are unmodified. Our native adapter implements CPU input preparation and maximum reported failure score; it does not copy upstream server code.

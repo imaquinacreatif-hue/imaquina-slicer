@@ -1,0 +1,118 @@
+{
+  "base": "0.1.0-alpha.15",
+  "version": "0.1.0-alpha.16",
+  "authorization": "Solicitud expresa: entrega completa con cambios necesarios para seguimiento y cambios de cabezal U1; usar G-code y diagnóstico aportados.",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "8791758ba5ea76243ebee0fb85f578d1bf82b3731eae6f71797067c09f2c95f7",
+      "after": "ee00cea3f75179c7d20066923390b4702deddabcb8f49e01a485d4b6d8c8faa0"
+    },
+    {
+      "path": "ImaquinaPrint.spec",
+      "before": "446a8f6f4f6ce652da0097a2ea59b9fa4b57ca18e4a92002772d2c60a693cab2",
+      "after": "ff278da8fa527b328336aee726d3fce4dc2f7bed87be759e598f8273a5c3d9ca"
+    },
+    {
+      "path": "bridge.py",
+      "before": "512fb7ea6fe4912d8ce8d7f6f3b6838d10d947b653526a0d1c35e6b747f5a083",
+      "after": "ba16e3f648c36931fe17ff02d3b39a5c8956d9fcf4dabe6bd6e60cea0f7f0400"
+    },
+    {
+      "path": "fan_controls.js",
+      "before": "14701ca35534eee0229e00ac99e55106679a2c2ade8911aa52a7482b3f82980d",
+      "after": "5fe23f1d955ffa20597f6e4bfd86f7203e7567b4b8aaf3e49a7873ce7c748ef6"
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "3352fe0a36d4e11baca326826a3a9b6a9310e4ca11a5b4e2642bd39d5d92d86f",
+      "after": "62fd0da9d7507cc998a9d6713ca22c195a7290d923d3a53881dfd9befaebb851"
+    },
+    {
+      "path": "machine_scenes.js",
+      "before": "fcf9e882f56129027e51fa63d4d4a0aeb2c321cc04a1d540aa4899980436eb21",
+      "after": "82c43dc6a1eea2b15720712867230bea4fbff721591d12da4d5ae847e13074d0"
+    },
+    {
+      "path": "moonraker_motion.py",
+      "before": "08a4425bcf1826f8d6905695d9c3ba6cc8f28888e2d2010dad744dc9521d8d15",
+      "after": "bd2c4e21106dd330ba53c0ed6aed7bd31b21e81f015d255b08e52da02ac7de7a"
+    },
+    {
+      "path": "motion_live.js",
+      "before": "df8a38c192769eecd677c43c297da233dfb8fc4902ebe6d16864977c2146fa4f",
+      "after": "4f3fe212ef7b4521e1fe499e6062914f94d850a003c3324dc8feccf8d8bcc905"
+    },
+    {
+      "path": "panel.html",
+      "before": "0d8337153c61d41ce769b178268e2ff88d73bd4ff0fc9dfc4335fb915e7f868f",
+      "after": "59868286cc2fe3eb7ea5ffd3938add653c62776996481440e5dac0a8694da6b8"
+    },
+    {
+      "path": "panel.js",
+      "before": "495b03bd44a20f1539a54a975b0524b0ffa767d561474ca70d312c564e4d6352",
+      "after": "0b992350dd05fe57623abbb894df1e70220827c4f6dff9af52d63d3b774d2acb"
+    },
+    {
+      "path": "protocol_reference/fan_controls.js",
+      "before": "14701ca35534eee0229e00ac99e55106679a2c2ade8911aa52a7482b3f82980d",
+      "after": "5fe23f1d955ffa20597f6e4bfd86f7203e7567b4b8aaf3e49a7873ce7c748ef6"
+    },
+    {
+      "path": "protocol_reference/machine_scenes.js",
+      "before": "fcf9e882f56129027e51fa63d4d4a0aeb2c321cc04a1d540aa4899980436eb21",
+      "after": "82c43dc6a1eea2b15720712867230bea4fbff721591d12da4d5ae847e13074d0"
+    },
+    {
+      "path": "protocol_reference/motion_live.js",
+      "before": "df8a38c192769eecd677c43c297da233dfb8fc4902ebe6d16864977c2146fa4f",
+      "after": "4f3fe212ef7b4521e1fe499e6062914f94d850a003c3324dc8feccf8d8bcc905"
+    },
+    {
+      "path": "protocol_reference/panel.html",
+      "before": "0d8337153c61d41ce769b178268e2ff88d73bd4ff0fc9dfc4335fb915e7f868f",
+      "after": "59868286cc2fe3eb7ea5ffd3938add653c62776996481440e5dac0a8694da6b8"
+    },
+    {
+      "path": "protocol_reference/panel.js",
+      "before": "495b03bd44a20f1539a54a975b0524b0ffa767d561474ca70d312c564e4d6352",
+      "after": "0b992350dd05fe57623abbb894df1e70220827c4f6dff9af52d63d3b774d2acb"
+    },
+    {
+      "path": "protocol_reference/snapmaker_u1_live.js",
+      "before": "4573d65ce431d8144a1ce6c7392c4ca33dcc7ca370ae1e623a7a530eec9c3115",
+      "after": "2c1e0b2bc3ed364ebacbcc0c5fee425c816a516b84da91258cf5174fd077b3da"
+    },
+    {
+      "path": "protocol_reference/u1_motion_smoothing.js",
+      "before": "9e1f63bcad1def77f00e97f62a6a6f57c9c4c47037168ec603b3e46d5a078304",
+      "after": "6fffee0dae80497e604fbd6ec33a22a9cf00e8d6eaeb6e43f13424efa052bf44"
+    },
+    {
+      "path": "release_info.py",
+      "before": "6c9aa7e855ed2122a5f2a441f3f979e2fb95fa8472200e64537a7f300edc6064",
+      "after": "ecb5779436aa692184ae10d6d4122f457fd411e24748e59bdf2e98eb6647dd70"
+    },
+    {
+      "path": "snapmaker_u1_live.js",
+      "before": "4573d65ce431d8144a1ce6c7392c4ca33dcc7ca370ae1e623a7a530eec9c3115",
+      "after": "2c1e0b2bc3ed364ebacbcc0c5fee425c816a516b84da91258cf5174fd077b3da"
+    },
+    {
+      "path": "u1_motion_smoothing.js",
+      "before": "9e1f63bcad1def77f00e97f62a6a6f57c9c4c47037168ec603b3e46d5a078304",
+      "after": "6fffee0dae80497e604fbd6ec33a22a9cf00e8d6eaeb6e43f13424efa052bf44"
+    },
+    {
+      "path": "version_badge.js",
+      "before": "899a1ceb7954d111a177ab6f2855937b8395b33e5e4af2fb2f34b63ae9fc7d45",
+      "after": "b0d74143a62aa62735156d628ddd3893b8e09f962fdf2c85ada21b6db5c1feb9"
+    }
+  ],
+  "newModules": [
+    "u1_file_materials.py",
+    "u1_file_materials.js"
+  ],
+  "physicalVerified": false,
+  "windowsVerified": false
+}

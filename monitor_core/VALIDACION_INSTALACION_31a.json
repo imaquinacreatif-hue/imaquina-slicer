@@ -1,0 +1,13 @@
+{
+  "reproducedOriginalFailure": true,
+  "pythonChecks": {
+    "Python 3.11.17": "PASS: protecci\u00f3n \u00edntegra, cambio del visor bloqueado y comparaci\u00f3n de funciones estable",
+    "Python 3.12.14": "PASS: protecci\u00f3n \u00edntegra, cambio del visor bloqueado y comparaci\u00f3n de funciones estable",
+    "Python 3.13.16": "PASS: protecci\u00f3n \u00edntegra, cambio del visor bloqueado y comparaci\u00f3n de funciones estable"
+  },
+  "applicationRuntimeFilesUnchangedFrom31": true,
+  "windowsPhysicalCompilationTest": false,
+  "exeSHA256": "84e695b6b3f4f6840096b7f0288e0a2852a5cc7008c172472d9610cf3d3c84c3",
+  "payloadSHA256": "f306f7af99a1b8c5efbde2216ad49fcbf381e52127e2eccbd72fe53f7a1ece0e",
+  "bytes": 1146024
+}

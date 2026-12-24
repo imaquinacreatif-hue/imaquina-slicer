@@ -1,0 +1,32 @@
+{
+  "previous": "4.2.2-test",
+  "checkpointSha256": "a6107db1a7d5e019332fffb26373b6fdee9d397d545cbd8952ad82fce0a59ffc",
+  "allowedChanged": [
+    "AGENTS.md",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "ImaquinaPrint.spec",
+    "bridge.py",
+    "connection_setup.py",
+    "fan_control.py",
+    "fleet_protocol.py",
+    "fleet_protocol_manifest.json",
+    "fleet_resilience.py",
+    "gcode_timing.js",
+    "models.js",
+    "motion_supervisor.js",
+    "offline_manifest.json",
+    "panel.js",
+    "protocol_reference/gcode_timing.js",
+    "protocol_reference/models.js",
+    "protocol_reference/motion_supervisor.js",
+    "protocol_reference/panel.js",
+    "protocol_reference/translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "temperature_control.py",
+    "translations.json"
+  ],
+  "authorization": "User requests Moonraker as additional communication route, preserving approved FlashForge behavior.",
+  "physicalVerified": false
+}

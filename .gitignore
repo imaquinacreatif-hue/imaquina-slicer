@@ -1,0 +1,7 @@
+motor/
+.venv/
+__pycache__/
+*.pyc
+monitor_core/assets/
+monitor_core/third_party/
+monitor_core/protocol_reference/

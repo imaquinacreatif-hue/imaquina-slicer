@@ -1,0 +1,18 @@
+IMAQUINA PRINT 2.0.10 — ALERTA FLOTANTE
+
+Compila con COMPILAR_EXE.bat e instala salida/Imaquina_Print_Setup.exe después de cerrar el programa. Conserva los datos y la configuración. No reinstales Docker.
+
+Cuando hay una alerta pendiente, aparece una ventana sobre la vista actual, centrada en la pantalla visible, sin importar el desplazamiento, módulo o ficha seleccionada. El botón Atender alerta es grande y muestra la impresora, el número de alerta y los segundos restantes. Si varias impresoras alertan, cada una tiene su propio botón.
+
+Atender alerta mantiene la impresión; la ventana desaparece cuando el servidor confirma que ya se atendió. Escape o pulsar fuera no atienden ni ocultan la alerta. La cuenta regresiva no se reinicia al cambiar de pantalla. Al solicitarse la pausa, se cierra la ventana de atención y el estado de pausa permanece en el panel.
+
+Repite las dos pruebas de la versión 2.0.9, desplazando antes el panel hacia abajo o entrando a Cámaras, Historial o Conexiones. Una alerta también debe aparecer sobre una ventana de configuración abierta. Las pruebas simulan la detección, pero solicitan una pausa REAL si no se atienden a los 9 segundos.
+
+Este aviso aparece dentro de la aplicación o página abierta; no es una notificación del sistema ni puede mostrarse sobre otras aplicaciones o con el iPhone bloqueado.
+
+Verificaciones: pruebas DOM de módulos, ventanas abiertas, persistencia del botón al refrescar y dos alertas simultáneas; sintaxis JS; regresiones de alertas supervisadas y controles. La ubicación visual final debe comprobarse en Windows e iPhone.
+
+PRUEBA DEL DETECTOR REAL
+En Alcance de detección y pruebas, pulsa Probar detector con imagen real. Selecciona un JPEG (máximo 4 MB) de una impresión correcta y luego una imagen de espagueti real. Muestra la puntuación obtenida del modelo Docker. No activa incidentes ni envía órdenes: es una evaluación aislada, sin guardar imágenes o alterar la calibración. La vigilancia normal permanece activa por separado. Si el detector está ocupado, espera unos segundos y reintenta.
+
+Prueba varias imágenes con el ángulo, iluminación y distancia de tu cámara. Anota falsos positivos (impresión correcta con >=90%) y falsos negativos (espagueti con <90%). Una imagen de prueba no valida todas las condiciones ni las otras categorías de falla. No provoques fallas deliberadas en la máquina.

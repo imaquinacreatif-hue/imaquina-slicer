@@ -1,0 +1,64 @@
+{
+  "version": "2.2.25",
+  "tests": [
+    {
+      "test": "test_detection_camera_25.py",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.024s\n\nOK\n"
+    },
+    {
+      "test": "test_vision_guard.py",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 3.162s\n\nOK\n"
+    },
+    {
+      "test": "test_supervised_alert.py",
+      "passed": true,
+      "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.356s\n\nOK\n"
+    },
+    {
+      "test": "test_release_17.py",
+      "passed": true,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.729s\n\nOK\n"
+    },
+    {
+      "test": "test_camera_routing_22.py",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.028s\n\nOK\n"
+    },
+    {
+      "test": "test_version_19.py",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.517s\n\nOK\n"
+    },
+    {
+      "test": "test_creator_endpoints.py",
+      "passed": true,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.530s\n\nOK\n"
+    },
+    {
+      "test": "test_camera_worker_18.cjs",
+      "passed": true,
+      "output": "PASS: split multipart headers and bodies, continuous reading while UI stalls, 100 queued source frames reduced to the newest, one bitmap in flight, no decoder queue.\n"
+    },
+    {
+      "test": "test_camera_surface_18.cjs",
+      "passed": true,
+      "output": "PASS: worker canvas displays frames and measured latency, healthy checks keep connection, old workers discarded, every bitmap released, hidden surface stopped; G-code DOM untouched.\n"
+    },
+    {
+      "test": "test_follow_v16.cjs",
+      "passed": true,
+      "output": "PASS: layer telemetry wins over percent, initial purge excluded, animated path bounded to current layer, pause freezes and resumes, 20 state updates never detach live camera, camera/model identities stay separate.\n"
+    },
+    {
+      "test": "test_alert_exclusions_21.cjs",
+      "passed": true,
+      "output": "PASS: alert action, exact capture, acknowledgment before drawing, persistent zones, printer isolation, stale incident and pause race guards, generic machine dock hidden.\n"
+    }
+  ],
+  "physicalPrinterTest": false,
+  "windowsGuiTest": false,
+  "inferenceTestUsesStubScore": true,
+  "rollbackOfReceiptDeadline": true
+}

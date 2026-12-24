@@ -1,0 +1,24 @@
+{
+  "previous": "4.2.3-test",
+  "checkpointSha256": "26c3efa0b3173d5e4d2c2ba76c39c194f97c5fd7e4e7ecf5b71a354a39816c8a",
+  "allowedChanged": [
+    "AGENTS.md",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "ImaquinaPrint.spec",
+    "bridge.py",
+    "camera.py",
+    "fleet_protocol_manifest.json",
+    "gcode_timing.js",
+    "moonraker_transport.py",
+    "offline_manifest.json",
+    "panel.js",
+    "protocol_reference/gcode_timing.js",
+    "protocol_reference/panel.js",
+    "protocol_reference/translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "translations.json"
+  ],
+  "authorization": "User reports camera failure and missing consumption/slots; correct additional Moonraker route while preserving stock features."
+}

@@ -1,0 +1,20 @@
+{
+  "version": "3.0.0",
+  "base": "2.2.77",
+  "singleExe": true,
+  "requiresSidecar": false,
+  "offlineComponentsVerified": 63,
+  "regressionSuites": 68,
+  "allSuitesPassed": true,
+  "fullSha256": "e05b9dfc5cdd75809f781be182dba2cf922e6d2908c3f4b54d533215906b1e43",
+  "payloadSha256": "6093466e17187769ff2dee098c47bfcebfd3c170f8240a7962bc5b21d8c28e1d",
+  "windowsExecutionVerified": false,
+  "physicalPrinterVerified": false,
+  "files": [
+    {
+      "name": "Imaquina_Print_V3_0_Instalar.exe",
+      "bytes": 703506979,
+      "sha256": "e05b9dfc5cdd75809f781be182dba2cf922e6d2908c3f4b54d533215906b1e43"
+    }
+  ]
+}

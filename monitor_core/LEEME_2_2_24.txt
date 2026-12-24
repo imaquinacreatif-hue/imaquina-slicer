@@ -1,0 +1,52 @@
+IMAQUINA PRINT 2.2.24 — TRANSMISIÓN DE CÁMARA SIN REPRODUCIR COLAS ANTIGUAS
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_24_Actualizacion.exe.
+Esta entrega se concentra en cámara. G-code, color/spool, exclusiones,
+comparación de capas, avisos, detector y cuenta regresiva conservan la 2.2.23.
+Tus impresoras y datos se conservan.
+
+CAMBIOS
+El lector del navegador termina de extraer los JPEG completos de cada paquete
+antes de iniciar la decodificación. Si llegan cien juntos, comienza con el último.
+Una decodificación demorada no entrega imágenes con más de 500 ms desde su
+recepción en la PC. El visor aplica la misma comprobación si un bitmap quedó
+retenido en la cola de eventos de una ventana bloqueada; lo libera y solicita
+al lector la siguiente imagen reciente, sin reproducir la cola pendiente.
+
+El lector Creator devuelve a la IA una imagen de menos de 500 ms desde recepción
+en la PC; espera una nueva si la anterior excedió ese límite. No devuelve una
+captura de dos segundos como si fuera reciente. Los endpoints de cámara aplican
+la misma comprobación para los lectores originales de otros equipos.
+La medición de cola dentro del navegador usa su propio reloj. Una actualización
+de estado demorada no puede disfrazar una imagen retenida como reciente.
+El reloj de cámara se comprueba por separado con peticiones de ida y vuelta
+inferiores a 250 ms; no se modifica el reloj del G-code.
+Se conserva CameraHub original para AD5X; no se reemplaza por el de Creator.
+La conexión de video desactiva Nagle y limita el búfer de envío a 64 KiB.
+Continúa una sola conexión ascendente compartida entre visor e IA por impresora.
+
+VALIDACIÓN
+Se simula un paquete con 100 imágenes: la primera mostrada es la número 100.
+Se demora el decodificador 2.1 segundos: la imagen antigua no se entrega.
+Se demora la cola de mensajes de la ventana 2.1 segundos: el bitmap no se dibuja.
+Se comprueba que el lector espere y devuelva una imagen reciente, que libere
+los bitmaps y que una fuente detenida no devuelva su imagen antigua.
+También se verifican identidad de cámara, integridad del G-code e instalación.
+No se ha ejecutado la app en Windows ni se tiene acceso físico a tus impresoras.
+
+LÍMITE DE LA MEDICIÓN
+500 ms es un límite sobre el tiempo desde RECEPCIÓN en la PC, no una garantía
+de latencia desde la captura óptica. El firmware puede entregar una imagen
+que ya viene retrasada. La comprobación actual no mide ese tiempo previo.
+El último diagnóstico real mostró 1.25 imágenes/s y el video directo también
+tenía pausas. Esta entrega no demuestra aumentar la frecuencia de la fuente
+ni eliminar todos los dos segundos observados en la máquina real.
+No se cambia firmware, red, resolución de origen ni se fabrican cuadros
+intermedios para aparentar que la cámara envió más imágenes.
+
+PRUEBA REAL
+Después de instalar, compara el movimiento de la máquina con el panel.
+Para medir el retraso real en video, encuadra simultáneamente el movimiento
+físico y la pantalla. El diagnóstico registra descartes de imágenes antiguas,
+frecuencia recibida y tiempo desde recepción a pantalla. Un valor pequeño de
+ese último indicador no significa que la captura de la impresora no tenga delay.

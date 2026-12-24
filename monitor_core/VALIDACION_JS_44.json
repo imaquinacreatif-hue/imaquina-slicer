@@ -1,0 +1,67 @@
+[
+  {
+    "name": "test_pickup_pause_44",
+    "code": 0,
+    "output": "PASS44: stationary pickup exactly2s per true Creator change; T0-T3; duration grows2s/change; explicit immediate G4 reused; later purge wait preserved; fixed clock .25/1/3 rates; measured-pose hold; no geometry/scene/AD5X changes.\n"
+  },
+  {
+    "name": "test_tool_labels_44",
+    "code": 0,
+    "output": "PASS44 labels: T0-T3 internally unchanged; T1-T4 in drawing, change status, active label, thermal/consumption display and coordinate form; preview drawing commands identical to43; stored data/keys/colors unchanged.\n"
+  },
+  {
+    "name": "test_dashboard_43",
+    "code": 0,
+    "output": "PASS dashboard43: brand grouping, live totals, existing machine console, camera view, machine-filtered jobs/history and pagination, add chooser/manual/scan, future/empty fleets, escaped data, unique IDs\n"
+  },
+  {
+    "name": "test_layer_playback_40",
+    "code": 0,
+    "output": "PASS: native ETA pacing, measured consecutive layers, no training partial layers, per-printer/job state, pause/resume, clock reset, skipped/regressing layers, stale freeze, unchanged geometry.\n"
+  },
+  {
+    "name": "test_tool_changes_27",
+    "code": 0,
+    "output": "PASS: initial/repeated T ignored; internal change and explicit G4 counted once; docks and return simulated without extrusion; layer-start change played; pause/resume; Worker supports old and new inputs; arcs, geometry and non-change timing identical to 2.2.26.\n"
+  },
+  {
+    "name": "test_gcode_animation",
+    "code": 0,
+    "output": "PASS: travel, extrusion, interpolation, tool changes and arcs\n"
+  },
+  {
+    "name": "test_follow_v16",
+    "code": 0,
+    "output": "PASS: layer telemetry wins over percent, initial purge excluded, animated path bounded to current layer, pause freezes and resumes, 20 state updates never detach live camera, camera/model identities stay separate.\n"
+  },
+  {
+    "name": "test_fleet_ui_43",
+    "code": 0,
+    "output": "PASS: usable empty fleet, bundled photo buttons, single-machine selection, real availability counter, reported slot/color, printer filters, collapsed records, 12-row pagination, delete-to-empty cleanup, unique IDs\n"
+  },
+  {
+    "name": "test_connection_setup",
+    "code": 0,
+    "output": "PASS: native model suggestions, automatic profile recognition, optional port autofill, adapter-specific fields, honest pending support, failed probe prevents save and restores form\n"
+  },
+  {
+    "name": "test_alert_exclusions_21",
+    "code": 0,
+    "output": "PASS: alert action, exact capture, acknowledgment before drawing, persistent zones, printer isolation, stale incident and pause race guards, generic machine dock hidden.\n"
+  },
+  {
+    "name": "test_iphone_camera_28",
+    "code": 0,
+    "output": "PASS: iPhone/iPad native MJPEG; healthy stream retained; first-frame dimensions without onload; background stop/resume and stale callback guard; PC Worker retained; async failure, Worker error and no-frame timeout switch to native once; late bitmaps released.\n"
+  },
+  {
+    "name": "test_notices_ui_18",
+    "code": 0,
+    "output": "PASS: machine messages remain visible inside the active AI alert, get their own popup afterward, refresh while the panel has an active input, and close after attendance.\n"
+  },
+  {
+    "name": "test_creator_ui",
+    "code": 0,
+    "output": "PASS: Creator continuous MJPEG, healthy stream kept, age text absent, short outage retained, hidden stream stopped and reopened, normalized zones, summed heads, escaped floating notice, attending closes notice.\n"
+  }
+]

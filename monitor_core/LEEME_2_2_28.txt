@@ -1,0 +1,14 @@
+IMAQUINA PRINT 2.2.28 — Compatibilidad de cámara con iPhone
+Instala en Windows: cierra Imaquina Print, ejecuta el EXE y abre el programa actualizado. Tus máquinas y calibraciones se conservan. Comprueba 2.2.28 en el panel.
+En el iPhone cierra la pestaña anterior y abre de nuevo el enlace completo/QR de la aplicación en Safari, conectado al mismo Wi-Fi. La PC debe mantener Imaquina Print abierto.
+
+CAMBIO
+Usa el flujo MJPEG continuo mediante el visor de imágenes del navegador en iPhone/iPad, evitando depender del lector multipart en Worker. Mantiene un único flujo saludable, muestra la imagen mientras empieza a decodificar y admite detección del primer fotograma por dimensiones incluso sin evento onload. La conexión pasa por el servidor de la PC, no conecta el teléfono directamente a la impresora.
+En PC mantiene el Worker habitual; si falla de forma asíncrona, no decodifica/dibuja o no entrega ningún fotograma visible con fuente saludable, pasa al visor nativo en vez de reiniciar indefinidamente el mismo lector. Cerrar/ocultar la ficha detiene su reproducción; volver permite reabrirla. Se descartan callbacks/bitmaps de conexiones anteriores.
+Abarca las cámaras de las máquinas registradas y futuras porque todas usan el mismo visor. No reduce el retraso que ya exista antes de recibir imágenes de la impresora ni aumenta sus FPS.
+
+CONSERVADO
+Backend de cámara, detector y pausa, mensajes, exclusiones, velocidad, color/spool y G-code 2.2.27 exactos byte por byte. No cambia firmware, configuración de red ni registros de máquinas.
+
+VALIDACIÓN
+Pruebas de selección iPhone/iPad, transporte continuo, conexión saludable, fondo/regreso, errores asíncronos, timeout sin fotogramas, fallback y callbacks antiguos. Regresión del Worker de PC, G-code, avisos, exclusiones, recepción de cámara y versión/instalación. No fue posible ejecutar Safari en un iPhone real desde este entorno: falta tu comprobación en el dispositivo.

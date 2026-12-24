@@ -1,0 +1,55 @@
+{
+  "base": "0.1.0-alpha.16",
+  "version": "0.1.0-alpha.17",
+  "authorization": "Reporte del propietario: el Gcode funcionó; programa se congela tras minutos, sin No responde pero todos los botones inactivos. Conservar seguimiento aprobado; corregir carga de interfaz.",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "ee00cea3f75179c7d20066923390b4702deddabcb8f49e01a485d4b6d8c8faa0",
+      "after": "7403c8568cc30e3ffff6fb8b1708ceb9dba3adc31a79f79e55205b479fe64c60"
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "62fd0da9d7507cc998a9d6713ca22c195a7290d923d3a53881dfd9befaebb851",
+      "after": "58767cfe56401e0339e111cf5b87421e521e83acdce7fcc54c4013e2c8b4923b"
+    },
+    {
+      "path": "i18n.js",
+      "before": "0042c162b76e62cb35bbc4c07f15a97b1a3cd3a9459b9b81c736a0246440cc3e",
+      "after": "4e19b0814bad27729fb58c80ad97dc2e30c70b4d5ec835ce3976c471035e79cb"
+    },
+    {
+      "path": "panel.html",
+      "before": "59868286cc2fe3eb7ea5ffd3938add653c62776996481440e5dac0a8694da6b8",
+      "after": "0684b430f18ce65286050e2a7b7fde1d91733018d810d61ff77ad1e67845edba"
+    },
+    {
+      "path": "panel.js",
+      "before": "0b992350dd05fe57623abbb894df1e70220827c4f6dff9af52d63d3b774d2acb",
+      "after": "e140e27014f600aaaf9965a522501568712cf9f09b24b916425ab0a8dac82723"
+    },
+    {
+      "path": "protocol_reference/i18n.js",
+      "before": "0042c162b76e62cb35bbc4c07f15a97b1a3cd3a9459b9b81c736a0246440cc3e",
+      "after": "4e19b0814bad27729fb58c80ad97dc2e30c70b4d5ec835ce3976c471035e79cb"
+    },
+    {
+      "path": "protocol_reference/panel.html",
+      "before": "59868286cc2fe3eb7ea5ffd3938add653c62776996481440e5dac0a8694da6b8",
+      "after": "0684b430f18ce65286050e2a7b7fde1d91733018d810d61ff77ad1e67845edba"
+    },
+    {
+      "path": "protocol_reference/panel.js",
+      "before": "0b992350dd05fe57623abbb894df1e70220827c4f6dff9af52d63d3b774d2acb",
+      "after": "e140e27014f600aaaf9965a522501568712cf9f09b24b916425ab0a8dac82723"
+    },
+    {
+      "path": "release_info.py",
+      "before": "ecb5779436aa692184ae10d6d4122f457fd411e24748e59bdf2e98eb6647dd70",
+      "after": "fb5355b540d6b54e9fabf876ca47eec183b8d4eee6f8bdf1b87ec43517a53601"
+    }
+  ],
+  "newModules": [],
+  "physicalVerified": false,
+  "windowsVerified": false
+}

@@ -1,0 +1,84 @@
+IMAQUINA PRINT 2.2.14 — LAS 12 MEJORAS
+
+Esta entrega continúa la 2.2.13 y conserva el detector aprobado de la 2.2.9.
+Las funciones están implementadas en el código. Las pruebas descritas al final
+son automatizadas; no sustituyen la validación con una Creator e iPhone reales.
+
+1. Conservar la detección original de espagueti y cuerpos extraños.
+   El motor, sus umbrales y el reloj de alerta original permanecen.
+2. Evitar iniciar vigilancia de Creator durante la preparación reportada como
+   capa 0 y progreso 0. Sin lectura concluyente no se inventa una capa.
+3. Dibujar exclusiones manuales y elegir guardarlas para esa máquina o solamente
+   para el trabajo actual. No se permiten exclusiones que cubran casi toda la vista.
+4. Reconocer automáticamente cuerpos de cabezales Creator usando plantillas de
+   las imágenes proporcionadas. Las máscaras siguen la posición reconocida.
+   Una posición o iluminación desconocida puede no reconocerse: se mantienen
+   las exclusiones manuales. No se aplica esta función a la AD5X.
+5. Marcar con círculo la región detectada en la captura de alerta y descarga.
+   La marca del detector original es una localización aproximada; la comparación
+   geométrica marca la región de discrepancia obtenida del análisis visual.
+6. Preferir video WebRTC en la red local. Se transmite el fotograma más reciente,
+   sin una cola de imágenes ni el mensaje intermitente de última imagen recibida.
+   Si el navegador no establece WebRTC, se usa una única solicitud de imagen
+   reciente a la vez. Se descartan imágenes atrasadas. Reconexión y suspensión
+   al ocultar la página protegen el visor del iPhone.
+7. Vincular cámara, capturas y respuestas a la máquina seleccionada. Cambiar de
+   máquina o cerrar el visor invalida las respuestas pendientes.
+8. Capturar automáticamente G-code/3MF disponible en las rutas locales del PC
+   y cachés del slicer, incluyendo archivos grandes de Creator. Se conserva la
+   carga manual. La captura no puede obtener un archivo que la impresora no
+   exponga y que tampoco exista en esas rutas: no se inventa un acceso remoto.
+9. Restaurar la carga y actualización de la animación del trabajo vinculado sin
+   modificar models.js ni sus cálculos de movimiento y velocidad aprobados.
+10. Mostrar mensajes nativos de la impresora en ventanas flotantes con Atender.
+    Atender registra la atención; no equivale a reanudar la máquina ni confirma
+    que haya terminado de estabilizar temperatura. Se espera su estado real.
+11. Registrar consumo acumulado total y estimación por cabezal, incluyendo cambios
+    de cabezal y sustitución de filamento. Un intervalo sin evidencia suficiente
+    queda sin asignar en vez de adjudicarse a un cabezal incorrecto.
+12. Comparar la imagen de capas terminadas con la geometría de extrusión del
+    G-code del trabajo actual. Detectar falta de material visible y diferencias
+    de altura que superen la resolución visual. Una discrepancia confirmada en
+    dos imágenes distintas entra en el mismo reloj original de alerta y pausa.
+
+CONFIGURAR LA REVISIÓN POR CAPAS
+En el panel Creator pulsa Calibrar cámara. Con la cama visible, coloca una regla
+vertical apoyada en ella, sin inclinarla. Selecciona las cuatro esquinas siguiendo
+los ejes X/Y indicados. Marca la base de la regla y dos marcas de altura conocida;
+por defecto son 20 y 40 mm, pero puedes introducir sus alturas reales. Son siete
+puntos en total. Guarda. Se conserva para esa máquina.
+La cámara debe permanecer fija. El sistema registra la posición visible de la
+cama para compensar sus movimientos; si no puede registrarla, no lanza una
+alerta geométrica. Recalibra si cambias cámara, encuadre o posición física.
+No mide diferencias menores que la tolerancia visual indicada en el panel.
+Una sola cámara no garantiza distinguir una diferencia de 0.2 mm ni material
+oculto por la propia pieza. Baja visibilidad, contraste insuficiente o cabezales
+tapando la pieza suspenden esa comparación; el detector original sigue activo.
+La primera capa se compara después de que la máquina reporte la segunda.
+
+VIDEO
+PC e iPhone deben poder comunicarse directamente en la misma red local.
+WebRTC no usa servicios STUN externos. El límite de salida es 15 fotogramas/s;
+la frecuencia real depende de la cámara. Cambiar de transporte no puede crear
+fotogramas que la impresora no entregue. No se ha medido la latencia física aquí.
+
+INSTALACIÓN
+Extrae en una carpeta nueva, ejecuta COMPILAR_EXE.bat en Windows y espera a que
+termine. Este proceso instala también el motor WebRTC y prepara el modelo nativo.
+Cierra la aplicación anterior e instala salida\Imaquina_Print_Setup.exe.
+La actualización conserva los equipos y trabajos existentes.
+
+VERIFICACIÓN
+Pruebas automatizadas de geometría, perspectiva, ausencia de extrusión, diferencia
+de altura visible, exclusiones, reconocimiento de cabezales y confirmación de
+incidentes. Pruebas de endpoints de cámara, configuración, aislamiento entre
+máquinas, negociación y cierre WebRTC, respaldo sin cola y descarte de respuestas
+canceladas. Regresión de vinculación/captura G-code y animación.
+Se verificó la identidad del detector nativo, alertas, materiales, models.js y
+las funciones originales de inferencia, cámara AD5X y control.
+No se ejecutaron inferencia ONNX real, códecs WebRTC de extremo a extremo ni el
+compilador Windows en este entorno. Faltan sus dependencias y una máquina física.
+El test histórico de catálogo espera 54 entradas aunque la base 2.2.9 ya tiene 60;
+los tests que requieren el SDK FlashForge no se pueden ejecutar aquí.
+Los documentos de versiones anteriores incluidos son históricos; esta guía
+describe la entrega actual.

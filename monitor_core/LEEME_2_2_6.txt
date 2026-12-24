@@ -1,0 +1,5 @@
+Ajuste de audio: ganancia +30%, habilitado por defecto, con desbloqueo al
+primer clic o toque si el navegador lo exige. Se descartaron los cambios de
+captura y umbral. La detección aprobada permanece idéntica a 2.2.5.
+La detección de protuberancias NO está implementada: falta calibración y
+material de validación de altura. No instalar como solución para esa falla.

@@ -1,0 +1,95 @@
+{
+  "base": "0.1.0-alpha.12",
+  "version": "0.1.0-alpha.13",
+  "authorization": "Solicitud explícita del propietario: haz lo necesario para todas las registradas/futuras y continúa con la entrega.",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "73dfb9ed1c0654e1c9e71dc307710e664e67dcd030b6100f532dee1896c95df9",
+      "after": "540d3aff58fc8aafe77256ccb9ce3476c68d52833414a2d86f37262b606156bf",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "ImaquinaPrint.spec",
+      "before": "456b5e1bb475e9fa0d52adc86603574971a9897140514fe7f525d50f2b0d71d5",
+      "after": "ef7043f47f684cb954bf479e8c48d805b5ad7034ff1e5139a4b85faafdd1c1d1",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "bridge.py",
+      "before": "c5cf7efae2f11836a9c6dd834d44fa20316f5388eb7292072049d7c0ee8ca543",
+      "after": "d87b02627dce7fbb700606c601187dc2e52bb95174422177a6e3d82435828f9e",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "connection_setup.py",
+      "before": "6927e3f6f33b0c297f5772c405c41fb632cabac089954ba30132628c886c744d",
+      "after": "e9bb8f8b2aa041ad6eea52a6a2d3fa95f24888617593c338b38f7dbd3d3b3135",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "fan_control.py",
+      "before": "068adadc9224d7750a98628864f31adf8efff9076a58b2e5927ec95782c578e8",
+      "after": "8548e230c0ce32a43c7b6869f8b2936a65cc8660863e59df967cb2f21a172f12",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "e44d7121e8cbc2c104dacf99b7641a16c4d7ef6ebfab3d614989c05c87e559df",
+      "after": "d82d8cebb59cdd511503693742e48939db7f82bbda86785017c6e46ee9fb80ee",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "network_access.py",
+      "before": "2fdee39070ac9c7dfad1314fd5404e15c6d70af82f91ddf18c4da793beaa2d4e",
+      "after": "009a01e23a86e13a8d8dc46e287f039a031c1026e5afff039b4ee0c1a554a085",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "panel.html",
+      "before": "3699d38d1822930aa726b2ce87c134836ace848b0ddcd01e4c500009cf2c6f21",
+      "after": "fc9bc8e3083b545f656911d7b08a7b44a6b4a793501e13f29a1c7ee26486c4e4",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "printer_discovery.js",
+      "before": "2f489a9eac4739948521d3eb1ba303accf23df43e7ba12f6b2b2420308ba837e",
+      "after": "cc2ac0e792354688dba7030f25fc1bda254b4838c5606f14d1c220bca3ebcbfa",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "printer_discovery.py",
+      "before": "149d8744e726b6f3d92cbaa9720ea2efda3acd32955ad4c1981186789cbda1c5",
+      "after": "c68f33d6bd5185fa08433f72a70c77c648f8b21cb3edfafa56da774d445bd592",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "protocol_reference/panel.html",
+      "before": "3699d38d1822930aa726b2ce87c134836ace848b0ddcd01e4c500009cf2c6f21",
+      "after": "fc9bc8e3083b545f656911d7b08a7b44a6b4a793501e13f29a1c7ee26486c4e4",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "release_info.py",
+      "before": "deb64789d435c86b34dc86a1bb91f96ec857ebff15f75882bad32969f23ad06b",
+      "after": "8a8198421fad2c30d30cf6f87b74a8a66f1a0e2f6eeeefc66cf8c3d9dc2affdb",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    },
+    {
+      "path": "temperature_control.py",
+      "before": "c0bdb1b9dfe5556e8dae233b6985ffc53f3f6e0e896808d57198cc6ecb59546e",
+      "after": "a7f63d6ff2770e4d2b377f37372f156b34f5b9e4bbdd48efa0fff00a61e81363",
+      "reason": "Conexión/autorización propietaria y capacidades de la vía, o identificación/empaquetado autorizado; detalle en LEEME e INVESTIGACION13."
+    }
+  ],
+  "newModules": [
+    "flashforge_cloud.py",
+    "flashforge_cloud_native.py",
+    "flashforge_cloud_abi.py",
+    "flashforge_cloud_commands.py",
+    "flashforge_account_ui.js"
+  ],
+  "physicalVerified": false,
+  "windowsVerified": false,
+  "universalBothModesCertified": false
+}

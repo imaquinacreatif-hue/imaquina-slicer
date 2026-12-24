@@ -1,0 +1,65 @@
+{
+  "version": "2.2.54",
+  "base": "2.2.53",
+  "changedFunctionalFiles": [
+    "layer_playback_clock.js: added creatorAnimationReading only; existing clock/anchor exact",
+    "panel.js: modelProgress local layer validation, modelScene verification label, existing snapshot diagnostic"
+  ],
+  "capturedEvents": [
+    {
+      "layer": 49,
+      "elapsed": 4
+    },
+    {
+      "layer": 27,
+      "elapsed": 7
+    },
+    {
+      "layer": 2,
+      "elapsed": 10
+    },
+    {
+      "layer": 4,
+      "elapsed": 52
+    },
+    {
+      "layer": 2,
+      "elapsed": 56
+    }
+  ],
+  "realReading": {
+    "nativeLayers": 49,
+    "parsedLayers": 49,
+    "lastReset": "layer-regression",
+    "anchorReady": false,
+    "clock": null
+  },
+  "testsPassed": [
+    "test_native_counter_validation_54.cjs",
+    "test_preparation_start_53.cjs",
+    "test_short_layer_continuity_52.cjs",
+    "test_single_tool_assignment_51.cjs",
+    "test_monotonic_start_50.cjs",
+    "test_tool_pattern_pacing_49.cjs",
+    "test_join_running_46.cjs",
+    "test_active_head_45.cjs",
+    "test_pickup_pause_44.cjs",
+    "test_layer_playback_40.cjs"
+  ],
+  "preserved": [
+    "all53 timing/anchor bodies byte-identical",
+    "whole models.js/parser/geometry/XY/duration/T4 identity exact",
+    "all functional Python/backend exact",
+    "native layer/speed/controls/IA data never mutated by validator"
+  ],
+  "validation": "captured counter event values replayed; actual Mazapan geometry absent,49-layer timing fixture controlled; compressed UI integration to isolate counter behavior; actual prior102/50files retained in regression suites",
+  "limitations": [
+    "Cannot establish printer firmware cause from frontend event sequence alone",
+    "Actual Mazapan G-code and continuous physical timing not supplied",
+    "Validation cannot guarantee exact intra-layer position; pending ambiguous layer may still show estimated end/hold",
+    "Isolated backwards native counter held until consistent forward progress or new job/elapsed reset; no fabricated native correction",
+    "Windows/printer not run here"
+  ],
+  "testHarnessChange": "49 modelProgress VM fixture imports new helper dependency; assertions unchanged",
+  "backendTests": "146 passed on49; functional backend identical; not rerun on54"
+}

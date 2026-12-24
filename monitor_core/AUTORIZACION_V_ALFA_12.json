@@ -1,0 +1,115 @@
+{
+  "base": "0.1.0-alpha.11",
+  "version": "0.1.0-alpha.12",
+  "authorization": "Solicitud explícita del propietario27nov2026 en conversación actual",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "e6a113a17e5bca79c730336e5a44c9805859fc1dc4ced2d24f9d2c36aa027055",
+      "after": "73dfb9ed1c0654e1c9e71dc307710e664e67dcd030b6100f532dee1896c95df9",
+      "reason": "Solo reemplazos autorizados y hash AST de rama de error ff_read; originales exactos preservados."
+    },
+    {
+      "path": "ImaquinaPrint.spec",
+      "before": "1cd1b3dc244ed20563a787f9286b5baa860148c545e6527a2c107f74891f4e2a",
+      "after": "456b5e1bb475e9fa0d52adc86603574971a9897140514fe7f525d50f2b0d71d5",
+      "reason": "Empaquetar los dos módulos nuevos de conexión/descubrimiento."
+    },
+    {
+      "path": "bridge.py",
+      "before": "5d2fa0208887cc57b590104e86e4dfb84a3a861c64677ed8872be4d4c9ab1db1",
+      "after": "c5cf7efae2f11836a9c6dd834d44fa20316f5388eb7292072049d7c0ee8ca543",
+      "reason": "Solo clasificar rechazo JSON /detail en ff_read; adquisición/captura/parseo y controles intactos."
+    },
+    {
+      "path": "connection_setup.py",
+      "before": "2b616d2d654686c90e7d17bb6f40e8e508ec7be5653d6d56ce10408ec19eabcd",
+      "after": "6927e3f6f33b0c297f5772c405c41fb632cabac089954ba30132628c886c744d",
+      "reason": "Errores diferenciados y validación /detail común en comprobación manual."
+    },
+    {
+      "path": "fleet_discovery.py",
+      "before": "8539c9bfa3b021c7f11920ce5b99fffa088fca2b24d733c71f4730b43bc8a20f",
+      "after": "c002b7230f8aa96d3416cbbd3bb9ccae5ff1b4730a63dd1be58f712a1b91204d",
+      "reason": "Cobertura TCP/API independiente, anuncios y registro por identidad ya comprobada."
+    },
+    {
+      "path": "fleet_network_ui.js",
+      "before": "1cc6af517db1ce0967df5578347c11f490b327351156a84ae9a6286af8a6651e",
+      "after": "1c527785c9ccb4a0b00209f95c3ef82b870ed77e314bb128fb526860866ffdba",
+      "reason": "Autorización y límites concretos en la matriz existente."
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "6af3601371a761b797401ca0c6f30b309e32cd36dfc6e03a497aeab2ce342d07",
+      "after": "e44d7121e8cbc2c104dacf99b7641a16c4d7ef6ebfab3d614989c05c87e559df",
+      "reason": "Solo hashes de los tres assets compartidos expresamente autorizados."
+    },
+    {
+      "path": "local_network.py",
+      "before": "7ebd05bb2617051a0ae159b40e5d43df351e7bc527ab900f7306bf3b4f9b28e5",
+      "after": "799874e52051c5dbc5bc69dd24851a1fa459e867494cf01aa79a9dfd88f0a4da",
+      "reason": "Mostrar límites y autorización por conector sin certificar ambos modos."
+    },
+    {
+      "path": "network_discovery.py",
+      "before": "d4698b849e358b42e0d4de9782f5a76fe2fdf022292660ee727519ab0868619c",
+      "after": "4481900bcc6e4484d51756cc0ff5ac555648106338018dd988137ddfee957702",
+      "reason": "Identificación Moonraker con autorización y conservación del registro por MAC previamente aprendida."
+    },
+    {
+      "path": "panel.js",
+      "before": "3c490bda45908d7ecc0b4566f1c071461da30077cb1466a2f529bd6e092153ca",
+      "after": "495b03bd44a20f1539a54a975b0524b0ffa767d561474ca70d312c564e4d6352",
+      "reason": "Una condición: seguimiento cargado fuera de vista para todos los perfiles commandTiming."
+    },
+    {
+      "path": "printer_discovery.js",
+      "before": "8cb97dbc2c3f31102e558692be1f6b3bbe0b0e56eeee4cbce03eb74211281071",
+      "after": "2f489a9eac4739948521d3eb1ba303accf23df43e7ba12f6b2b2420308ba837e",
+      "reason": "Dirección sin undefined, cobertura y definición exacta de modos."
+    },
+    {
+      "path": "printer_discovery.py",
+      "before": "63c160a5bde24722316abaf77dfdfbbfaaff5606ebfbaf290b822635c82d56f2",
+      "after": "149d8744e726b6f3d92cbaa9720ea2efda3acd32955ad4c1981186789cbda1c5",
+      "reason": "Puerto HTTP público, clasificación de errores, conservar identidad/calibración al cambiar IP."
+    },
+    {
+      "path": "protocol_reference/fleet_network_ui.js",
+      "before": "1cc6af517db1ce0967df5578347c11f490b327351156a84ae9a6286af8a6651e",
+      "after": "1c527785c9ccb4a0b00209f95c3ef82b870ed77e314bb128fb526860866ffdba",
+      "reason": "Referencia exacta del asset autorizado fleet_network_ui.js"
+    },
+    {
+      "path": "protocol_reference/panel.js",
+      "before": "3c490bda45908d7ecc0b4566f1c071461da30077cb1466a2f529bd6e092153ca",
+      "after": "495b03bd44a20f1539a54a975b0524b0ffa767d561474ca70d312c564e4d6352",
+      "reason": "Referencia exacta del asset autorizado panel.js"
+    },
+    {
+      "path": "protocol_reference/responsive_runtime.js",
+      "before": "ca5025ca29ce7b978a3c4798ac6930f5d3e6cb9374d8910c5e32305c245dcdd3",
+      "after": "0ba76af634e318f0640b049c4c6c6096b69f0811fbf553f6155923ee906399e8",
+      "reason": "Referencia exacta del asset autorizado responsive_runtime.js"
+    },
+    {
+      "path": "release_info.py",
+      "before": "893b7dc1b6fe495dd904485a3cae6e3d7093d84f5b806023cdeadfd8abec957c",
+      "after": "deb64789d435c86b34dc86a1bb91f96ec857ebff15f75882bad32969f23ad06b",
+      "reason": "Identidad de revisión12."
+    },
+    {
+      "path": "responsive_runtime.js",
+      "before": "ca5025ca29ce7b978a3c4798ac6930f5d3e6cb9374d8910c5e32305c245dcdd3",
+      "after": "0ba76af634e318f0640b049c4c6c6096b69f0811fbf553f6155923ee906399e8",
+      "reason": "Rechazar SSE anterior a una instantánea ya aplicada."
+    }
+  ],
+  "newModules": [
+    "network_access.py",
+    "discovery_coverage.py"
+  ],
+  "physicalValidation": false,
+  "universalConnectivityResolved": false
+}

@@ -1,0 +1,81 @@
+{
+  "version": "2.2.43",
+  "fileSha256": "abd61b5c90aadefd12a97ea30b5b963a68fbfa78cc7a699b1746a145d92d8fb2",
+  "layers": 93,
+  "segments": 73348,
+  "allExtrusionCoordinatesAndToolsEqualTo42": true,
+  "bounds": {
+    "minX": 105.238,
+    "minY": 86.475,
+    "maxX": 189.72385344762512,
+    "maxY": 255.7170709851737,
+    "maxZ": 18.65
+  },
+  "changes": [
+    {
+      "from": 1,
+      "to": 0,
+      "start": 1096.2645053500914,
+      "end": 1103.2645053500914,
+      "seconds": 7,
+      "section": 86,
+      "z": 17.85,
+      "source": "gcode-profile",
+      "purgeEnd": 1109.057449596954,
+      "layerIndex": 86
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "start": 1111.662754577505,
+      "end": 1118.662754577505,
+      "seconds": 7,
+      "section": 87,
+      "z": 18.05,
+      "source": "gcode-profile",
+      "purgeEnd": 1124.5184201653979,
+      "layerIndex": 87
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "start": 1150.210654662592,
+      "end": 1157.210654662592,
+      "seconds": 7,
+      "section": 88,
+      "z": 18.25,
+      "source": "gcode-profile",
+      "purgeEnd": 1163.0510827332816,
+      "layerIndex": 88
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "start": 1178.9028505912252,
+      "end": 1185.9028505912252,
+      "seconds": 7,
+      "section": 89,
+      "z": 18.45,
+      "source": "gcode-profile",
+      "purgeEnd": 1191.7414737632982,
+      "layerIndex": 89
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "start": 1207.5853030865187,
+      "end": 1214.5853030865187,
+      "seconds": 7,
+      "section": 90,
+      "z": 18.65,
+      "source": "gcode-profile",
+      "purgeEnd": 1220.3915806667146,
+      "layerIndex": 90
+    }
+  ],
+  "declaredInternalSecondsPerChange": 7,
+  "totalExplicitLoadRetractionTimeAdded": 0.9199999999991633,
+  "oldDuration": 1241.7328257445129,
+  "newDuration": 1242.652825744512,
+  "limitation": "File replay in Node, no physical printer validation"
+}

@@ -1,0 +1,12 @@
+Detección, modelo, umbrales, captura, rearme, cámara compartida y pausa
+automática conservados exactamente. No se implementó medición de altura.
+La interfaz de cámara usa JPEG del mismo hub compartido, timeout de 5 s y
+reintento, mostrando cuando la imagen está atrasada. Sin conexiones extra a
+la impresora y sin cambiar camera.py. No garantiza eliminar fallos de red.
+Con porcentaje 0 y capa válida coincidente con las capas del G-code, el visor
+muestra las capas anteriores como estimación; no inventa la posición de boquilla.
+El dato de capa de firmware puede ser inexacto. No es sincronización física.
+Captura pequeña conservada al atender y al cerrar el incidente, en la bandera
+y en la ficha de la máquina; se puede ocultar/mostrar. La última captura se
+sustituye al aparecer otro incidente. La alerta permite pausar manualmente,
+además de cancelar. Sonido habilitado por defecto con ganancia +30%.

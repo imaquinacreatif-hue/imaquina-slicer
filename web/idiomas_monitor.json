@@ -1,0 +1,4374 @@
+{
+"Si el archivo no declara tiempo, mide el cambio interno que no aparece como movimientos o esperas en el G-code. En Creator, la parada de recogida de 2 segundos se añade por separado; no la incluyas en ese valor. No incluyas recorridos ni G4 ya escritos: se simulan una sola vez. El primer T selecciona el cabezal inicial; no añade un cambio.": {
+"en": "If the file declares no time, measure the internal change that does not appear as moves or waits in the G-code. On Creator, the 2-second pick-up stop is added separately; do not include it in that value. Do not include moves or G4 already written: they are simulated only once. The first T selects the initial toolhead; it does not add a change.",
+"fr": "Si le fichier ne déclare pas de temps, mesurez le changement interne qui n’apparaît pas comme mouvements ou attentes dans le G-code. Sur Creator, l’arrêt de prise de 2 secondes est ajouté séparément ; ne l’incluez pas. N’incluez ni trajets ni G4 déjà écrits : ils ne sont simulés qu’une fois. Le premier T sélectionne la tête initiale ; il n’ajoute pas de changement."
+},
+"Descubrimiento, autorización y comunicación se verifican por separado. El catálogo describe modelos; cada conector confirma las funciones disponibles. Modo LAN significa la opción activada en la impresora; modo Wi-Fi, la opción desactivada. Se prueba el servicio local en ambos casos; algunas vías de nube aún no están integradas.": {
+"en": "Discovery, authorization and communication are verified separately. The catalog describes models; each connector confirms the available functions. LAN mode means the option turned on at the printer; Wi-Fi mode, the option turned off. The local service is tried in both cases; some cloud routes are not integrated yet.",
+"fr": "La découverte, l’autorisation et la communication sont vérifiées séparément. Le catalogue décrit des modèles ; chaque connecteur confirme les fonctions disponibles. Le mode LAN signifie l’option activée sur l’imprimante ; le mode Wi-Fi, l’option désactivée. Le service local est essayé dans les deux cas ; certaines voies cloud ne sont pas encore intégrées."
+},
+"Detector actual: posibles fallas tipo spaghetti. La puntuación es una señal del modelo, no el porcentaje de pieza dañada. Umbral experimental: {a}%; todavía no validado para los primeros hilos de una falla. Analiza desde que la máquina informa impresión activa, incluso con esta ficha cerrada o en vista 3D.": {
+"en": "Current detector: possible spaghetti-type failures. The score is a model signal, not the percentage of damaged part. Experimental threshold: {a}%; not yet validated for the first strands of a failure. It analyzes as soon as the machine reports an active print, even with this card closed or in 3D view.",
+"fr": "Détecteur actuel : défauts possibles de type spaghetti. Le score est un signal du modèle, pas le pourcentage de pièce endommagée. Seuil expérimental : {a} % ; pas encore validé pour les premiers fils d’un défaut. L’analyse démarre dès que la machine signale une impression active, même avec cette fiche fermée ou en vue 3D."
+},
+"Confirma que estás junto a esta impresora. Se simulará una detección, sin analizar una falla real. Habrá alertas a los 0, 5 y 10 segundos. Si no pulsas Atender alerta, se solicitará una PAUSA REAL a los 15 segundos. Nunca cancela. ¿Iniciar la prueba?": {
+"en": "Confirm that you are next to this printer. A detection will be simulated, without analyzing a real failure. There will be alerts at 0, 5 and 10 seconds. If you do not press Attend alert, a REAL PAUSE will be requested at 15 seconds. It never cancels. Start the test?",
+"fr": "Confirmez que vous êtes à côté de cette imprimante. Une détection sera simulée, sans analyser un vrai défaut. Des alertes auront lieu à 0, 5 et 10 secondes. Si vous n’appuyez pas sur Traiter l’alerte, une PAUSE RÉELLE sera demandée à 15 secondes. N’annule jamais. Lancer l’essai ?"
+},
+"Coordenadas X/Y en mm del estacionamiento, según los ejes del G-code. Con ambas posiciones conocidas se simula depósito, traslado, recogida y regreso. Sin ellas se representa una espera; no se inventa el recorrido oculto del firmware.": {
+"en": "X/Y coordinates in mm of the parking position, along the G-code axes. With both positions known, drop-off, travel, pick-up and return are simulated. Without them a wait is shown; the firmware’s hidden path is not made up.",
+"fr": "Coordonnées X/Y en mm du stationnement, selon les axes du G-code. Avec les deux positions connues, dépôt, trajet, prise et retour sont simulés. Sinon une attente est représentée ; le trajet caché du firmware n’est pas inventé."
+},
+"Abre Imaquina Print en Windows y pulsa “Conectar iPhone”. Con el teléfono en el mismo Wi-Fi, escanea el QR o abre el enlace completo. Ambos usan los mismos trabajos, bobinas y cámaras. Mantén la aplicación abierta; puedes minimizarla.": {
+"en": "Open Imaquina Print on Windows and press “Connect iPhone”. With the phone on the same Wi-Fi, scan the QR or open the full link. Both use the same jobs, spools and cameras. Keep the application open; you can minimize it.",
+"fr": "Ouvrez Imaquina Print sous Windows et appuyez sur « Connecter l’iPhone ». Avec le téléphone sur le même Wi-Fi, scannez le QR ou ouvrez le lien complet. Les deux utilisent les mêmes travaux, bobines et caméras. Gardez l’application ouverte ; vous pouvez la réduire."
+},
+"Esta puntuación no representa la cantidad de espagueti. Una puntuación baja no garantiza que la impresión esté bien. Este ensayo no activa las alertas ni la pausa; la vigilancia en vivo sigue funcionando de forma independiente.": {
+"en": "This score does not represent the amount of spaghetti. A low score does not guarantee the print is fine. This test does not trigger alerts or the pause; live monitoring keeps working independently.",
+"fr": "Ce score ne représente pas la quantité de spaghettis. Un score bas ne garantit pas que l’impression est bonne. Cet essai ne déclenche ni alertes ni pause ; la surveillance en direct continue indépendamment."
+},
+"En el panel local, introduce la IP que aparece en la pantalla de cada impresora. Para las FlashForge también necesitas el número de serie y el código de acceso LAN. Usa “Probar conexión” para verificar los datos.": {
+"en": "In the local panel, enter the IP shown on each printer’s screen. For FlashForge you also need the serial number and LAN access code. Use “Test connection” to verify the data.",
+"fr": "Dans le panneau local, saisissez l’IP affichée sur l’écran de chaque imprimante. Pour les FlashForge, il faut aussi le numéro de série et le code d’accès LAN. Utilisez « Tester la connexion » pour vérifier les données."
+},
+"FlashForge /detail: el firmware respondió «LAN mode error» (código -2). Este servicio rechazó el modo actual; no es un rechazo del código de acceso. La vía de nube de FlashForge no está integrada en esta versión.": {
+"en": "FlashForge /detail: the firmware answered “LAN mode error” (code -2). This service rejected the current mode; it is not a rejection of the access code. FlashForge’s cloud route is not integrated in this version.",
+"fr": "FlashForge /detail : le firmware a répondu « LAN mode error » (code -2). Ce service a refusé le mode actuel ; ce n’est pas un refus du code d’accès. La voie cloud de FlashForge n’est pas intégrée dans cette version."
+},
+"Selecciona un JPEG de una impresión correcta o de una falla real de espagueti. Se analizará con el motor seleccionado, sin activar alertas ni pausar la impresora. La imagen no se guarda en el historial.": {
+"en": "Select a JPEG of a correct print or a real spaghetti failure. It will be analyzed with the selected engine, without raising alerts or pausing the printer. The image is not saved in the history.",
+"fr": "Sélectionnez un JPEG d’une impression correcte ou d’un vrai défaut spaghetti. Il sera analysé avec le moteur sélectionné, sans alerte ni pause. L’image n’est pas enregistrée dans l’historique."
+},
+"La compatibilidad de esta conexión con tu versión de Flash Studio requiere una prueba de envío. Conserva la conexión original para volver a ella si Flash Studio no acepta la dirección local.": {
+"en": "Compatibility of this connection with your Flash Studio version requires a test transfer. Keep the original connection to go back to it if Flash Studio does not accept the local address.",
+"fr": "La compatibilité de cette connexion avec votre version de Flash Studio nécessite un envoi d’essai. Conservez la connexion d’origine pour y revenir si Flash Studio n’accepte pas l’adresse locale."
+},
+"Selecciona esa conexión para enviar el siguiente trabajo. Flash Studio y este programa deben estar abiertos en la misma PC. La conexión directa a la IP original no pasa por el receptor.": {
+"en": "Select that connection to send the next job. Flash Studio and this program must be open on the same PC. The direct connection to the original IP does not go through the receiver.",
+"fr": "Sélectionnez cette connexion pour envoyer le prochain travail. Flash Studio et ce programme doivent être ouverts sur le même PC. La connexion directe à l’IP d’origine ne passe pas par le récepteur."
+},
+"Verde: enfriando o sin calentamiento · Amarillo: manteniendo · Naranja rojizo: ajustando objetivo · Rojo: calentando. El color indica el estado del calentamiento, no si se puede tocar.": {
+"en": "Green: cooling or no heating · Yellow: holding · Reddish orange: adjusting target · Red: heating. The color shows the heating status, not whether it is safe to touch.",
+"fr": "Vert : refroidissement ou sans chauffe · Jaune : maintien · Orange rougeâtre : ajustement de la cible · Rouge : chauffe. La couleur indique l’état de chauffe, pas si l’on peut toucher."
+},
+"El consumo se calcula con el contador de filamento; puede avanzar por bloques. El slot mostrado proviene de la impresora; el reparto de gramos por color requiere evidencia adicional.": {
+"en": "Usage is calculated from the filament counter; it may advance in blocks. The slot shown comes from the printer; splitting grams by color needs extra evidence.",
+"fr": "La consommation est calculée avec le compteur de filament ; elle peut avancer par blocs. L’emplacement affiché vient de l’imprimante ; répartir les grammes par couleur exige des preuves supplémentaires."
+},
+"Se utiliza el módulo oficial de Flash Studio instalado. La contraseña se entrega a ese módulo y no se guarda en el monitor. Windows protege los tokens para tu usuario.": {
+"en": "The official module of the installed Flash Studio is used. The password is handed to that module and is not stored in the monitor. Windows protects the tokens for your user.",
+"fr": "Le module officiel de Flash Studio installé est utilisé. Le mot de passe est transmis à ce module et n’est pas conservé dans le moniteur. Windows protège les jetons pour votre utilisateur."
+},
+"Total registrado: {a}. El reparto usa el selector y las temperaturas en lecturas consecutivas; no es un sensor por cabezal. Los intervalos de cambio quedan sin asignar.": {
+"en": "Recorded total: {a}. The split uses the selector and temperatures in consecutive readings; it is not a sensor per toolhead. Change intervals stay unassigned.",
+"fr": "Total enregistré : {a}. La répartition utilise le sélecteur et les températures de lectures consécutives ; ce n’est pas un capteur par tête. Les intervalles de changement restent non attribués."
+},
+"Una imagen reciente con puntuación ≥{a}% inician tres alertas: al detectar, a los 5 s y a los 10 s. Si no atiendes la alerta, solicita pausa a los 15 s; nunca cancela.": {
+"en": "A recent image with a score ≥{a}% starts three alerts: on detection, at 5 s and at 10 s. If you do not attend the alert, it requests a pause at 15 s; it never cancels.",
+"fr": "Une image récente avec un score ≥{a} % déclenche trois alertes : à la détection, à 5 s et à 10 s. Sans réponse, une pause est demandée à 15 s ; n’annule jamais."
+},
+"Esta IP ya pertenece a otro registro. Abre Configurar en la impresora original para comprobar o cambiar su vía de comunicación; no necesitas agregar otra impresora.": {
+"en": "This IP already belongs to another record. Open Set up on the original printer to check or change its communication route; you do not need to add another printer.",
+"fr": "Cette IP appartient déjà à un autre enregistrement. Ouvrez Configurer sur l’imprimante d’origine pour vérifier ou changer sa voie de communication ; inutile d’en ajouter une autre."
+},
+"Windows solicita permiso para el receptor auxiliar. Se aplica a las FlashForge HTTP 8898 actuales y futuras. No requiere cambiar la conexión de Flash Studio.": {
+"en": "Windows asks for permission for the auxiliary receiver. It applies to current and future FlashForge HTTP 8898 printers. The Flash Studio connection does not need to change.",
+"fr": "Windows demande l’autorisation pour le récepteur auxiliaire. Cela s’applique aux FlashForge HTTP 8898 actuelles et futures. Aucune modification de la connexion Flash Studio n’est requise."
+},
+"Paquetes de las impresoras: {a}. La recuperación requiere capturar el envío completo; no recupera retroactivamente un archivo enviado con el monitor cerrado.": {
+"en": "Printer packets: {a}. Recovery requires capturing the complete transfer; it cannot recover a file sent while the monitor was closed.",
+"fr": "Paquets des imprimantes : {a}. La récupération nécessite de capturer l’envoi complet ; elle ne récupère pas un fichier envoyé lorsque le moniteur était fermé."
+},
+"Gramos estimados con el material declarado por el archivo y el perfil nominal o calibrado disponible. El color y el reparto por slot siguen sin confirmar.": {
+"en": "Grams estimated with the material declared by the file and the nominal or calibrated profile available. Color and split by slot remain unconfirmed.",
+"fr": "Grammes estimés avec le matériau déclaré par le fichier et le profil nominal ou calibré disponible. La couleur et la répartition restent à confirmer."
+},
+"Autoriza el acceso a tus impresoras vinculadas cuando su API local no esté disponible. Conserva los registros y el modo configurado en la impresora.": {
+"en": "Authorize access to your linked printers when their local API is unavailable. It keeps the records and the mode set on the printer.",
+"fr": "Autorisez l’accès à vos imprimantes associées lorsque leur API locale est indisponible. Conserve les données et le mode configuré sur l’imprimante."
+},
+"API local cuando esté publicada; alternativa de nube con cuenta propietaria y módulo oficial FlashForge3.0.0 instalado. Validación física pendiente.": {
+"en": "Local API when published; cloud alternative with owner account and the official FlashForge3.0.0 module installed. Physical validation pending.",
+"fr": "API locale lorsqu’elle est publiée ; alternative cloud avec compte propriétaire et module officiel FlashForge3.0.0 installé. Validation physique en attente."
+},
+"He comprobado que la orientación XY, la posición de la pieza / torre y la altura prevista corresponden a mi máquina y a las medidas de referencia.": {
+"en": "I have checked that the XY orientation, the position of the part / tower and the expected height match my machine and the reference measurements.",
+"fr": "J’ai vérifié que l’orientation XY, la position de la pièce / tour et la hauteur prévue correspondent à ma machine et aux mesures de référence."
+},
+"Gramos calculados; los cambios entre lecturas pueden quedar sin asignar. Ritmo entre lecturas: {a}{b}. Calculado del contador; no es un sensor de peso.": {
+"en": "Calculated grams; changes between readings may stay unassigned. Rate between readings: {a}{b}. Calculated from the counter; it is not a weight sensor.",
+"fr": "Grammes calculés ; les changements entre lectures peuvent rester non attribués. Rythme entre lectures : {a}{b}. Calculé à partir du compteur ; ce n’est pas un capteur de poids."
+},
+"Abre Imaquina Print antes de enviar el siguiente trabajo desde Flash Studio en esta misma PC. Conserva la conexión LAN habitual de la impresora.": {
+"en": "Open Imaquina Print before sending the next job from Flash Studio on this same PC. Keep the printer’s usual LAN connection.",
+"fr": "Ouvrez Imaquina Print avant d’envoyer le prochain travail depuis Flash Studio sur ce même PC. Conservez la connexion LAN habituelle de l’imprimante."
+},
+"La revisión detecta anomalías visibles. Una cámara monocular no garantiza medir diferencias de una sola capa cuando ocupan menos de un píxel.": {
+"en": "The inspection detects visible anomalies. A single camera does not guarantee measuring differences of one layer when they cover less than a pixel.",
+"fr": "L’inspection détecte les anomalies visibles. Une seule caméra ne garantit pas la mesure d’écarts d’une couche lorsqu’ils occupent moins d’un pixel."
+},
+"Mismo motor de G-code, pausa, reanudación e incorporación al trabajo para todos los equipos. Perfil: {a} cabezal{b} físico{c} · un extrusor móvil · {d}.": {
+"en": "Same G-code engine, pause, resume and job joining for all machines. Profile: {a} physical toolhead{b}{c} · one moving extruder · {d}.",
+"fr": "Même moteur de G-code, pause, reprise et suivi du travail pour tous les équipements. Profil : {a} tête{b} physique{c} · un extrudeur mobile · {d}."
+},
+"Activa el receptor para conservar el archivo exacto que Flash Studio envía a esta impresora y cargarlo cuando ella confirme el trabajo.": {
+"en": "Turn on the receiver to keep the exact file Flash Studio sends to this printer and load it when the printer confirms the job.",
+"fr": "Activez le récepteur pour conserver le fichier exact que Flash Studio envoie à cette imprimante et le charger lorsqu’elle confirme le travail."
+},
+"Monitoreo con pausa y reanudación. Sin cambios de filamento ni cancelación. La IA integrada analiza localmente las cámaras habilitadas.": {
+"en": "Monitoring with pause and resume. No filament changes or cancellation. The built-in AI analyzes the enabled cameras locally.",
+"fr": "Surveillance avec pause et reprise. Sans changement de filament ni annulation. L’IA intégrée analyse localement les caméras activées."
+},
+"La cuenta no acredita una única impresora con esta serie. Vincúlala mediante el procedimiento del fabricante; no se creó otro registro.": {
+"en": "The account does not accredit a single printer with this serial. Link it using the manufacturer’s procedure; no other record was created.",
+"fr": "Le compte n’accrédite pas une imprimante unique avec ce n° de série. Associez-la selon la procédure du fabricant ; aucun autre enregistrement créé."
+},
+"Slot en uso sin confirmar. El selector informado no está validado durante los cambios; el consumo global queda pendiente de repartir.": {
+"en": "Slot in use not confirmed. The reported selector is not validated during changes; global usage is still to be split.",
+"fr": "Emplacement utilisé non confirmé. Le sélecteur signalé n’est pas validé pendant les changements ; la consommation globale reste à répartir."
+},
+"Los resúmenes se guardarán automáticamente desde la próxima impresión detectada. Mantén abierta la aplicación para seguir el consumo.": {
+"en": "Summaries will be saved automatically from the next detected print. Keep the application open to track usage.",
+"fr": "Les résumés seront enregistrés automatiquement dès la prochaine impression détectée. Gardez l’application ouverte pour suivre la consommation."
+},
+"Esta impresora necesita código para su API local o vincular la cuenta FlashForge para acceso por nube. El modo de red no se modificó.": {
+"en": "This printer needs a code for its local API or the linked FlashForge account for cloud access. The network mode was not changed.",
+"fr": "Cette imprimante nécessite un code pour son API locale ou le compte FlashForge associé pour l’accès cloud. Le mode réseau n’a pas été modifié."
+},
+"¿Eliminar {a} y sus trabajos de Imaquina Print? No se enviará ninguna orden a la impresora. Esta acción elimina sus registros de la app.": {
+"en": "Delete {a} and its jobs from Imaquina Print? No order will be sent to the printer. This action deletes its records from the app.",
+"fr": "Supprimer {a} et ses travaux d’Imaquina Print ? Aucun ordre ne sera envoyé à l’imprimante. Cette action supprime ses données de l’application."
+},
+"No se recibieron anuncios FlashForge. Esto no comprueba la disponibilidad de su API ni el modo seleccionado; puedes comprobar su IP.": {
+"en": "No FlashForge announcements were received. This does not check its API availability or the selected mode; you can check its IP.",
+"fr": "Aucune annonce FlashForge reçue. Cela ne vérifie ni la disponibilité de son API ni le mode ; vous pouvez vérifier son IP."
+},
+"El gramaje se calcula con longitud y densidad. Los cambios de slot entre lecturas quedan sin asignar; no son pesajes de la bobina.": {
+"en": "Weight is calculated from length and density. Slot changes between readings stay unassigned; they are not spool weighings.",
+"fr": "Le poids est calculé avec la longueur et la densité. Les changements d’emplacement entre lectures restent non attribués ; ce ne sont pas des pesées de bobine."
+},
+"No se identificaron servicios de impresoras compatibles. Puedes comprobar una IP concreta o usar el catálogo para el alta manual.": {
+"en": "No compatible printer services were identified. You can check a specific IP or use the catalog to add it manually.",
+"fr": "Aucun service d’imprimante compatible identifié. Vous pouvez vérifier une IP précise ou utiliser le catalogue pour l’ajout manuel."
+},
+"Se solicitó el archivo actual; la impresora no anunció una URL única de descarga. Se buscan las copias verificables del trabajo.": {
+"en": "The current file was requested; the printer did not announce a single download URL. Verifiable copies of the job are being searched.",
+"fr": "Le fichier actuel a été demandé ; l’imprimante n’a pas annoncé d’URL unique. Recherche de copies vérifiables du travail."
+},
+"Material previamente observado falta en la cama y una masa acompaña al cabezal: posible pieza desprendida adherida a la boquilla": {
+"en": "Previously observed material is missing from the bed and a mass follows the toolhead: possible detached part stuck to the nozzle",
+"fr": "Un matériau observé manque sur le plateau et une masse accompagne la tête : pièce détachée possiblement collée à la buse"
+},
+"Conexión continua con la interfaz. Cada equipo se consulta de forma independiente; el intervalo se ajusta en su configuración.": {
+"en": "Continuous connection with the interface. Each machine is queried independently; the interval is set in its configuration.",
+"fr": "Connexion continue avec l’interface. Chaque équipement est interrogé indépendamment ; l’intervalle se règle dans sa configuration."
+},
+"No se pudo confirmar la recepción. El cambio podría haberse aplicado; revisa el objetivo reportado antes de volver a enviarlo.": {
+"en": "Reception could not be confirmed. The change may have been applied; check the reported target before sending it again.",
+"fr": "Réception non confirmée. Le changement a pu être appliqué ; vérifiez la cible signalée avant de le renvoyer."
+},
+"Esta serie ya pertenece a otro conector. Se conserva su identidad; usa la configuración de ese registro para cambiar de vía.": {
+"en": "This serial already belongs to another connector. Its identity is kept; use that record’s configuration to change route.",
+"fr": "Ce n° de série appartient déjà à un autre connecteur. Son identité est conservée ; utilisez la configuration de cet enregistrement pour changer de voie."
+},
+"Bambu LAN: serie y código de acceso. Autoriza la integración según el firmware. Las capacidades se verifican por separado.": {
+"en": "Bambu LAN: serial and access code. Authorize the integration according to the firmware. Capabilities are verified separately.",
+"fr": "Bambu LAN : n° de série et code d’accès. Autorisez l’intégration selon le firmware. Les capacités sont vérifiées séparément."
+},
+"y sus trabajos de Imaquina Print? No se enviará ninguna orden a la impresora. Esta acción elimina sus registros de la app.": {
+"en": "and its jobs from Imaquina Print? No order will be sent to the printer. This action deletes its records from the app.",
+"fr": "et ses travaux d’Imaquina Print ? Aucun ordre ne sera envoyé à l’imprimante. Cette action supprime ses données de l’application."
+},
+"Mismo motor de G-code, pausa, reanudación e incorporación al trabajo para todos los equipos. Perfil: {a} cabezales físicos": {
+"en": "Same G-code engine, pause, resume and job joining for all machines. Profile: {a} physical toolheads",
+"fr": "Même moteur de G-code, pause, reprise et suivi du travail pour tous les équipements. Profil : {a} têtes physiques"
+},
+"Trabajo ya iniciado · mostrando capas terminadas · esperando el siguiente cambio de capa para sincronizar el recorrido": {
+"en": "Job already started · showing finished layers · waiting for the next layer change to synchronize the path",
+"fr": "Travail déjà commencé · affichage des couches terminées · en attente du prochain changement de couche pour synchroniser le trajet"
+},
+"Snapmaker SACP: confirma la autorización en la pantalla. Archivo automático disponible solo si la interfaz lo ofrece.": {
+"en": "Snapmaker SACP: confirm the authorization on the screen. Automatic file only available if the interface offers it.",
+"fr": "Snapmaker SACP : confirmez l’autorisation à l’écran. Fichier automatique uniquement si l’interface l’offre."
+},
+"¿Combinar los trabajos del respaldo con este panel? Si coincide un identificador, se usará el registro del respaldo.": {
+"en": "Merge the backup’s jobs with this panel? If an identifier matches, the backup’s record will be used.",
+"fr": "Fusionner les travaux de la sauvegarde avec ce panneau ? Si un identifiant coïncide, celui de la sauvegarde sera utilisé."
+},
+"Mismo motor de G-code, pausa, reanudación e incorporación al trabajo para todos los equipos. Perfil: {a} cabezal físico": {
+"en": "Same G-code engine, pause, resume and job joining for all machines. Profile: {a} physical toolhead",
+"fr": "Même moteur de G-code, pause, reprise et suivi du travail pour tous les équipements. Profil : {a} tête physique"
+},
+"No se encontró el archivo activo. Configura la carpeta donde el laminador guarda el G-code o 3MF de una sola placa.": {
+"en": "The active file was not found. Set the folder where the slicer saves the single-plate G-code or 3MF.",
+"fr": "Le fichier actif est introuvable. Configurez le dossier où le trancheur enregistre le G-code ou 3MF d’un seul plateau."
+},
+"Arrastra sobre la imagen para excluir una zona. En iPhone, dibuja con el dedo. La IA no vigilará el área marcada.": {
+"en": "Drag over the image to exclude a zone. On iPhone, draw with your finger. The AI will not watch the marked area.",
+"fr": "Glissez sur l’image pour exclure une zone. Sur iPhone, dessinez avec le doigt. L’IA ne surveillera pas la zone marquée."
+},
+"Descarga directa disponible para Moonraker y OctoPrint local. Carga el G-code desde el laminador para este equipo": {
+"en": "Direct download available for Moonraker and local OctoPrint. Load the G-code from the slicer for this machine",
+"fr": "Téléchargement direct disponible pour Moonraker et OctoPrint local. Chargez le G-code depuis le trancheur pour cet équipement"
+},
+"Sin muestras válidas todavía. Se activa cada perfil después de al menos tres trabajos completos y consistentes.": {
+"en": "No valid samples yet. Each profile is activated after at least three complete, consistent jobs.",
+"fr": "Aucun échantillon valide pour l’instant. Chaque profil s’active après au moins trois travaux complets et cohérents."
+},
+"Hay archivos distintos con el mismo nombre. Usa una carpeta específica con el archivo enviado a esta impresora.": {
+"en": "There are different files with the same name. Use a specific folder with the file sent to this printer.",
+"fr": "Plusieurs fichiers différents portent le même nom. Utilisez un dossier contenant le fichier envoyé à cette imprimante."
+},
+"Archivo vinculado requerido: la conexión debe ofrecer un transporte compatible para obtenerlo automáticamente.": {
+"en": "Linked file required: the connection must offer a compatible transport to obtain it automatically.",
+"fr": "Fichier associé requis : la connexion doit offrir un transport compatible pour l’obtenir automatiquement."
+},
+"Durante el trabajo se conserva el seguimiento de datos. La demo ×30 solo está disponible sin impresión activa.": {
+"en": "Data tracking continues during the job. The ×30 demo is only available without an active print.",
+"fr": "Le suivi des données continue pendant le travail. La démo ×30 n’est disponible que sans impression active."
+},
+"La solicitud del archivo actual no produjo un archivo verificable; continúan las otras vías de recuperación.": {
+"en": "The request for the current file produced no verifiable file; the other recovery routes continue.",
+"fr": "La demande du fichier actuel n’a produit aucun fichier vérifiable ; les autres voies de récupération continuent."
+},
+"Marcar como visto registra tu atención en la app. Si la pantalla pide Aceptar, atiéndela en la impresora.": {
+"en": "Mark as seen records your attention in the app. If the screen asks for Accept, do it on the printer.",
+"fr": "Marquer comme vu enregistre votre attention dans l’application. Si l’écran demande Accepter, faites-le sur l’imprimante."
+},
+"FlashForge /detail: el firmware rechazó la solicitud. No se confirmó la causa ni se modificó el registro.": {
+"en": "FlashForge /detail: the firmware rejected the request. The cause was not confirmed and the record was not changed.",
+"fr": "FlashForge /detail : le firmware a refusé la requête. La cause n’est pas confirmée et l’enregistrement n’a pas été modifié."
+},
+"Recuperación del archivo por recepción LAN o copia verificada con la miniatura actual de la impresora.": {
+"en": "File recovery through LAN reception or a copy verified against the printer’s current thumbnail.",
+"fr": "Récupération du fichier par réception LAN ou copie vérifiée avec la miniature actuelle de l’imprimante."
+},
+"{a}: servicio inaccesible. No se pudo establecer comunicación; autorización y modo de red sin comprobar.": {
+"en": "{a}: service unreachable. Communication could not be established; authorization and network mode not checked.",
+"fr": "{a} : service inaccessible. Communication impossible ; autorisation et mode réseau non vérifiés."
+},
+"Diagnóstico iniciado por 120 segundos. Envía una impresión normalmente desde Flash Studio en esta PC.": {
+"en": "Diagnosis started for 120 seconds. Send a print normally from Flash Studio on this PC.",
+"fr": "Diagnostic démarré pour 120 secondes. Envoyez une impression normalement depuis Flash Studio sur ce PC."
+},
+"· imagen que activó la alerta. Marca solo el cuerpo del cabezal; una zona fija no sigue al extrusor.": {
+"en": "· image that triggered the alert. Mark only the toolhead body; a fixed zone does not follow the extruder.",
+"fr": "· image qui a déclenché l’alerte. Marquez uniquement le corps de la tête ; une zone fixe ne suit pas l’extrudeur."
+},
+"El módulo de G-code no coincide con el protocolo común; recarga la página o reinstala esta entrega.": {
+"en": "The G-code module does not match the common protocol; reload the page or reinstall this release.",
+"fr": "Le module G-code ne correspond pas au protocole commun ; rechargez la page ou réinstallez cette version."
+},
+"{a}: conexión rechazada por el destino. El servicio no aceptó la conexión; autorización sin comprobar.": {
+"en": "{a}: connection refused by the target. The service did not accept the connection; authorization not checked.",
+"fr": "{a} : connexion refusée par la cible. Le service n’a pas accepté la connexion ; autorisation non vérifiée."
+},
+"MQTT local. Firmware con autorización puede exigir Developer Mode; Bambu Connect y nube pendientes.": {
+"en": "Local MQTT. Firmware with authorization may require Developer Mode; Bambu Connect and cloud pending.",
+"fr": "MQTT local. Un firmware avec autorisation peut exiger le mode développeur ; Bambu Connect et cloud en attente."
+},
+"Selecciona la carpeta de Flash Studio que contiene FlashNetwork.dll y su archivo de configuración.": {
+"en": "Select the Flash Studio folder that contains FlashNetwork.dll and its configuration file.",
+"fr": "Sélectionnez le dossier Flash Studio contenant FlashNetwork.dll et son fichier de configuration."
+},
+"Identidad, autorización y lectura verificadas. Las funciones disponibles se muestran por separado.": {
+"en": "Identity, authorization and reading verified. The available functions are shown separately.",
+"fr": "Identité, autorisation et lecture vérifiées. Les fonctions disponibles sont affichées séparément."
+},
+"{a}: tiempo de espera agotado. No se recibió una respuesta; autorización y modo de red sin comprobar.": {
+"en": "{a}: timed out. No response was received; authorization and network mode not checked.",
+"fr": "{a} : délai dépassé. Aucune réponse ; autorisation et mode réseau non vérifiés."
+},
+"imagen que activó la alerta. Marca solo el cuerpo del cabezal; una zona fija no sigue al extrusor.": {
+"en": "image that triggered the alert. Mark only the toolhead body; a fixed zone does not follow the extruder.",
+"fr": "image qui a déclenché l’alerte. Marquez uniquement le corps de la tête ; une zone fixe ne suit pas l’extrudeur."
+},
+". Usa Conectar / actualizar registro, o vuelve a la búsqueda; el código local puede quedar vacío.": {
+"en": ". Use Connect / update record, or go back to the search; the local code may be left empty.",
+"fr": ". Utilisez Connecter / actualiser l’enregistrement, ou revenez à la recherche ; le code local peut rester vide."
+},
+"Esperando una referencia para sincronizar el recorrido; no es una pausa confirmada de la máquina.": {
+"en": "Waiting for a reference to synchronize the path; it is not a confirmed machine pause.",
+"fr": "En attente d’une référence pour synchroniser le trajet ; ce n’est pas une pause confirmée de la machine."
+},
+"Abre el enlace completo, incluyendo el código de acceso. No necesitas instalar nada en el iPhone.": {
+"en": "Open the full link, including the access code. Nothing needs to be installed on the iPhone.",
+"fr": "Ouvrez le lien complet, y compris le code d’accès. Rien à installer sur l’iPhone."
+},
+"PrusaLink local: usuario y contraseña HTTP Digest, o clave API según la configuración del equipo.": {
+"en": "Local PrusaLink: HTTP Digest user and password, or API key depending on the machine’s configuration.",
+"fr": "PrusaLink local : identifiant et mot de passe HTTP Digest, ou clé API selon la configuration."
+},
+"No se confirmó el envío; podría haberse aplicado. Revisa el objetivo reportado antes de reenviar.": {
+"en": "The transfer was not confirmed; it may have been applied. Check the reported target before sending again.",
+"fr": "L’envoi n’a pas été confirmé ; il a pu être appliqué. Vérifiez la cible signalée avant de renvoyer."
+},
+"No se pudo cargar el módulo oficial FlashForge3.0.0 instalado; no se inició una conexión de nube.": {
+"en": "The installed official FlashForge3.0.0 module could not be loaded; no cloud connection was started.",
+"fr": "Impossible de charger le module officiel FlashForge3.0.0 installé ; aucune connexion cloud n’a été lancée."
+},
+"No hay un envío LAN de esta sesión; continúa la recuperación del trabajo que ya está imprimiendo.": {
+"en": "There is no LAN transfer in this session; recovery of the job already printing continues.",
+"fr": "Aucun envoi LAN dans cette session ; la récupération du travail en cours continue."
+},
+"Archivos/configuración: sin diferencias detectadas. Esta comprobación no valida sincronía física.": {
+"en": "Files/configuration: no differences detected. This check does not validate physical sync.",
+"fr": "Fichiers/configuration : aucune différence détectée. Cette vérification ne valide pas la synchronisation physique."
+},
+"SDCP 3: usa el identificador de placa anunciado por el descubrimiento; capacidades según equipo.": {
+"en": "SDCP 3: use the board identifier announced by discovery; capabilities depend on the machine.",
+"fr": "SDCP 3 : utilisez l’identifiant de carte annoncé par la découverte ; capacités selon l’équipement."
+},
+"No se pudo completar la recuperación; se conservaron los datos y se reintentará automáticamente.": {
+"en": "Recovery could not be completed; the data was kept and it will be retried automatically.",
+"fr": "Récupération impossible ; les données sont conservées et une nouvelle tentative sera automatique."
+},
+"FlashForge: IP, número de serie y código LAN en Ajustes → Red / Información. Cámara automática.": {
+"en": "FlashForge: IP, serial number and LAN code in Settings → Network / Information. Automatic camera.",
+"fr": "FlashForge : IP, numéro de série et code LAN dans Réglages → Réseau / Informations. Caméra automatique."
+},
+"Creality OS: introduce la IP. Monitoreo experimental; este adaptador no solicita pausas por IA.": {
+"en": "Creality OS: enter the IP. Experimental monitoring; this adapter does not request pauses by AI.",
+"fr": "Creality OS : saisissez l’IP. Surveillance expérimentale ; cet adaptateur ne demande pas de pauses par IA."
+},
+"Cámara sin respuesta; reintento en 15 segundos. No se enviaron órdenes para reiniciar el video.": {
+"en": "Camera not responding; retry in 15 seconds. No orders were sent to restart the video.",
+"fr": "Caméra sans réponse ; nouvelle tentative dans 15 secondes. Aucun ordre envoyé pour redémarrer la vidéo."
+},
+"FlashForge /detail: la serie enviada no coincide con la identidad de la impresora que responde.": {
+"en": "FlashForge /detail: the serial sent does not match the identity of the printer that responds.",
+"fr": "FlashForge /detail : le n° de série envoyé ne correspond pas à l’identité de l’imprimante qui répond."
+},
+"Probar API local en ambos modos si está publicada; no hay vinculación Creality Cloud integrada.": {
+"en": "Try the local API in both modes if published; there is no Creality Cloud link built in.",
+"fr": "Essayez l’API locale dans les deux modes si elle est publiée ; aucun lien Creality Cloud intégré."
+},
+"Todavía no hay perfiles estables: se requieren al menos tres trabajos completos y consistentes": {
+"en": "There are no stable profiles yet: at least three complete, consistent jobs are required",
+"fr": "Pas encore de profils stables : au moins trois travaux complets et cohérents sont nécessaires"
+},
+"Klipper / Moonraker: solo IP. Clave API si tu servidor la pide. No instala ni cambia firmware.": {
+"en": "Klipper / Moonraker: IP only. API key if your server asks for it. It does not install or change firmware.",
+"fr": "Klipper / Moonraker : IP seulement. Clé API si votre serveur la demande. N’installe ni ne modifie le firmware."
+},
+"Trabajo en curso recuperado de la copia laminada y verificado con la miniatura de la impresora": {
+"en": "Job in progress recovered from the sliced copy and verified with the printer’s thumbnail",
+"fr": "Travail en cours récupéré de la copie tranchée et vérifié avec la miniature de l’imprimante"
+},
+"Estimación global del material registrado; no es un pesaje en vivo ni un reparto por colores.": {
+"en": "Global estimate of recorded material; it is not a live weighing or a split by color.",
+"fr": "Estimation globale du matériau enregistré ; ce n’est ni une pesée en direct ni une répartition par couleur."
+},
+"AD5X · recorrido retomado con dos posiciones y material reportados · sincronización estimada": {
+"en": "AD5X · path resumed with two reported positions and material · estimated sync",
+"fr": "AD5X · trajet repris avec deux positions et matériau signalés · synchronisation estimée"
+},
+"Consumo histórico no verificado: el contador inicial no identifica material de este trabajo.": {
+"en": "Historical usage not verified: the initial counter does not identify material from this job.",
+"fr": "Consommation historique non vérifiée : le compteur initial n’identifie pas le matériau de ce travail."
+},
+"Reproducción retenida: falta una referencia G-code comparable · cabezal físico sin confirmar": {
+"en": "Playback held: a comparable G-code reference is missing · physical toolhead not confirmed",
+"fr": "Lecture retenue : il manque une référence G-code comparable · tête physique non confirmée"
+},
+"No se pudo reparar un archivo compartido con la referencia incluida. Reinstala esta entrega.": {
+"en": "A shared file could not be repaired with the included reference. Reinstall this release.",
+"fr": "Impossible de réparer un fichier partagé avec la référence incluse. Réinstallez cette version."
+},
+"Los slots seleccionado y cargado todavía no coinciden; la subfase exacta no está reportada.": {
+"en": "The selected and loaded slots do not match yet; the exact sub-phase is not reported.",
+"fr": "Les emplacements sélectionné et chargé ne correspondent pas encore ; la sous-phase exacte n’est pas signalée."
+},
+"No se pudo interpretar la telemetría nativa; sus campos están disponibles en el diagnóstico": {
+"en": "The native telemetry could not be interpreted; its fields are available in the diagnostics",
+"fr": "Impossible d’interpréter la télémétrie native ; ses champs sont dans le diagnostic"
+},
+"Diagnóstico terminado. Descarga el informe para identificar la ruta y el formato del envío.": {
+"en": "Diagnosis finished. Download the report to identify the transfer route and format.",
+"fr": "Diagnostic terminé. Téléchargez le rapport pour identifier la voie et le format d’envoi."
+},
+"Probar Moonraker en ambos modos; el interruptor de nube no demuestra disponibilidad local.": {
+"en": "Try Moonraker in both modes; the cloud switch does not prove local availability.",
+"fr": "Essayez Moonraker dans les deux modes ; l’interrupteur cloud ne prouve pas la disponibilité locale."
+},
+"La respuesta /detail no se pudo interpretar; consulta el diagnóstico sin claves de acceso": {
+"en": "The /detail response could not be interpreted; check the diagnostics without access keys",
+"fr": "Impossible d’interpréter la réponse /detail ; consultez le diagnostic sans clés d’accès"
+},
+"No se pudo analizar la imagen: revisa el modelo nativo o la conexión del detector externo": {
+"en": "The image could not be analyzed: check the native model or the external detector connection",
+"fr": "Impossible d’analyser l’image : vérifiez le modèle natif ou la connexion du détecteur externe"
+},
+"Tolerancia visual mínima: {a} mm. No mide cambios menores que la resolución de esta cámara.": {
+"en": "Minimum visual tolerance: {a} mm. It does not measure changes smaller than this camera’s resolution.",
+"fr": "Tolérance visuelle minimale : {a} mm. Ne mesure pas les changements inférieurs à la résolution de cette caméra."
+},
+"U1 · simulación estimada por lectura del archivo · posición física mostrada por separado": {
+"en": "U1 · simulation estimated from the file reading · physical position shown separately",
+"fr": "U1 · simulation estimée par la lecture du fichier · position physique affichée séparément"
+},
+"Bambu no entregó telemetría reciente; verifica serie, acceso LAN y permisos del firmware": {
+"en": "Bambu delivered no recent telemetry; check serial, LAN access and firmware permissions",
+"fr": "Bambu n’a pas fourni de télémétrie récente ; vérifiez le n° de série, l’accès LAN et les autorisations du firmware"
+},
+"Falta una estructura prevista en el G-code de la capa terminada {a}; revisa la zona marcada": {
+"en": "A structure expected in the G-code of finished layer {a} is missing; check the marked zone",
+"fr": "Il manque une structure prévue dans le G-code de la couche terminée {a} ; vérifiez la zone marquée"
+},
+"{a}: HTTP 403, acceso prohibido por el servicio. No demuestra que el código sea incorrecto.": {
+"en": "{a}: HTTP 403, access forbidden by the service. It does not prove the code is wrong.",
+"fr": "{a} : HTTP 403, accès interdit par le service. Cela ne prouve pas que le code soit incorrect."
+},
+"Análisis real de imagen de prueba. No activa incidentes ni envía órdenes a la impresora.": {
+"en": "Real analysis of a test image. It does not trigger incidents or send orders to the printer.",
+"fr": "Analyse réelle d’une image d’essai. N’active pas d’incidents et n’envoie aucun ordre à l’imprimante."
+},
+"La mezcla de materiales requiere pesos separados por material; se guarda sin entrenar.": {
+"en": "Mixed materials require separate weights per material; it is saved without training.",
+"fr": "Le mélange de matériaux exige des poids séparés ; enregistré sans apprentissage."
+},
+"Windows no autorizó la recepción LAN. Pulsa Reintentar y acepta el permiso en esta PC.": {
+"en": "Windows did not authorize LAN reception. Press Retry and accept the permission on this PC.",
+"fr": "Windows n’a pas autorisé la réception LAN. Appuyez sur Réessayer et acceptez l’autorisation sur ce PC."
+},
+"Modelo sin registro automático verificado. Usa Agregar impresora para elegir su modelo": {
+"en": "Model without verified automatic registration. Use Add printer to choose its model",
+"fr": "Modèle sans enregistrement automatique vérifié. Utilisez Ajouter une imprimante pour choisir son modèle"
+},
+"Sesión eliminada de este monitor. Se conservan impresoras, historial y calibraciones.": {
+"en": "Session removed from this monitor. Printers, history and calibrations are kept.",
+"fr": "Session supprimée de ce moniteur. Les imprimantes, l’historique et les calibrations sont conservés."
+},
+"La máquina comunica un trabajo activo, pero aún no reporta el inicio de la impresión.": {
+"en": "The machine reports an active job, but not yet the start of printing.",
+"fr": "La machine signale un travail actif, mais pas encore le début de l’impression."
+},
+"SIMULACIÓN ESTIMADA · avance porcentual nativo; capa y posición físicas no reportadas": {
+"en": "ESTIMATED SIMULATION · native percentage progress; physical layer and position not reported",
+"fr": "SIMULATION ESTIMÉE · progression native en pourcentage ; couche et position physiques non signalées"
+},
+"Consumo parcial: faltan intervalos verificados. No equivale al total de la impresión.": {
+"en": "Partial usage: verified intervals are missing. It is not the print’s total.",
+"fr": "Consommation partielle : des intervalles vérifiés manquent. Ce n’est pas le total de l’impression."
+},
+"Esta fase es de monitoreo: no se permiten controles, cambios ni asignaciones manuales": {
+"en": "This phase is monitoring only: controls, changes and manual assignments are not allowed",
+"fr": "Cette phase est réservée à la surveillance : contrôles, changements et affectations manuelles non autorisés"
+},
+"La máquina no entregó los materiales del archivo; no se usará una asignación manual.": {
+"en": "The machine did not deliver the file’s materials; a manual assignment will not be used.",
+"fr": "La machine n’a pas fourni les matériaux du fichier ; aucune affectation manuelle ne sera utilisée."
+},
+"Esperando autorización o arranque de Windows. La captura todavía no está confirmada.": {
+"en": "Waiting for Windows authorization or startup. The capture is not confirmed yet.",
+"fr": "En attente de l’autorisation ou du démarrage de Windows. La capture n’est pas encore confirmée."
+},
+"Un archivo de recepción está temporalmente inaccesible; se conserva para reintentar.": {
+"en": "A reception file is temporarily inaccessible; it is kept to retry.",
+"fr": "Un fichier reçu est temporairement inaccessible ; il est conservé pour une nouvelle tentative."
+},
+"API local del servidor; el estado del interruptor LAN de la impresora no se publica.": {
+"en": "Server’s local API; the status of the printer’s LAN switch is not published.",
+"fr": "API locale du serveur ; l’état de l’interrupteur LAN n’est pas publié."
+},
+"Cambió la conexión local; reconectando la misma impresora por su dirección guardada.": {
+"en": "The local connection changed; reconnecting the same printer by its saved address.",
+"fr": "La connexion locale a changé ; reconnexion de la même imprimante par son adresse enregistrée."
+},
+"Estado inferido de la telemetría; el texto de la pantalla puede no estar disponible": {
+"en": "Status inferred from telemetry; the screen text may not be available",
+"fr": "État déduit de la télémétrie ; le texte de l’écran peut être indisponible"
+},
+"Hay una cuenta vinculada. La identidad de cada impresora se comprueba por su serie.": {
+"en": "An account is linked. Each printer’s identity is checked by its serial number.",
+"fr": "Un compte est associé. L’identité de chaque imprimante est vérifiée par son numéro de série."
+},
+"Recepción sin confirmar. Revisa el porcentaje reportado antes de volver a enviarlo.": {
+"en": "Reception not confirmed. Check the reported percentage before sending it again.",
+"fr": "Réception non confirmée. Vérifiez le pourcentage signalé avant de le renvoyer."
+},
+"FlashForge /detail: el firmware rechazó los parámetros de la solicitud (código -1).": {
+"en": "FlashForge /detail: the firmware rejected the request parameters (code -1).",
+"fr": "FlashForge /detail : le firmware a refusé les paramètres de la requête (code -1)."
+},
+"Prueba iniciada: atiende la alerta o se solicitará una pausa real a los 15 segundos": {
+"en": "Test started: attend the alert or a real pause will be requested after 15 seconds",
+"fr": "Essai démarré : traitez l’alerte ou une pause réelle sera demandée après 15 secondes"
+},
+"· reproducción suavizada con retraso visual · no es posición física en tiempo real": {
+"en": "· smoothed playback with visual delay · not the physical position in real time",
+"fr": "· lecture lissée avec retard visuel · ce n’est pas la position physique en temps réel"
+},
+"Excluir cabezales estacionados (desactiva esta zona inicial para dibujar la tuya)": {
+"en": "Exclude parked toolheads (turn off this initial zone to draw your own)",
+"fr": "Exclure les têtes garées (désactivez cette zone initiale pour dessiner la vôtre)"
+},
+"La copia proviene del receptor LAN; activa esa recepción para verificar su sesión": {
+"en": "The copy comes from the LAN receiver; turn on that reception to verify its session",
+"fr": "La copie provient du récepteur LAN ; activez cette réception pour vérifier sa session"
+},
+"Esa IP ya está registrada en otro equipo. Cada impresora debe tener su propia IP.": {
+"en": "That IP is already registered on another machine. Each printer must have its own IP.",
+"fr": "Cette IP est déjà enregistrée pour un autre équipement. Chaque imprimante doit avoir sa propre IP."
+},
+"No se identificó una impresora. El diagnóstico indica qué servicios respondieron.": {
+"en": "No printer was identified. The diagnostics show which services responded.",
+"fr": "Aucune imprimante identifiée. Le diagnostic indique les services qui ont répondu."
+},
+"Selecciona una conexión Moonraker y el registro original de esta misma impresora.": {
+"en": "Select a Moonraker connection and the original record of this same printer.",
+"fr": "Sélectionnez une connexion Moonraker et l’enregistrement d’origine de cette même imprimante."
+},
+"Sin localización visual fiable del cabezal; detección de pieza adherida pendiente": {
+"en": "No reliable visual location of the toolhead; stuck-part detection pending",
+"fr": "Localisation visuelle de la tête non fiable ; détection de pièce collée en attente"
+},
+"La configuración cambió durante la comprobación; no se sobrescribieron los datos.": {
+"en": "The configuration changed during the check; the data was not overwritten.",
+"fr": "La configuration a changé pendant la vérification ; les données n’ont pas été écrasées."
+},
+"La zona de cabezales Creator no corresponde a este modelo; dibuja una zona manual": {
+"en": "The Creator toolhead zone does not match this model; draw a manual zone",
+"fr": "La zone de têtes Creator ne correspond pas à ce modèle ; dessinez une zone manuelle"
+},
+"Recuperación del trabajo actual: copia temporalmente inaccesible; se reintentará": {
+"en": "Current job recovery: copy temporarily inaccessible; it will be retried",
+"fr": "Récupération du travail actuel : copie temporairement inaccessible ; nouvelle tentative prévue"
+},
+"Dos equipos tienen la misma IP. Corrige sus conexiones antes de abrir la cámara.": {
+"en": "Two machines have the same IP. Fix their connections before opening the camera.",
+"fr": "Deux équipements ont la même IP. Corrigez leurs connexions avant d’ouvrir la caméra."
+},
+"Altura prevista por G-code; el resultado visual se muestra en Revisión por capas": {
+"en": "Height expected from G-code; the visual result is shown in Layer review",
+"fr": "Hauteur prévue par le G-code ; le résultat visuel est affiché dans Révision par couches"
+},
+"Sin imagen reciente; reintento de cámara en curso. La lectura de datos continúa.": {
+"en": "No recent image; camera retry in progress. Data reading continues.",
+"fr": "Aucune image récente ; nouvelle tentative de la caméra en cours. La lecture des données continue."
+},
+"reproducción suavizada con retraso visual · no es posición física en tiempo real": {
+"en": "smoothed playback with visual delay · not the physical position in real time",
+"fr": "lecture lissée avec retard visuel · ce n’est pas la position physique en temps réel"
+},
+"Porcentaje reportado; haz clic para editar. El G-code puede volver a cambiarlo.{a}": {
+"en": "Reported percentage; click to edit. The G-code may change it again.{a}",
+"fr": "Pourcentage signalé ; cliquez pour modifier. Le G-code peut le changer à nouveau.{a}"
+},
+"G-code del trabajo actual obtenido por su conector y revalidado en la impresora": {
+"en": "G-code of the current job obtained by its connector and revalidated on the printer",
+"fr": "G-code du travail actuel obtenu par son connecteur et revalidé sur l’imprimante"
+},
+"Archivo Creator vinculado automáticamente por miniatura o nombre exacto y placa": {
+"en": "Creator file linked automatically by thumbnail or exact name and plate",
+"fr": "Fichier Creator associé automatiquement par miniature ou nom exact et plateau"
+},
+"FlashForge /detail: el firmware rechazó el código de acceso enviado (código 1).": {
+"en": "FlashForge /detail: the firmware rejected the access code sent (code 1).",
+"fr": "FlashForge /detail : le firmware a refusé le code d’accès envoyé (code 1)."
+},
+"La esquina {a} queda demasiado lejos de la imagen: revisa los puntos de sus bordes": {
+"en": "Corner {a} is too far from the image: check the points on its edges",
+"fr": "Le coin {a} est trop loin de l’image : vérifiez les points de ses bords"
+},
+"Este archivo no es G-code de texto. Carga el G-code exportado por tu laminador": {
+"en": "This file is not text G-code. Load the G-code exported by your slicer",
+"fr": "Ce fichier n’est pas un G-code texte. Chargez le G-code exporté par votre trancheur"
+},
+"La impresora rechazó el acceso LAN o requiere autorizar el modo de integración": {
+"en": "The printer rejected LAN access or requires authorizing the integration mode",
+"fr": "L’imprimante a refusé l’accès LAN ou exige d’autoriser le mode d’intégration"
+},
+"Contador de capa incompatible con el avance del trabajo; comparación pendiente": {
+"en": "Layer counter inconsistent with job progress; comparison pending",
+"fr": "Compteur de couches incompatible avec la progression ; comparaison en attente"
+},
+"Recepción sin confirmar. Revisa el valor reportado antes de volver a enviarlo.": {
+"en": "Reception not confirmed. Check the reported value before sending it again.",
+"fr": "Réception non confirmée. Vérifiez la valeur signalée avant de la renvoyer."
+},
+"No se verificó el servicio seleccionado. Revisa su clave API o vuelve a buscar": {
+"en": "The selected service was not verified. Check its API key or search again",
+"fr": "Le service sélectionné n’a pas été vérifié. Vérifiez sa clé API ou recommencez la recherche"
+},
+"¿Cancelar definitivamente el trabajo de {a}? No se podrá reanudar esta impresión.": {
+"en": "Permanently cancel the job of {a}? This print cannot be resumed.",
+"fr": "Annuler définitivement le travail de {a} ? Cette impression ne pourra pas être reprise."
+},
+"El material activo contradice al archivo; se conserva el pesaje sin entrenar.": {
+"en": "The active material contradicts the file; the weighing is kept without training.",
+"fr": "Le matériau actif contredit le fichier ; la pesée est conservée sans apprentissage."
+},
+"No se pudo abrir la sesión protegida. Vuelve a vincular la cuenta FlashForge.": {
+"en": "The protected session could not be opened. Link the FlashForge account again.",
+"fr": "Impossible d’ouvrir la session protégée. Associez à nouveau le compte FlashForge."
+},
+"Revisión de pieza adherida no disponible; detector de espagueti independiente": {
+"en": "Stuck-part review not available; spaghetti detector independent",
+"fr": "Vérification de pièce collée indisponible ; détecteur de spaghettis indépendant"
+},
+"El detector está analizando otra imagen; vuelve a intentarlo en unos segundos": {
+"en": "The detector is analyzing another image; try again in a few seconds",
+"fr": "Le détecteur analyse une autre image ; réessayez dans quelques secondes"
+},
+"Envía un trabajo desde el laminador en esta PC. Observación de 120 segundos.": {
+"en": "Send a job from the slicer on this PC. Observing for 120 seconds.",
+"fr": "Envoyez un travail depuis le trancheur sur ce PC. Observation de 120 secondes."
+},
+"Peso o longitud fuera del intervalo de comprobación; revisa las mediciones.": {
+"en": "Weight or length out of range; check the measurements.",
+"fr": "Poids ou longueur hors plage ; vérifiez les mesures."
+},
+"La identidad de la cuenta cambió al renovar la sesión; vuelve a vincularla.": {
+"en": "The account identity changed when renewing the session; link it again.",
+"fr": "L’identité du compte a changé au renouvellement de la session ; associez-le à nouveau."
+},
+"{a}: HTTP 401, autorización requerida o no aceptada. No se comprobó el acceso.": {
+"en": "{a}: HTTP 401, authorization required or not accepted. Access was not verified.",
+"fr": "{a} : HTTP 401, autorisation requise ou refusée. L’accès n’a pas été vérifié."
+},
+"Selecciona un equipo. Se solicitarán solo las credenciales de su protocolo.{a}": {
+"en": "Select a machine. Only its protocol’s credentials will be requested.{a}",
+"fr": "Sélectionnez un équipement. Seuls les identifiants de son protocole seront demandés.{a}"
+},
+"Impresora y sus registros eliminados. No se envió ninguna orden al equipo.": {
+"en": "Printer and its records deleted. No order was sent to the machine.",
+"fr": "Imprimante et ses données supprimées. Aucun ordre n’a été envoyé à l’équipement."
+},
+"Moonraker no devolvió telemetría válida; se conserva la conexión anterior.": {
+"en": "Moonraker did not return valid telemetry; the previous connection is kept.",
+"fr": "Moonraker n’a pas renvoyé de télémétrie valide ; la connexion précédente est conservée."
+},
+"Falta una estructura visible prevista en el G-code; revisa la zona marcada": {
+"en": "A visible structure expected in the G-code is missing; check the marked zone",
+"fr": "Il manque une structure prévue dans le G-code ; vérifiez la zone marquée"
+},
+"Cancelación sin confirmar. Revisa la impresora antes de volver a enviarla.": {
+"en": "Cancellation not confirmed. Check the printer before sending it again.",
+"fr": "Annulation non confirmée. Vérifiez l’imprimante avant de la renvoyer."
+},
+"Esperando dos referencias G-code coherentes · sin anclaje de reproducción": {
+"en": "Waiting for two consistent G-code references · playback not anchored",
+"fr": "En attente de deux références G-code cohérentes · lecture non ancrée"
+},
+". “Sí” confirma datos recibidos; no certifica una prueba física completa.": {
+"en": ". “Yes” confirms data received; it does not certify a complete physical test.",
+"fr": ". « Oui » confirme des données reçues ; ne certifie pas un essai physique complet."
+},
+"Posible purga o espera de material; la subfase exacta no está confirmada.": {
+"en": "Possible purge or material wait; the exact sub-phase is not confirmed.",
+"fr": "Purge ou attente de matériau possible ; la sous-phase exacte n’est pas confirmée."
+},
+"Conexión personalizada: comprueba el protocolo instalado en tu impresora.": {
+"en": "Custom connection: check the protocol installed on your printer.",
+"fr": "Connexion personnalisée : vérifiez le protocole installé sur votre imprimante."
+},
+"No se pudo completar la operación. Revisa la conexión e intenta de nuevo.": {
+"en": "The operation could not be completed. Check the connection and try again.",
+"fr": "Impossible de terminer l’opération. Vérifiez la connexion et réessayez."
+},
+"El contador presenta cortes o saltos; se conserva el pesaje sin entrenar.": {
+"en": "The counter shows cuts or jumps; the weighing is kept without training.",
+"fr": "Le compteur présente des coupures ou sauts ; la pesée est conservée sans apprentissage."
+},
+"La IP responde con otro modelo de impresora. Revisa la IP de este equipo.": {
+"en": "The IP responds with another printer model. Check this machine’s IP.",
+"fr": "L’IP répond avec un autre modèle d’imprimante. Vérifiez l’IP de cet équipement."
+},
+"Comparación pendiente: las capas del archivo y de la máquina no coinciden": {
+"en": "Comparison pending: file and machine layers do not match",
+"fr": "Comparaison en attente : les couches du fichier et de la machine ne correspondent pas"
+},
+"Origen: {a}. Ajuste: {b} %. El ajuste porcentual es independiente de los mm/s.": {
+"en": "Source: {a}. Adjustment: {b} %. The percentage adjustment is independent of mm/s.",
+"fr": "Origine : {a}. Ajustement : {b} %. L’ajustement en pourcentage est indépendant des mm/s."
+},
+"La configuración cambió durante la comprobación; no se guardaron cambios": {
+"en": "The configuration changed during the check; no changes were saved",
+"fr": "La configuration a changé pendant la vérification ; aucun changement enregistré"
+},
+"El trabajo cambió o su lectura caducó; no se vinculó el archivo recibido": {
+"en": "The job changed or its reading expired; the received file was not linked",
+"fr": "Le travail a changé ou sa lecture a expiré ; le fichier reçu n’a pas été associé"
+},
+"Cabezal fuera de la cama: posible purga o espera del cambio de material.": {
+"en": "Toolhead off the bed: possible purge or wait for the material change.",
+"fr": "Tête hors du plateau : purge ou attente du changement de matériau possible."
+},
+"Cancelación aceptada; esperando confirmación del estado de la impresora.": {
+"en": "Cancellation accepted; waiting for confirmation of the printer status.",
+"fr": "Annulation acceptée ; en attente de confirmation de l’imprimante."
+},
+"La dirección encontrada no superó la comprobación de identidad y acceso.": {
+"en": "The address found did not pass the identity and access check.",
+"fr": "L’adresse trouvée n’a pas passé la vérification d’identité et d’accès."
+},
+"Modelo corroborado con material nuevo en el volumen previsto del trabajo": {
+"en": "Model corroborated by new material in the job’s expected volume",
+"fr": "Modèle corroboré par du nouveau matériau dans le volume prévu du travail"
+},
+"Selecciona el modelo e introduce los datos de conexión de la impresora.": {
+"en": "Select the model and enter the printer’s connection details.",
+"fr": "Sélectionnez le modèle et saisissez les données de connexion de l’imprimante."
+},
+"Referencia programada no disponible · último avance estimado conservado": {
+"en": "Programmed reference not available · last estimated progress kept",
+"fr": "Référence programmée indisponible · dernière progression estimée conservée"
+},
+"Archivos/configuración: {a}. Esta comprobación no valida sincronía física.": {
+"en": "Files/configuration: {a}. This check does not validate physical sync.",
+"fr": "Fichiers/configuration : {a}. Cette vérification ne valide pas la synchronisation physique."
+},
+"Esperando inicio o un límite de capa observado para anclar el recorrido": {
+"en": "Waiting for the start or an observed layer boundary to anchor the path",
+"fr": "En attente du début ou d’une limite de couche observée pour ancrer le trajet"
+},
+"U1 · pieza y recorrido estimados con referencias G-code · capa simulada": {
+"en": "U1 · part and path estimated with G-code references · simulated layer",
+"fr": "U1 · pièce et trajet estimés avec références G-code · couche simulée"
+},
+"Orden T del archivo; cantidades previstas, no consumo real por cabezal.": {
+"en": "T order of the file; expected amounts, not real usage per toolhead.",
+"fr": "Ordre T du fichier ; quantités prévues, pas la consommation réelle par tête."
+},
+"El seguimiento es parcial; faltan intervalos verificados para calibrar.": {
+"en": "Tracking is partial; verified intervals are missing to calibrate.",
+"fr": "Le suivi est partiel ; des intervalles vérifiés manquent pour calibrer."
+},
+"Solicitud aceptada; esperando el porcentaje reportado por la impresora.": {
+"en": "Request accepted; waiting for the percentage reported by the printer.",
+"fr": "Demande acceptée ; en attente du pourcentage signalé par l’imprimante."
+},
+"Creality original: monitoreo experimental, sin pausa automática por IA.": {
+"en": "Original Creality: experimental monitoring, without automatic AI pause.",
+"fr": "Creality d’origine : surveillance expérimentale, sans pause automatique par IA."
+},
+"No hay identidad de red previamente confirmada; revisa la IP en Inicio.": {
+"en": "There is no previously confirmed network identity; check the IP in Home.",
+"fr": "Aucune identité réseau confirmée auparavant ; vérifiez l’IP dans Accueil."
+},
+"Selecciona la máquina para comprobar su acceso local en el modo actual.": {
+"en": "Select the machine to check its local access in the current mode.",
+"fr": "Sélectionnez la machine pour vérifier son accès local dans le mode actuel."
+},
+"Hay registros duplicados de esta serie; revisa los registros existentes": {
+"en": "There are duplicate records of this serial; check the existing records",
+"fr": "Enregistrements en double de ce n° de série ; vérifiez les enregistrements existants"
+},
+"Confirma el número de cabezales físicos en Inicio → Configurar equipo.": {
+"en": "Confirm the number of physical toolheads in Home → Set up machine.",
+"fr": "Confirmez le nombre de têtes physiques dans Accueil → Configurer l’équipement."
+},
+"Conecta esta PC al Wi-Fi o a la red local y vuelve a abrir este panel.": {
+"en": "Connect this PC to Wi-Fi or the local network and open this panel again.",
+"fr": "Connectez ce PC au Wi-Fi ou au réseau local et rouvrez ce panneau."
+},
+"El navegador aún no permite audio; revisa el volumen y vuelve a pulsar": {
+"en": "The browser does not allow audio yet; check the volume and press again",
+"fr": "Le navigateur n’autorise pas encore l’audio ; vérifiez le volume et appuyez à nouveau"
+},
+"U1 · último avance conservado · esperando una referencia de movimiento": {
+"en": "U1 · last progress kept · waiting for a movement reference",
+"fr": "U1 · dernière progression conservée · en attente d’une référence de mouvement"
+},
+"Metadatos completos no disponibles; se conservan los datos publicados.": {
+"en": "Full metadata not available; the published data is kept.",
+"fr": "Métadonnées complètes indisponibles ; les données publiées sont conservées."
+},
+"La detección se deshabilitó o la conexión cambió; no se envió la orden": {
+"en": "Detection was disabled or the connection changed; the order was not sent",
+"fr": "La détection a été désactivée ou la connexion a changé ; l’ordre n’a pas été envoyé"
+},
+"Moonraker requiere autorización. Introduce la clave API en Configurar.": {
+"en": "Moonraker requires authorization. Enter the API key in Set up.",
+"fr": "Moonraker exige une autorisation. Saisissez la clé API dans Configurer."
+},
+"Comparación pendiente: valida cama, altura y proyección de esta cámara": {
+"en": "Comparison pending: validate this camera’s bed, height and projection",
+"fr": "Comparaison en attente : validez plateau, hauteur et projection de cette caméra"
+},
+"Reinicia el monitor para cambiar la instalación del módulo FlashForge.": {
+"en": "Restart the monitor to change the FlashForge module installation.",
+"fr": "Redémarrez le moniteur pour changer l’installation du module FlashForge."
+},
+"No se pudo comprobar el guardado de la calibración para esta impresora": {
+"en": "The saved calibration of this printer could not be verified",
+"fr": "Impossible de vérifier l’enregistrement de la calibration de cette imprimante"
+},
+"Cambio de material: los slots seleccionado y cargado aún no coinciden.": {
+"en": "Material change: the selected and loaded slots do not match yet.",
+"fr": "Changement de matériau : les emplacements sélectionné et chargé ne correspondent pas encore."
+},
+"{a} · confianza del modelo disponible, alertas sin comparación bloqueadas": {
+"en": "{a} · model confidence available, alerts without comparison blocked",
+"fr": "{a} · confiance du modèle disponible, alertes sans comparaison bloquées"
+},
+"Esperando temperatura del comando del G-code · no se simula extrusión": {
+"en": "Waiting for the G-code command’s temperature · extrusion is not simulated",
+"fr": "En attente de la température de la commande G-code · l’extrusion n’est pas simulée"
+},
+"Registro manual: sin datos de red, cámara ni pausa automática por IA.": {
+"en": "Manual record: no network data, camera or automatic AI pause.",
+"fr": "Enregistrement manuel : sans données réseau, caméra ni pause automatique par IA."
+},
+"IP recuperada automáticamente; se conservaron registro y calibración.": {
+"en": "IP recovered automatically; record and calibration were kept.",
+"fr": "IP récupérée automatiquement ; enregistrement et calibration conservés."
+},
+"Hay registros duplicados de esta serie; se conserva la configuración.": {
+"en": "There are duplicate records of this serial; the configuration is kept.",
+"fr": "Enregistrements en double de ce n° de série ; la configuration est conservée."
+},
+"Esta IP ya está asignada a otra máquina; revisa el registro existente": {
+"en": "This IP is already assigned to another machine; check the existing record",
+"fr": "Cette IP est déjà attribuée à une autre machine ; vérifiez l’enregistrement existant"
+},
+"Solicitud aceptada por la impresora; esperando el objetivo reportado.": {
+"en": "Request accepted by the printer; waiting for the reported target.",
+"fr": "Demande acceptée par l’imprimante ; en attente de la cible signalée."
+},
+"Simulación detenida · esperando reanudación efectiva de la impresora": {
+"en": "Simulation stopped · waiting for the printer to actually resume",
+"fr": "Simulation arrêtée · en attente de la reprise effective de l’imprimante"
+},
+"Archivo actual recuperado de una descarga anunciada por la impresora": {
+"en": "Current file recovered from a download announced by the printer",
+"fr": "Fichier actuel récupéré d’un téléchargement annoncé par l’imprimante"
+},
+"El trabajo no tiene finalización correcta confirmada por la máquina.": {
+"en": "The machine did not confirm that the job finished correctly.",
+"fr": "La machine n’a pas confirmé la fin correcte du travail."
+},
+"Muestra completa y material confirmado por el archivo de la máquina.": {
+"en": "Complete sample and material confirmed by the machine’s file.",
+"fr": "Échantillon complet et matériau confirmé par le fichier de la machine."
+},
+"Esperando conexión verificada con este equipo para mostrar su cámara": {
+"en": "Waiting for a verified connection to this machine to show its camera",
+"fr": "En attente d’une connexion vérifiée avec cet équipement pour afficher sa caméra"
+},
+"La identidad o los límites térmicos cambiaron; no se envió la orden.": {
+"en": "The identity or thermal limits changed; the order was not sent.",
+"fr": "L’identité ou les limites thermiques ont changé ; l’ordre n’a pas été envoyé."
+},
+"Solicitud enviada; esperando confirmación del estado de la impresora": {
+"en": "Request sent; waiting for confirmation of the printer status",
+"fr": "Demande envoyée ; en attente de confirmation de l’état de l’imprimante"
+},
+"Vigilando pérdida de material y movimiento solidario con la boquilla": {
+"en": "Watching for material loss and movement attached to the nozzle",
+"fr": "Surveillance de la perte de matériau et du mouvement solidaire de la buse"
+},
+"Pieza adherida: requiere cama/cámara/altura y proyección confirmadas": {
+"en": "Stuck part: requires confirmed bed/camera/height and projection",
+"fr": "Pièce collée : exige plateau/caméra/hauteur et projection confirmés"
+},
+"Espera un análisis reciente del detector antes de probar las alertas": {
+"en": "Wait for a recent detector analysis before testing the alerts",
+"fr": "Attendez une analyse récente du détecteur avant de tester les alertes"
+},
+"Las esquinas se cruzan: márcalas en orden, dando la vuelta a la cama": {
+"en": "The corners cross: mark them in order, going around the bed",
+"fr": "Les coins se croisent : marquez-les dans l’ordre, en faisant le tour du plateau"
+},
+"Purga inicial / torre: esperando evidencia XYZ de la siguiente fase": {
+"en": "Initial purge / tower: waiting for XYZ evidence of the next phase",
+"fr": "Purge initiale / tour : en attente de preuve XYZ de la phase suivante"
+},
+"La impresora devuelve 0 mm/s; velocidad de movimiento sin confirmar": {
+"en": "The printer returns 0 mm/s; movement speed not confirmed",
+"fr": "L’imprimante renvoie 0 mm/s ; vitesse de mouvement non confirmée"
+},
+"Esperando el siguiente archivo enviado y aceptado por la impresora.": {
+"en": "Waiting for the next file sent to and accepted by the printer.",
+"fr": "En attente du prochain fichier envoyé et accepté par l’imprimante."
+},
+"Falta evidencia para verificar el archivo; los reintentos continúan": {
+"en": "Evidence needed to verify the file; retries continue",
+"fr": "Preuves requises pour vérifier le fichier ; les tentatives continuent"
+},
+"El servicio /detail no devolvió datos; revisa conexión LAN y acceso": {
+"en": "The /detail service returned no data; check LAN connection and access",
+"fr": "Le service /detail n’a renvoyé aucune donnée ; vérifiez la connexion LAN et l’accès"
+},
+"Solicitud enviada; esperando confirmación de estado de la impresora": {
+"en": "Request sent; waiting for the printer status to confirm",
+"fr": "Demande envoyée ; en attente de confirmation de l’imprimante"
+},
+"El servicio respondió, pero no es un estado FlashForge reconocible.": {
+"en": "The service responded, but it is not a recognizable FlashForge status.",
+"fr": "Le service a répondu, mais ce n’est pas un état FlashForge reconnaissable."
+},
+"Reconocimiento de cabezales no disponible; detector original activo": {
+"en": "Toolhead recognition not available; original detector active",
+"fr": "Reconnaissance des têtes indisponible ; détecteur d’origine actif"
+},
+"Equipo identificado y registrado; adaptador de monitoreo pendiente.": {
+"en": "Machine identified and registered; monitoring adapter pending.",
+"fr": "Équipement identifié et enregistré ; adaptateur de surveillance en attente."
+},
+"Esperando una lectura válida de capa para sincronizar el recorrido": {
+"en": "Waiting for a valid layer reading to synchronize the path",
+"fr": "En attente d’une lecture de couche valide pour synchroniser le trajet"
+},
+"Cámara pausada · los datos siguen activos. Actívala en Configurar.": {
+"en": "Camera paused · data stays active. Turn it on in Set up.",
+"fr": "Caméra en pause · les données restent actives. Activez-la dans Configurer."
+},
+"Código de acceso local (opcional si vinculas tu cuenta FlashForge)": {
+"en": "Local access code (optional if you link your FlashForge account)",
+"fr": "Code d’accès local (facultatif si vous associez votre compte FlashForge)"
+},
+"Materiales previstos en el archivo · colores físicos sin confirmar": {
+"en": "Materials expected in the file · physical colors not confirmed",
+"fr": "Matériaux prévus dans le fichier · couleurs physiques non confirmées"
+},
+"El puerto respondió, pero no es un servidor Moonraker reconocible.": {
+"en": "The port responded, but it is not a recognizable Moonraker server.",
+"fr": "Le port a répondu, mais ce n’est pas un serveur Moonraker reconnaissable."
+},
+"El puerto respondió, pero no es un servidor OctoPrint reconocible.": {
+"en": "The port responded, but it is not a recognizable OctoPrint server.",
+"fr": "Le port a répondu, mais ce n’est pas un serveur OctoPrint reconnaissable."
+},
+"No se pudo verificar el módulo compartido; reinstala esta entrega.": {
+"en": "The shared module could not be verified; reinstall this release.",
+"fr": "Impossible de vérifier le module partagé ; réinstallez cette version."
+},
+"Solicitud aceptada; esperando el valor reportado por la impresora.": {
+"en": "Request accepted; waiting for the value reported by the printer.",
+"fr": "Demande acceptée ; en attente de la valeur signalée par l’imprimante."
+},
+"Activa primero la vigilancia en una impresora con pausa compatible": {
+"en": "First turn on monitoring on a printer with compatible pause",
+"fr": "Activez d’abord la surveillance sur une imprimante avec pause compatible"
+},
+"· posiciones programadas; pueden adelantarse al movimiento físico": {
+"en": "· programmed positions; they may run ahead of the physical movement",
+"fr": "· positions programmées ; elles peuvent devancer le mouvement physique"
+},
+"Carpeta de Flash Studio (detección automática si está disponible)": {
+"en": "Flash Studio folder (detected automatically if available)",
+"fr": "Dossier de Flash Studio (détection automatique si disponible)"
+},
+"Concordancia puntual con XYZ; movimiento entre consultas estimado": {
+"en": "Point match with XYZ; movement between readings estimated",
+"fr": "Concordance ponctuelle avec XYZ ; mouvement estimé entre lectures"
+},
+"Sin imagen reciente · los datos y la IA se consultan por separado": {
+"en": "No recent image · data and AI are queried separately",
+"fr": "Aucune image récente · les données et l’IA sont interrogées séparément"
+},
+"U1 · esperando dos referencias G-code coherentes para sincronizar": {
+"en": "U1 · waiting for two consistent G-code references to synchronize",
+"fr": "U1 · en attente de deux références G-code cohérentes pour synchroniser"
+},
+"G-code del envío exacto de Flash Studio aceptado por la impresora": {
+"en": "G-code from the exact Flash Studio transfer accepted by the printer",
+"fr": "G-code de l’envoi exact de Flash Studio accepté par l’imprimante"
+},
+"Registro manual: no hay conexión de red ni vigilancia automática.": {
+"en": "Manual record: no network connection or automatic monitoring.",
+"fr": "Enregistrement manuel : sans connexion réseau ni surveillance automatique."
+},
+"FlashForge informa que la impresora está desconectada de la nube.": {
+"en": "FlashForge reports that the printer is offline from the cloud.",
+"fr": "FlashForge signale que l’imprimante est déconnectée du cloud."
+},
+"Esperando tres lecturas nativas distintas y coherentes de la capa": {
+"en": "Waiting for three distinct, consistent native layer readings",
+"fr": "En attente de trois lectures natives distinctes et cohérentes de la couche"
+},
+"Comparación de capas no disponible; revisa el estado del análisis": {
+"en": "Layer comparison not available; check the analysis status",
+"fr": "Comparaison des couches indisponible ; vérifiez l’état de l’analyse"
+},
+"Vincula la cuenta del fabricante para habilitar acceso por nube.": {
+"en": "Link the manufacturer account to enable cloud access.",
+"fr": "Associez le compte du fabricant pour activer l’accès par le cloud."
+},
+"Obtención del archivo mediante la API del servidor de impresión.": {
+"en": "File obtained through the print server’s API.",
+"fr": "Obtention du fichier par l’API du serveur d’impression."
+},
+"Este adaptador todavía no admite pausa y reanudación verificadas": {
+"en": "This adapter does not support verified pause and resume yet",
+"fr": "Cet adaptateur ne prend pas encore en charge la pause et la reprise vérifiées"
+},
+"El segundo modelo neuronal no pasó la verificación de integridad": {
+"en": "The second neural model failed the integrity check",
+"fr": "Le second modèle neuronal n’a pas passé la vérification d’intégrité"
+},
+"El trabajo no está en el estado requerido; no se envió la orden.": {
+"en": "The job is not in the required state; the order was not sent.",
+"fr": "Le travail n’est pas dans l’état requis ; l’ordre n’a pas été envoyé."
+},
+"Comprueba primero la conexión Moonraker; no hay datos recientes.": {
+"en": "Check the Moonraker connection first; there is no recent data.",
+"fr": "Vérifiez d’abord la connexion Moonraker ; aucune donnée récente."
+},
+"La conexión cambió. Abre de nuevo el objetivo de esta impresora.": {
+"en": "The connection changed. Open this printer’s target again.",
+"fr": "La connexion a changé. Rouvrez la cible de cette imprimante."
+},
+"Confirma que estás junto a la impresora y aceptas una pausa real": {
+"en": "Confirm that you are next to the printer and accept a real pause",
+"fr": "Confirmez que vous êtes à côté de l’imprimante et acceptez une pause réelle"
+},
+"No se pudo confirmar la solicitud de pausa. Revisa la impresora.": {
+"en": "The pause request could not be confirmed. Check the printer.",
+"fr": "Impossible de confirmer la demande de pause. Vérifiez l’imprimante."
+},
+"La máquina no reporta valores independientes para cada cabezal.": {
+"en": "The machine does not report independent values for each toolhead.",
+"fr": "La machine ne signale pas de valeurs indépendantes pour chaque tête."
+},
+"Cambio de material: recorrido retenido y posición XYZ reportada": {
+"en": "Material change: path held and XYZ position reported",
+"fr": "Changement de matériau : trajet retenu et position XYZ signalée"
+},
+"El enlace del iPhone se consulta desde la aplicación de esta PC": {
+"en": "The iPhone link is viewed from the application on this PC",
+"fr": "Le lien iPhone se consulte depuis l’application de ce PC"
+},
+"Sin imagen reciente. La lectura de datos continúa por separado.": {
+"en": "No recent image. Data reading continues separately.",
+"fr": "Aucune image récente. La lecture des données continue séparément."
+},
+"Falta el segundo modelo neuronal; reinstala el paquete completo": {
+"en": "The second neural model is missing; reinstall the full package",
+"fr": "Le second modèle neuronal est absent ; réinstallez le paquet complet"
+},
+"Selecciona base, marca intermedia y marca superior en ese orden": {
+"en": "Select base, intermediate mark and top mark in that order",
+"fr": "Sélectionnez base, repère intermédiaire et repère supérieur dans cet ordre"
+},
+"Conexión activa; recuperación de IP disponible según identidad.": {
+"en": "Connection active; IP recovery available according to identity.",
+"fr": "Connexion active ; récupération d’IP disponible selon l’identité."
+},
+"Esperando G-code del trabajo actual para revisar pieza adherida": {
+"en": "Waiting for the current job’s G-code to check for a stuck part",
+"fr": "En attente du G-code du travail actuel pour vérifier une pièce collée"
+},
+"Esperando una capa nativa válida para revisar material adherido": {
+"en": "Waiting for a valid native layer to check for stuck material",
+"fr": "En attente d’une couche native valide pour vérifier le matériau collé"
+},
+"Las esquinas están demasiado juntas: deben abarcar toda la cama": {
+"en": "The corners are too close together: they must cover the whole bed",
+"fr": "Les coins sont trop proches : ils doivent couvrir tout le plateau"
+},
+"Comprobando módulo oficial, propietario y lista de impresoras…": {
+"en": "Checking official module, owner and printer list…",
+"fr": "Vérification du module officiel, du propriétaire et de la liste d’imprimantes…"
+},
+", con el mismo número de serie y código LAN de esta impresora.": {
+"en": ", with the same serial number and LAN code as this printer.",
+"fr": ", avec le même numéro de série et code LAN que cette imprimante."
+},
+"G-code recibido del envío LAN exacto aceptado por la impresora": {
+"en": "G-code received from the exact LAN transfer accepted by the printer",
+"fr": "G-code reçu de l’envoi LAN exact accepté par l’imprimante"
+},
+"Cancelación solicitada; esperando confirmación de la impresora": {
+"en": "Cancellation requested; waiting for the printer to confirm",
+"fr": "Annulation demandée ; en attente de confirmation de l’imprimante"
+},
+"La máquina no identificó un material utilizable para calibrar.": {
+"en": "The machine did not identify a usable material to calibrate.",
+"fr": "La machine n’a pas identifié de matériau utilisable pour calibrer."
+},
+"No hay una lectura reciente del trabajo; no se envió la orden.": {
+"en": "There is no recent reading of the job; the order was not sent.",
+"fr": "Aucune lecture récente du travail ; l’ordre n’a pas été envoyé."
+},
+"Calibra la cámara una vez para comparar la pieza con el G-code": {
+"en": "Calibrate the camera once to compare the part with the G-code",
+"fr": "Calibrez la caméra une fois pour comparer la pièce au G-code"
+},
+"OctoPrint requiere una clave API válida con permiso de lectura": {
+"en": "OctoPrint requires a valid API key with read permission",
+"fr": "OctoPrint exige une clé API valide avec autorisation de lecture"
+},
+"Impresora agregada; propietario y acceso por nube comprobados.": {
+"en": "Printer added; owner and cloud access verified.",
+"fr": "Imprimante ajoutée ; propriétaire et accès cloud vérifiés."
+},
+"No hay datos recientes de la impresora; no se envió el cambio.": {
+"en": "There is no recent data from the printer; the change was not sent.",
+"fr": "Aucune donnée récente de l’imprimante ; le changement n’a pas été envoyé."
+},
+"La impresora respondió pero no confirmó todos los materiales.": {
+"en": "The printer responded but did not confirm all the materials.",
+"fr": "L’imprimante a répondu mais n’a pas confirmé tous les matériaux."
+},
+"Flash Studio: copia temporalmente inaccesible; se reintentará": {
+"en": "Flash Studio: copy temporarily inaccessible; it will be retried",
+"fr": "Flash Studio : copie temporairement inaccessible ; nouvelle tentative prévue"
+},
+"Resuelve primero los registros con la misma IP en Configurar.": {
+"en": "First resolve the records with the same IP in Set up.",
+"fr": "Résolvez d’abord les enregistrements avec la même IP dans Configurer."
+},
+"El archivo recibido contiene varias placas o excede el límite": {
+"en": "The received file contains several plates or exceeds the limit",
+"fr": "Le fichier reçu contient plusieurs plateaux ou dépasse la limite"
+},
+"El servidor no confirmó el cambio. Revisa el valor reportado.": {
+"en": "The server did not confirm the change. Check the reported value.",
+"fr": "Le serveur n’a pas confirmé le changement. Vérifiez la valeur signalée."
+},
+"La búsqueda por IP requiere una dirección privada IPv4 válida": {
+"en": "Searching by IP requires a valid private IPv4 address",
+"fr": "La recherche par IP exige une adresse IPv4 privée valide"
+},
+"Segundo análisis visual: {a} estructuras visibles en seguimiento": {
+"en": "Second visual analysis: {a} visible structures being tracked",
+"fr": "Seconde analyse visuelle : {a} structures visibles suivies"
+},
+"Falta el acceso LAN de esta impresora; no se envió el cambio.": {
+"en": "This printer’s LAN access is missing; the change was not sent.",
+"fr": "L’accès LAN de cette imprimante est manquant ; le changement n’a pas été envoyé."
+},
+"Cambio de material · un cabezal físico T1 · XYZ reportados ·": {
+"en": "Material change · one physical toolhead T1 · XYZ reported ·",
+"fr": "Changement de matériau · une tête physique T1 · XYZ signalés ·"
+},
+"Selecciona la imagen de una impresora para ver su monitoreo.": {
+"en": "Select a printer’s image to view its monitoring.",
+"fr": "Sélectionnez l’image d’une imprimante pour voir sa surveillance."
+},
+"Agrega tu primera impresora para ver sus datos, cámara e IA.": {
+"en": "Add your first printer to see its data, camera and AI.",
+"fr": "Ajoutez votre première imprimante pour voir ses données, sa caméra et l’IA."
+},
+"Vinculación de estos canales con cada cabezal sin confirmar.": {
+"en": "The link between these channels and each toolhead is not confirmed.",
+"fr": "L’association de ces canaux à chaque tête n’est pas confirmée."
+},
+"Selecciona una carpeta local existente, no la raíz del disco": {
+"en": "Select an existing local folder, not the drive root",
+"fr": "Sélectionnez un dossier local existant, pas la racine du disque"
+},
+"Error de vinculación. Se volverá a intentar automáticamente.": {
+"en": "Linking error. It will be retried automatically.",
+"fr": "Erreur d’association. Nouvelle tentative automatique."
+},
+"Perfil manual: no habilita conexión en ninguno de los modos.": {
+"en": "Manual profile: does not enable a connection in either mode.",
+"fr": "Profil manuel : n’active aucune connexion dans aucun mode."
+},
+"OctoPrint: IP del servidor y su clave API. Cámara opcional.": {
+"en": "OctoPrint: server IP and its API key. Optional camera.",
+"fr": "OctoPrint : IP du serveur et sa clé API. Caméra facultative."
+},
+"El contador se reinició; este trabajo no calibra el perfil.": {
+"en": "The counter was reset; this job does not calibrate the profile.",
+"fr": "Le compteur a été réinitialisé ; ce travail ne calibre pas le profil."
+},
+"La cámara no tiene una imagen reciente para comprobar la IA": {
+"en": "The camera has no recent image to check the AI",
+"fr": "La caméra n’a pas d’image récente pour vérifier l’IA"
+},
+"Windows no pudo proteger o abrir la sesión del propietario.": {
+"en": "Windows could not protect or open the owner’s session.",
+"fr": "Windows n’a pas pu protéger ou ouvrir la session du propriétaire."
+},
+"El modelo de la nube no coincide con el registro existente.": {
+"en": "The cloud model does not match the existing record.",
+"fr": "Le modèle du cloud ne correspond pas à l’enregistrement existant."
+},
+"El archivo Bambu anunciado no está en su almacenamiento LAN": {
+"en": "The announced Bambu file is not in its LAN storage",
+"fr": "Le fichier Bambu annoncé n’est pas dans son stockage LAN"
+},
+"No se confirmó el flujo continuo; comprobando imágenes JPEG": {
+"en": "The continuous stream was not confirmed; checking JPEG images",
+"fr": "Flux continu non confirmé ; vérification des images JPEG"
+},
+"{a}: respondió HTTP {b}; la API esperada no completó la consulta.": {
+"en": "{a}: responded HTTP {b}; the expected API did not complete the query.",
+"fr": "{a} : réponse HTTP {b} ; l’API attendue n’a pas terminé la requête."
+},
+"No se pudo generar el QR. Usa el enlace completo mostrado.": {
+"en": "The QR could not be generated. Use the full link shown.",
+"fr": "Impossible de générer le QR. Utilisez le lien complet affiché."
+},
+"Ejecuta el instalador de Imaquina Print en Windows y pulsa": {
+"en": "Run the Imaquina Print installer on Windows and press",
+"fr": "Exécutez l’installateur d’Imaquina Print sous Windows et appuyez sur"
+},
+"Cámara pausada en Imaquina Print; los datos siguen activos": {
+"en": "Camera paused in Imaquina Print; data stays active",
+"fr": "Caméra en pause dans Imaquina Print ; les données restent actives"
+},
+"Introduce la IP que aparece en la pantalla de la impresora": {
+"en": "Enter the IP shown on the printer’s screen",
+"fr": "Saisissez l’IP affichée sur l’écran de l’imprimante"
+},
+"FlashForge necesita número de serie y código de acceso LAN": {
+"en": "FlashForge needs the serial number and LAN access code",
+"fr": "FlashForge nécessite le numéro de série et le code d’accès LAN"
+},
+"Vincula tu cuenta FlashForge para conectar sin código LAN.": {
+"en": "Link your FlashForge account to connect without a LAN code.",
+"fr": "Associez votre compte FlashForge pour vous connecter sans code LAN."
+},
+"No hay suficiente cama visible para distinguir el material": {
+"en": "Not enough visible bed to distinguish the material",
+"fr": "Plateau pas assez visible pour distinguer le matériau"
+},
+"Esperando el final de la primera capa y un contador válido": {
+"en": "Waiting for the end of the first layer and a valid counter",
+"fr": "En attente de la fin de la première couche et d’un compteur valide"
+},
+"Este calentador no admite edición con el adaptador actual.": {
+"en": "This heater cannot be edited with the current adapter.",
+"fr": "Cet élément chauffant n’est pas modifiable avec l’adaptateur actuel."
+},
+"El archivo del visor no está vinculado al trabajo actual.": {
+"en": "The viewer file is not linked to the current job.",
+"fr": "Le fichier affiché n’est pas associé au travail actuel."
+},
+"Agrega el siguiente trabajo para organizar tu producción.": {
+"en": "Add the next job to organize your production.",
+"fr": "Ajoutez le prochain travail pour organiser votre production."
+},
+"No se pudo consultar la versión del programa en ejecución": {
+"en": "The version of the running program could not be checked",
+"fr": "Impossible de consulter la version du programme en cours"
+},
+"Placa vinculada por miniatura y metadatos de la impresora": {
+"en": "Plate linked by thumbnail and printer metadata",
+"fr": "Plateau associé par miniature et métadonnées de l’imprimante"
+},
+"Actualiza el diagnóstico antes de confirmar la impresora.": {
+"en": "Refresh the diagnostics before confirming the printer.",
+"fr": "Actualisez le diagnostic avant de confirmer l’imprimante."
+},
+"No se pudo identificar una única placa del trabajo activo": {
+"en": "A single plate of the active job could not be identified",
+"fr": "Impossible d’identifier un seul plateau du travail actif"
+},
+"El trabajo Creality cambió o su lectura ya no es reciente": {
+"en": "The Creality job changed or its reading is no longer recent",
+"fr": "Le travail Creality a changé ou sa lecture n’est plus récente"
+},
+"Revisa el calentador y el rango de temperatura permitido.": {
+"en": "Check the heater and the allowed temperature range.",
+"fr": "Vérifiez l’élément chauffant et la plage de température autorisée."
+},
+"Comparación pendiente: falta el G-code del trabajo actual": {
+"en": "Comparison pending: the current job’s G-code is missing",
+"fr": "Comparaison en attente : il manque le G-code du travail actuel"
+},
+"No se confirmó el canal de control; no se envió la orden.": {
+"en": "The control channel was not confirmed; the order was not sent.",
+"fr": "Le canal de contrôle n’a pas été confirmé ; l’ordre n’a pas été envoyé."
+},
+"Lectura de capa fuera de orden; esperando datos recientes": {
+"en": "Layer reading out of order; waiting for recent data",
+"fr": "Lecture de couche dans le désordre ; en attente de données récentes"
+},
+"El modelo informado no coincide con el registro existente": {
+"en": "The reported model does not match the existing record",
+"fr": "Le modèle signalé ne correspond pas à l’enregistrement existant"
+},
+"La prueba requiere una impresión activa y datos recientes": {
+"en": "The test requires an active print and recent data",
+"fr": "L’essai exige une impression active et des données récentes"
+},
+"Ya hay una alerta o solicitud de pausa; atiéndela primero": {
+"en": "There is already an alert or pause request; attend it first",
+"fr": "Une alerte ou demande de pause existe déjà ; traitez-la d’abord"
+},
+"Introduce un valor entero dentro del intervalo indicado.": {
+"en": "Enter a whole number within the range shown.",
+"fr": "Saisissez un nombre entier dans l’intervalle indiqué."
+},
+"No hay una longitud válida para comparar con la báscula.": {
+"en": "There is no valid length to compare with the scale.",
+"fr": "Aucune longueur valide à comparer avec la balance."
+},
+"No hubo respuesta del servicio. Revisa IP, red y puerto.": {
+"en": "The service did not respond. Check IP, network and port.",
+"fr": "Le service n’a pas répondu. Vérifiez l’IP, le réseau et le port."
+},
+"La impresora reporta {a}. Revisa el mensaje en su pantalla.": {
+"en": "The printer reports {a}. Check the message on its screen.",
+"fr": "L’imprimante signale {a}. Vérifiez le message sur son écran."
+},
+"No hay autorización para el canal de control FlashForge.": {
+"en": "There is no authorization for the FlashForge control channel.",
+"fr": "Aucune autorisation pour le canal de contrôle FlashForge."
+},
+"Bambu requiere su número de serie y código de acceso LAN": {
+"en": "Bambu requires its serial number and LAN access code",
+"fr": "Bambu exige son numéro de série et son code d’accès LAN"
+},
+"La referencia vertical es demasiado pequeña en la imagen": {
+"en": "The vertical reference is too small in the image",
+"fr": "La référence verticale est trop petite sur l’image"
+},
+"Esperando una imagen distinta para confirmar la revisión": {
+"en": "Waiting for a different image to confirm the review",
+"fr": "En attente d’une image différente pour confirmer la vérification"
+},
+"Selecciona el registro original de esta misma impresora.": {
+"en": "Select the original record of this same printer.",
+"fr": "Sélectionnez l’enregistrement d’origine de cette même imprimante."
+},
+"IA sin análisis válido: revisa detector, IP LAN y cámara": {
+"en": "AI without valid analysis: check detector, LAN IP and camera",
+"fr": "IA sans analyse valide : vérifiez le détecteur, l’IP LAN et la caméra"
+},
+"El estado genérico no permite confirmar la fase actual.": {
+"en": "The generic status does not confirm the current phase.",
+"fr": "L’état générique ne confirme pas la phase actuelle."
+},
+"ESTACIONES A LA DERECHA · recorrido interno esquemático": {
+"en": "STATIONS ON THE RIGHT · schematic internal path",
+"fr": "STATIONS À DROITE · parcours interne schématique"
+},
+"Los datos anteriores no se consideran lecturas en vivo.": {
+"en": "Previous data is not considered a live reading.",
+"fr": "Les données précédentes ne sont pas considérées comme des lectures en direct."
+},
+"La impresora rechazó /detail; revisa serie y código LAN": {
+"en": "The printer rejected /detail; check serial and LAN code",
+"fr": "L’imprimante a refusé /detail ; vérifiez le n° de série et le code LAN"
+},
+"Hay una solicitud reciente; espera la lectura de estado": {
+"en": "There is a recent request; wait for the status reading",
+"fr": "Une demande récente existe ; attendez la lecture d’état"
+},
+"La cámara debe usar HTTP y la misma IP que la impresora": {
+"en": "The camera must use HTTP and the same IP as the printer",
+"fr": "La caméra doit utiliser HTTP et la même IP que l’imprimante"
+},
+"Comparación pendiente: volumen de trabajo no verificado": {
+"en": "Comparison pending: work volume not verified",
+"fr": "Comparaison en attente : volume de travail non vérifié"
+},
+"El trabajo o la conexión cambió durante la recuperación": {
+"en": "The job or connection changed during recovery",
+"fr": "Le travail ou la connexion a changé pendant la récupération"
+},
+"Falta de material visible respecto a la capa terminada {a}": {
+"en": "Visible material missing with respect to finished layer {a}",
+"fr": "Manque de matériau visible par rapport à la couche terminée {a}"
+},
+"{a}: respuesta JSON no válida; autorización sin comprobar.": {
+"en": "{a}: invalid JSON response; authorization not checked.",
+"fr": "{a} : réponse JSON non valide ; autorisation non vérifiée."
+},
+"Hay registros duplicados; revisa los equipos existentes": {
+"en": "There are duplicate records; check the existing machines",
+"fr": "Enregistrements en double ; vérifiez les équipements existants"
+},
+"No se encontró la misma impresora; se volverá a buscar.": {
+"en": "The same printer was not found; it will be searched again.",
+"fr": "La même imprimante est introuvable ; nouvelle recherche prévue."
+},
+"Tiempo de cambio: usa de 0 a 600 segundos, o automático": {
+"en": "Change time: use 0 to 600 seconds, or automatic",
+"fr": "Temps de changement : de 0 à 600 secondes, ou automatique"
+},
+"Preparación observada · esperando inicio del recorrido": {
+"en": "Preparation observed · waiting for the path to start",
+"fr": "Préparation observée · en attente du début du trajet"
+},
+"El módulo de G-code no coincide con el protocolo común": {
+"en": "The G-code module does not match the common protocol",
+"fr": "Le module G-code ne correspond pas au protocole commun"
+},
+"La impresora respondió. Revisa las lecturas del panel.": {
+"en": "The printer responded. Check the panel readings.",
+"fr": "L’imprimante a répondu. Vérifiez les lectures du panneau."
+},
+"Las esquinas deben formar una cama completa sin cruces": {
+"en": "The corners must form a complete bed without crossings",
+"fr": "Les coins doivent former un plateau complet sans croisements"
+},
+"No se pudo comprobar la imagen de calibración guardada": {
+"en": "The saved calibration image could not be verified",
+"fr": "Impossible de vérifier l’image de calibration enregistrée"
+},
+"Imágenes JPEG periódicas; flujo continuo no disponible": {
+"en": "Periodic JPEG images; continuous stream not available",
+"fr": "Images JPEG périodiques ; flux continu indisponible"
+},
+"Elige cómo quieres conectar la impresora a tu granja.": {
+"en": "Choose how to connect the printer to your farm.",
+"fr": "Choisissez comment connecter l’imprimante à votre ferme."
+},
+"Vista previa · archivo sin vincular al trabajo actual": {
+"en": "Preview · file not linked to the current job",
+"fr": "Aperçu · fichier non associé au travail actuel"
+},
+"Recorrido desde el inicio del archivo · capa simulada": {
+"en": "Path from the start of the file · simulated layer",
+"fr": "Trajet depuis le début du fichier · couche simulée"
+},
+"Cambios de cabezal: falta configurar tiempo interno ·": {
+"en": "Toolhead changes: internal time still to be configured ·",
+"fr": "Changements de tête : temps interne à configurer ·"
+},
+"Selecciona una impresora para consultar sus trabajos.": {
+"en": "Select a printer to see its jobs.",
+"fr": "Sélectionnez une imprimante pour voir ses travaux."
+},
+"Selecciona una impresora para consultar su historial.": {
+"en": "Select a printer to see its history.",
+"fr": "Sélectionnez une imprimante pour voir son historique."
+},
+"Cambio de material: selector y slot cargado difieren.": {
+"en": "Material change: selector and loaded slot differ.",
+"fr": "Changement de matériau : le sélecteur et l’emplacement chargé diffèrent."
+},
+"Esperando una impresión activa para obtener el G-code": {
+"en": "Waiting for an active print to obtain the G-code",
+"fr": "En attente d’une impression active pour obtenir le G-code"
+},
+"La ruta original ya cambió; actualiza el diagnóstico.": {
+"en": "The original path has changed; refresh the diagnostics.",
+"fr": "Le chemin d’origine a changé ; actualisez le diagnostic."
+},
+"Identidad y lectura verificadas mediante el conector {a}": {
+"en": "Identity and reading verified through the {a} connector",
+"fr": "Identité et lecture vérifiées via le connecteur {a}"
+},
+"Los límites térmicos cambiaron; no se envió la orden.": {
+"en": "The thermal limits changed; the order was not sent.",
+"fr": "Les limites thermiques ont changé ; l’ordre n’a pas été envoyé."
+},
+"Falta una serie válida para verificar el propietario.": {
+"en": "A valid serial number is needed to verify the owner.",
+"fr": "Un numéro de série valide est nécessaire pour vérifier le propriétaire."
+},
+"La recepción LAN dejó de responder. Pulsa Reintentar.": {
+"en": "LAN reception stopped responding. Press Retry.",
+"fr": "La réception LAN ne répond plus. Appuyez sur Réessayer."
+},
+"Un envío no se pudo verificar; no se cargó su G-code.": {
+"en": "A transfer could not be verified; its G-code was not loaded.",
+"fr": "Un envoi n’a pas pu être vérifié ; son G-code n’a pas été chargé."
+},
+"La capa normalizada no coincide con la lectura nativa": {
+"en": "The normalized layer does not match the native reading",
+"fr": "La couche normalisée ne correspond pas à la lecture native"
+},
+"API local PrusaLink. Prusa Connect no está integrado.": {
+"en": "Local PrusaLink API. Prusa Connect is not integrated.",
+"fr": "API PrusaLink locale. Prusa Connect n’est pas intégré."
+},
+"IA sin análisis válido: revisa cámara y modelo nativo": {
+"en": "AI without valid analysis: check camera and native model",
+"fr": "IA sans analyse valide : vérifiez la caméra et le modèle natif"
+},
+"Vigilancia parcial · comparación principal pendiente": {
+"en": "Partial monitoring · main comparison pending",
+"fr": "Surveillance partielle · comparaison principale en attente"
+},
+"Esperando avance: 0% · sin posición real reportada ·": {
+"en": "Waiting for progress: 0% · no real position reported ·",
+"fr": "En attente de progression : 0 % · aucune position réelle signalée ·"
+},
+"LAN: copia temporalmente inaccesible; se reintentará": {
+"en": "LAN: copy temporarily inaccessible; it will be retried",
+"fr": "LAN : copie temporairement inaccessible ; nouvelle tentative prévue"
+},
+"Descargado automáticamente del servidor de impresión": {
+"en": "Downloaded automatically from the print server",
+"fr": "Téléchargé automatiquement depuis le serveur d’impression"
+},
+"El número de cabezales físicos debe estar entre1 y16": {
+"en": "The number of physical toolheads must be between 1 and 16",
+"fr": "Le nombre de têtes physiques doit être entre 1 et 16"
+},
+"La impresora reportó el código {a}. Revisa su pantalla.": {
+"en": "The printer reported code {a}. Check its screen.",
+"fr": "L’imprimante a signalé le code {a}. Vérifiez son écran."
+},
+"Selecciona el equipo para verificar su comunicación.": {
+"en": "Select the machine to verify its communication.",
+"fr": "Sélectionnez l’équipement pour vérifier sa communication."
+},
+"Cambió la cámara o la máquina; revisa su calibración": {
+"en": "The camera or machine changed; check its calibration",
+"fr": "La caméra ou la machine a changé ; vérifiez sa calibration"
+},
+"La dirección también está registrada en otro equipo.": {
+"en": "The address is also registered on another machine.",
+"fr": "L’adresse est aussi enregistrée pour un autre équipement."
+},
+"La identidad de la impresora cambió; vuelve a buscar": {
+"en": "The printer’s identity changed; search again",
+"fr": "L’identité de l’imprimante a changé ; recherchez à nouveau"
+},
+"Incluido en el total cuando el material es conocido": {
+"en": "Included in the total when the material is known",
+"fr": "Inclus dans le total lorsque le matériau est connu"
+},
+"Recorrido detenido · esperando reanudación efectiva": {
+"en": "Path stopped · waiting for actual resume",
+"fr": "Trajet arrêté · en attente de la reprise effective"
+},
+"SIMULACIÓN estimada · sin posición real reportada ·": {
+"en": "ESTIMATED SIMULATION · no real position reported ·",
+"fr": "SIMULATION estimée · aucune position réelle signalée ·"
+},
+"La respuesta de la impresora no pudo interpretarse.": {
+"en": "The printer’s response could not be interpreted.",
+"fr": "La réponse de l’imprimante n’a pas pu être interprétée."
+},
+"El servicio cambió; vuelve a comprobar la conexión.": {
+"en": "The service changed; check the connection again.",
+"fr": "Le service a changé ; vérifiez à nouveau la connexion."
+},
+"La conexión cambió o el control no está habilitado.": {
+"en": "The connection changed or the control is not enabled.",
+"fr": "La connexion a changé ou le contrôle n’est pas activé."
+},
+"Archivo, capa, cámara y proyección XY/Z disponibles": {
+"en": "File, layer, camera and XY/Z projection available",
+"fr": "Fichier, couche, caméra et projection XY/Z disponibles"
+},
+"La altura intermedia debe ser menor que la superior": {
+"en": "The intermediate height must be lower than the top one",
+"fr": "La hauteur intermédiaire doit être inférieure à la supérieure"
+},
+"Búsqueda acotada: puedes comprobar una IP concreta.": {
+"en": "Limited search: you can check a specific IP.",
+"fr": "Recherche limitée : vous pouvez vérifier une IP précise."
+},
+"Esperando imagen distinta para confirmar movimiento": {
+"en": "Waiting for a different image to confirm movement",
+"fr": "En attente d’une image différente pour confirmer le mouvement"
+},
+"La pausa ya se solicitó o la alerta ya fue atendida": {
+"en": "The pause was already requested or the alert was already attended",
+"fr": "La pause a déjà été demandée ou l’alerte déjà traitée"
+},
+"Las zonas no pueden cubrir más del 70% de la imagen": {
+"en": "Zones cannot cover more than 70% of the image",
+"fr": "Les zones ne peuvent couvrir plus de 70 % de l’image"
+},
+"Se solicitará pausa en {a} s si no atiendes la alerta.": {
+"en": "A pause will be requested in {a} s if you do not attend the alert.",
+"fr": "Une pause sera demandée dans {a} s si vous ne traitez pas l’alerte."
+},
+"· el retraso dentro de la impresora no está medido": {
+"en": "· the delay inside the printer is not measured",
+"fr": "· le retard interne de l’imprimante n’est pas mesuré"
+},
+"· XYZ reportados · pieza pendiente de confirmación": {
+"en": "· XYZ reported · part pending confirmation",
+"fr": "· XYZ signalés · pièce à confirmer"
+},
+"Posición reportada · formación de pieza estimada ·": {
+"en": "Reported position · estimated part formation ·",
+"fr": "Position signalée · formation de la pièce estimée ·"
+},
+"Captura pieza y residuos para comparar el consumo.": {
+"en": "Capture part and waste to compare usage.",
+"fr": "Saisissez pièce et déchets pour comparer la consommation."
+},
+"Actualiza la instalación para generar el código QR": {
+"en": "Update the installation to generate the QR code",
+"fr": "Mettez à jour l’installation pour générer le code QR"
+},
+"Configura la IP de la impresora para ver la cámara": {
+"en": "Set the printer’s IP to view the camera",
+"fr": "Configurez l’IP de l’imprimante pour voir la caméra"
+},
+"La impresora cambió de trabajo durante la descarga": {
+"en": "The printer changed jobs during the download",
+"fr": "L’imprimante a changé de travail pendant le téléchargement"
+},
+"No se pudo establecer video WebRTC en la red local": {
+"en": "WebRTC video could not be established on the local network",
+"fr": "Impossible d’établir la vidéo WebRTC sur le réseau local"
+},
+"Este servicio ya está registrado con otro conector": {
+"en": "This service is already registered with another connector",
+"fr": "Ce service est déjà enregistré avec un autre connecteur"
+},
+"El G-code no contiene alturas de capa verificables": {
+"en": "The G-code contains no verifiable layer heights",
+"fr": "Le G-code ne contient pas de hauteurs de couche vérifiables"
+},
+"Esperando que los cabezales dejen visible la pieza": {
+"en": "Waiting for the toolheads to leave the part visible",
+"fr": "En attente que les têtes laissent la pièce visible"
+},
+"El total de capas nativo no coincide con el G-code": {
+"en": "The native layer total does not match the G-code",
+"fr": "Le total de couches natif ne correspond pas au G-code"
+},
+"La identidad no coincide con el registro existente": {
+"en": "The identity does not match the existing record",
+"fr": "L’identité ne correspond pas à l’enregistrement existant"
+},
+"La impresora no confirmó el cambio de temperatura.": {
+"en": "The printer did not confirm the temperature change.",
+"fr": "L’imprimante n’a pas confirmé le changement de température."
+},
+"Arcos con radio R no compatibles; usa centros I/J": {
+"en": "Arcs with radius R not supported; use I/J centers",
+"fr": "Arcs avec rayon R non pris en charge ; utilisez les centres I/J"
+},
+"Este equipo todavía no tiene trabajos detectados.": {
+"en": "This machine has no detected jobs yet.",
+"fr": "Cet équipement n’a pas encore de travaux détectés."
+},
+"G-code local vinculado automáticamente por nombre": {
+"en": "Local G-code linked automatically by name",
+"fr": "G-code local associé automatiquement par nom"
+},
+"Selecciona un archivo .gcode, .gco o .gc de texto": {
+"en": "Select a text .gcode, .gco or .gc file",
+"fr": "Sélectionnez un fichier texte .gcode, .gco ou .gc"
+},
+"La identidad no coincide con el equipo registrado": {
+"en": "The identity does not match the registered machine",
+"fr": "L’identité ne correspond pas à l’équipement enregistré"
+},
+"Creality no devolvió datos de estado reconocibles": {
+"en": "Creality did not return recognizable status data",
+"fr": "Creality n’a pas renvoyé de données d’état reconnaissables"
+},
+"El archivo de Creality está vacío o supera 512 MB": {
+"en": "The Creality file is empty or exceeds 512 MB",
+"fr": "Le fichier Creality est vide ou dépasse 512 Mo"
+},
+"El archivo descargado no contiene G-code de texto": {
+"en": "The downloaded file contains no text G-code",
+"fr": "Le fichier téléchargé ne contient pas de G-code texte"
+},
+"Las esquinas observadas no forman una cama válida": {
+"en": "The observed corners do not form a valid bed",
+"fr": "Les coins observés ne forment pas un plateau valide"
+},
+"Cambió el G-code durante la comprobación de capas": {
+"en": "The G-code changed during the layer check",
+"fr": "Le G-code a changé pendant la vérification des couches"
+},
+"API SDCP publicada. No hay vía de nube integrada.": {
+"en": "Published SDCP API. There is no built-in cloud route.",
+"fr": "API SDCP publiée. Aucune voie cloud intégrée."
+},
+"Conexión actualizada; se conservaron sus ajustes.": {
+"en": "Connection updated; its settings were kept.",
+"fr": "Connexion mise à jour ; ses réglages sont conservés."
+},
+"U1: esperando cámara nativa; reintento automático": {
+"en": "U1: waiting for native camera; automatic retry",
+"fr": "U1 : en attente de la caméra native ; nouvelle tentative automatique"
+},
+"Deja al menos el 30% de la imagen bajo vigilancia": {
+"en": "Leave at least 30% of the image under monitoring",
+"fr": "Laissez au moins 30 % de l’image sous surveillance"
+},
+"La impresión cambió; vuelve a seleccionar la zona": {
+"en": "The print changed; select the zone again",
+"fr": "L’impression a changé ; sélectionnez à nouveau la zone"
+},
+"Fase térmica sin confirmar · simulación estimada": {
+"en": "Thermal phase not confirmed · estimated simulation",
+"fr": "Phase thermique non confirmée · simulation estimée"
+},
+"CAMBIO DE MATERIAL · T0 · posición XYZ reportada": {
+"en": "MATERIAL CHANGE · T0 · XYZ position reported",
+"fr": "CHANGEMENT DE MATÉRIAU · T0 · position XYZ signalée"
+},
+"No hay un objetivo editable para esta impresora.": {
+"en": "There is no editable target for this printer.",
+"fr": "Aucune cible modifiable pour cette imprimante."
+},
+"La consulta de datos superó el tiempo de espera.": {
+"en": "The data query timed out.",
+"fr": "La requête de données a dépassé le délai."
+},
+"Creality no reporta el nombre del archivo actual": {
+"en": "Creality does not report the name of the current file",
+"fr": "Creality ne signale pas le nom du fichier actuel"
+},
+"El archivo activo no es G-code ni 3MF compatible": {
+"en": "The active file is not a compatible G-code or 3MF",
+"fr": "Le fichier actif n’est ni un G-code ni un 3MF compatible"
+},
+"Modelo neuronal 2 y comparación visual: posible {a}": {
+"en": "Neural model 2 and visual comparison: possible {a}",
+"fr": "Modèle neuronal 2 et comparaison visuelle : possible {a}"
+},
+"La conexión cambió. Abre de nuevo el ventilador.": {
+"en": "The connection changed. Open the fan again.",
+"fr": "La connexion a changé. Rouvrez le ventilateur."
+},
+"La impresora no aceptó el cambio de ventilación.": {
+"en": "The printer did not accept the fan change.",
+"fr": "L’imprimante n’a pas accepté le changement de ventilation."
+},
+"Comparación pendiente: capa nativa no confirmada": {
+"en": "Comparison pending: native layer not confirmed",
+"fr": "Comparaison en attente : couche native non confirmée"
+},
+"El trabajo cambió; no se envió la orden de nube.": {
+"en": "The job changed; the cloud order was not sent.",
+"fr": "Le travail a changé ; l’ordre cloud n’a pas été envoyé."
+},
+"El perfil no corresponde al protocolo verificado": {
+"en": "The profile does not match the verified protocol",
+"fr": "Le profil ne correspond pas au protocole vérifié"
+},
+"PrusaLink no anunció descarga del archivo actual": {
+"en": "PrusaLink did not announce a download of the current file",
+"fr": "PrusaLink n’a pas annoncé le téléchargement du fichier actuel"
+},
+"No hay conector implementado para este protocolo": {
+"en": "There is no connector for this protocol",
+"fr": "Aucun connecteur pour ce protocole"
+},
+"Cambió el formato de cámara; vuelve a calibrarla": {
+"en": "The camera format changed; calibrate it again",
+"fr": "Le format de la caméra a changé ; recalibrez-la"
+},
+"Pieza demasiado pequeña o fuera del área visible": {
+"en": "Part too small or outside the visible area",
+"fr": "Pièce trop petite ou hors de la zone visible"
+},
+"Autorización en pantalla / token del propietario": {
+"en": "On-screen authorization / owner’s token",
+"fr": "Autorisation à l’écran / jeton du propriétaire"
+},
+"La búsqueda caducó. Vuelve a buscar la impresora": {
+"en": "The search expired. Search for the printer again",
+"fr": "La recherche a expiré. Recherchez à nouveau l’imprimante"
+},
+"Comparación no disponible; revisa el diagnóstico": {
+"en": "Comparison not available; check the diagnostics",
+"fr": "Comparaison indisponible ; consultez le diagnostic"
+},
+"XYZ reportados · pieza pendiente de confirmación": {
+"en": "XYZ reported · part pending confirmation",
+"fr": "XYZ signalés · pièce à confirmer"
+},
+"No se pudo iniciar el lector continuo de cámara": {
+"en": "The continuous camera reader could not be started",
+"fr": "Impossible de démarrer le lecteur continu de la caméra"
+},
+"Lector de cámara en segundo plano no disponible": {
+"en": "Background camera reader not available",
+"fr": "Lecteur de caméra en arrière-plan indisponible"
+},
+"· recorrido continuo del G-code · capa simulada": {
+"en": "· continuous G-code path · simulated layer",
+"fr": "· trajet continu du G-code · couche simulée"
+},
+"Cámara actualizada · conexión compartida con IA": {
+"en": "Camera updated · connection shared with AI",
+"fr": "Caméra actualisée · connexion partagée avec l’IA"
+},
+"Este equipo todavía no tiene trabajos cerrados.": {
+"en": "This machine has no closed jobs yet.",
+"fr": "Cet équipement n’a pas encore de travaux terminés."
+},
+"Sin consumo atribuible a un cabezal confirmado.": {
+"en": "No usage attributable to a confirmed toolhead.",
+"fr": "Aucune consommation attribuable à une tête confirmée."
+},
+"Sonido pendiente: pulsa aquí o toca la pantalla": {
+"en": "Sound pending: press here or touch the screen",
+"fr": "Son en attente : appuyez ici ou touchez l’écran"
+},
+"La comprobación de esta cámara ya está en curso": {
+"en": "This camera is already being checked",
+"fr": "La vérification de cette caméra est déjà en cours"
+},
+"Hay una solicitud reciente; espera confirmación": {
+"en": "There is a recent request; wait for confirmation",
+"fr": "Une demande récente existe ; attendez la confirmation"
+},
+"La referencia vertical debe medir de 5 a 200 mm": {
+"en": "The vertical reference must measure 5 to 200 mm",
+"fr": "La référence verticale doit mesurer de 5 à 200 mm"
+},
+"Selecciona la marca intermedia de la referencia": {
+"en": "Select the intermediate mark of the reference",
+"fr": "Sélectionnez le repère intermédiaire de la référence"
+},
+"{a}: no devolvió un estado FlashForge reconocible.": {
+"en": "{a}: did not return a recognizable FlashForge status.",
+"fr": "{a} : n’a pas renvoyé d’état FlashForge reconnaissable."
+},
+"El modelo no coincide con el registro existente": {
+"en": "The model does not match the existing record",
+"fr": "Le modèle ne correspond pas à l’enregistrement existant"
+},
+"las capas del archivo y la máquina no coinciden": {
+"en": "the file and machine layers do not match",
+"fr": "les couches du fichier et de la machine ne correspondent pas"
+},
+"Introduce una temperatura entera entre 0 y {a} °C.": {
+"en": "Enter a whole temperature between 0 and {a} °C.",
+"fr": "Saisissez une température entière entre 0 et {a} °C."
+},
+"La cámara no envía una imagen nueva desde hace": {
+"en": "The camera has not sent a new image for",
+"fr": "La caméra n’envoie pas de nouvelle image depuis"
+},
+"Tu flota aparecerá aquí, organizada por marca.": {
+"en": "Your fleet will appear here, organized by brand.",
+"fr": "Votre parc apparaîtra ici, organisé par marque."
+},
+"· Cabezal en espera: última posición reportada": {
+"en": "· Idle toolhead: last reported position",
+"fr": "· Tête en attente : dernière position signalée"
+},
+"Esperando confirmación del inicio de impresión": {
+"en": "Waiting for confirmation that printing has started",
+"fr": "En attente de confirmation du début de l’impression"
+},
+"UN CABEZAL FÍSICO · materiales según el G-code": {
+"en": "ONE PHYSICAL TOOLHEAD · materials according to the G-code",
+"fr": "UNE TÊTE PHYSIQUE · matériaux selon le G-code"
+},
+"Completa todos los pesos; usa 0 cuando no hubo": {
+"en": "Fill in all the weights; use 0 when there was no",
+"fr": "Renseignez tous les poids ; utilisez 0 lorsqu’il n’y a pas eu de"
+},
+"El archivo es binario; exporta G-code de texto": {
+"en": "The file is binary; export text G-code",
+"fr": "Le fichier est binaire ; exportez un G-code texte"
+},
+"Video compartido desde Flash Studio en esta PC": {
+"en": "Video shared from Flash Studio on this PC",
+"fr": "Vidéo partagée depuis Flash Studio sur ce PC"
+},
+"No hay datos recientes; no se envió el cambio.": {
+"en": "No recent data; the change was not sent.",
+"fr": "Aucune donnée récente ; le changement n’a pas été envoyé."
+},
+"Bambu no anunció el archivo del trabajo actual": {
+"en": "Bambu did not announce the current job’s file",
+"fr": "Bambu n’a pas annoncé le fichier du travail actuel"
+},
+"La identidad del equipo cambió durante el alta": {
+"en": "The machine’s identity changed during setup",
+"fr": "L’identité de l’équipement a changé pendant l’ajout"
+},
+"El trabajo cambió entre las lecturas PrusaLink": {
+"en": "The job changed between PrusaLink readings",
+"fr": "Le travail a changé entre les lectures PrusaLink"
+},
+"Recibiendo el archivo enviado por Flash Studio": {
+"en": "Receiving the file sent by Flash Studio",
+"fr": "Réception du fichier envoyé par Flash Studio"
+},
+"Material con poco contraste respecto a la cama": {
+"en": "Material with little contrast against the bed",
+"fr": "Matériau peu contrasté par rapport au plateau"
+},
+"Este perfil conserva su configuración aprobada": {
+"en": "This profile keeps its approved configuration",
+"fr": "Ce profil conserve sa configuration approuvée"
+},
+"Cliente autorizado o clave API del propietario": {
+"en": "Authorized client or owner’s API key",
+"fr": "Client autorisé ou clé API du propriétaire"
+},
+"La identidad cambió; vuelve a buscar el equipo": {
+"en": "The identity changed; search for the machine again",
+"fr": "L’identité a changé ; recherchez à nouveau l’équipement"
+},
+"No se pudo dibujar el video en este navegador": {
+"en": "The video could not be drawn in this browser",
+"fr": "Impossible d’afficher la vidéo dans ce navigateur"
+},
+"No se pudo comprobar la cámara · reconectando": {
+"en": "The camera could not be checked · reconnecting",
+"fr": "Impossible de vérifier la caméra · reconnexion"
+},
+"No hay imagen reciente para seleccionar zonas": {
+"en": "There is no recent image to select zones",
+"fr": "Aucune image récente pour sélectionner des zones"
+},
+"El archivo supera la capacidad de esta vista:": {
+"en": "The file exceeds this view’s capacity:",
+"fr": "Le fichier dépasse la capacité de cette vue :"
+},
+"{a} Los colores guardados pueden haber cambiado.": {
+"en": "{a} The saved colors may have changed.",
+"fr": "{a} Les couleurs enregistrées ont pu changer."
+},
+"Estaciones traseras · disposición esquemática": {
+"en": "Rear stations · schematic layout",
+"fr": "Stations arrière · disposition schématique"
+},
+"Solicitar descarga anunciada por la impresora": {
+"en": "Request the download announced by the printer",
+"fr": "Demander le téléchargement annoncé par l’imprimante"
+},
+"La impresora no reporta el nombre del trabajo": {
+"en": "The printer does not report the job name",
+"fr": "L’imprimante ne signale pas le nom du travail"
+},
+"No se recibieron datos Creality reconocibles.": {
+"en": "No recognizable Creality data was received.",
+"fr": "Aucune donnée Creality reconnaissable reçue."
+},
+"Configura y habilita la cámara de este equipo": {
+"en": "Set up and enable this machine’s camera",
+"fr": "Configurez et activez la caméra de cet équipement"
+},
+"Este canal de ventilación no está disponible.": {
+"en": "This fan channel is not available.",
+"fr": "Ce canal de ventilation n’est pas disponible."
+},
+"El conector no devolvió un estado verificable": {
+"en": "The connector did not return a verifiable status",
+"fr": "Le connecteur n’a pas renvoyé d’état vérifiable"
+},
+"No hay lectura reciente; no se envió la orden": {
+"en": "No recent reading; the order was not sent",
+"fr": "Aucune lecture récente ; l’ordre n’a pas été envoyé"
+},
+"Selecciona activar o desactivar recepción LAN": {
+"en": "Select turn LAN reception on or off",
+"fr": "Choisissez d’activer ou désactiver la réception LAN"
+},
+"La conexión cambió. Abre de nuevo el control.": {
+"en": "The connection changed. Open the control again.",
+"fr": "La connexion a changé. Rouvrez le contrôle."
+},
+"La búsqueda caducó; vuelve a buscar el equipo": {
+"en": "The search expired; search for the machine again",
+"fr": "La recherche a expiré ; recherchez à nouveau l’équipement"
+},
+"Esperando contexto visual para pieza adherida": {
+"en": "Waiting for visual context for stuck part",
+"fr": "En attente du contexte visuel pour pièce collée"
+},
+"requiere calibración de cama, cámara y altura": {
+"en": "requires calibration of bed, camera and height",
+"fr": "nécessite la calibration du plateau, de la caméra et de la hauteur"
+},
+"Impresora agregada y acceso local comprobado.": {
+"en": "Printer added and local access verified.",
+"fr": "Imprimante ajoutée et accès local vérifié."
+},
+"recorrido continuo del G-code · capa simulada": {
+"en": "continuous G-code path · simulated layer",
+"fr": "trajet continu du G-code · couche simulée"
+},
+"La alerta cambió; vuelve a abrir su captura.": {
+"en": "The alert changed; open its capture again.",
+"fr": "L’alerte a changé ; rouvrez sa capture."
+},
+"Ventilación: sin canal compatible reportado.": {
+"en": "Cooling: no compatible channel reported.",
+"fr": "Ventilation : aucun canal compatible signalé."
+},
+"Comprobando propietario, identidad y estado…": {
+"en": "Checking owner, identity and status…",
+"fr": "Vérification du propriétaire, de l’identité et de l’état…"
+},
+"Modo de unidades/avance no admitido en línea": {
+"en": "Units/feed mode not supported on line",
+"fr": "Mode d’unités/avance non pris en charge à la ligne"
+},
+"· espera · recorrido interno sin coordenadas": {
+"en": "· waiting · internal path without coordinates",
+"fr": "· attente · parcours interne sans coordonnées"
+},
+"Protocolo de granja · requiere reinstalación": {
+"en": "Farm protocol · requires reinstallation",
+"fr": "Protocole de ferme · réinstallation requise"
+},
+"Protocolo de granja · configuración reparada": {
+"en": "Farm protocol · configuration repaired",
+"fr": "Protocole de ferme · configuration réparée"
+},
+"máquina en pausa o sin movimiento confirmado": {
+"en": "machine paused or without confirmed movement",
+"fr": "machine en pause ou sans mouvement confirmé"
+},
+"Introduce una dirección IPv4 de tu red local": {
+"en": "Enter an IPv4 address of your local network",
+"fr": "Saisissez une adresse IPv4 de votre réseau local"
+},
+"Solo se permiten direcciones de la red local": {
+"en": "Only local network addresses are allowed",
+"fr": "Seules les adresses du réseau local sont autorisées"
+},
+"Falta número de serie o código de acceso LAN": {
+"en": "Serial number or LAN access code missing",
+"fr": "Numéro de série ou code d’accès LAN manquant"
+},
+"No hay datos recientes: no se envió la orden": {
+"en": "No recent data: the order was not sent",
+"fr": "Aucune donnée récente : l’ordre n’a pas été envoyé"
+},
+"No hay datos recientes; no se envió la orden": {
+"en": "No recent data; the order was not sent",
+"fr": "Aucune donnée récente ; l’ordre n’a pas été envoyé"
+},
+"Conexión guardada. IA pendiente: configura {a}.": {
+"en": "Connection saved. AI pending: set up {a}.",
+"fr": "Connexion enregistrée. IA en attente : configurez {a}."
+},
+"El modelo y el tipo de conexión no coinciden": {
+"en": "The model and connection type do not match",
+"fr": "Le modèle et le type de connexion ne correspondent pas"
+},
+"No se identificó un servicio Creality nativo": {
+"en": "No native Creality service was identified",
+"fr": "Aucun service Creality natif identifié"
+},
+"Hay registros duplicados para esta identidad": {
+"en": "There are duplicate records for this identity",
+"fr": "Il existe des enregistrements en double pour cette identité"
+},
+"No hay una placa única verificable en el 3MF": {
+"en": "There is no single verifiable plate in the 3MF",
+"fr": "Aucun plateau unique vérifiable dans le 3MF"
+},
+"El control no está autorizado en este equipo": {
+"en": "The control is not authorized on this machine",
+"fr": "Le contrôle n’est pas autorisé sur cet équipement"
+},
+"Esperando G-code vinculado al trabajo actual": {
+"en": "Waiting for G-code linked to the current job",
+"fr": "En attente du G-code associé au travail actuel"
+},
+"Buscando la misma impresora en la red local…": {
+"en": "Looking for the same printer on the local network…",
+"fr": "Recherche de la même imprimante sur le réseau local…"
+},
+"Identidad ambigua; se conserva la dirección.": {
+"en": "Ambiguous identity; the address is kept.",
+"fr": "Identité ambiguë ; l’adresse est conservée."
+},
+"El número de capas no coincide con el G-code": {
+"en": "The number of layers does not match the G-code",
+"fr": "Le nombre de couches ne correspond pas au G-code"
+},
+"U1: esperando una captura nueva de la cámara": {
+"en": "U1: waiting for a new camera capture",
+"fr": "U1 : en attente d’une nouvelle capture de la caméra"
+},
+"No se encontraron trayectorias de extrusión": {
+"en": "No extrusion paths found",
+"fr": "Aucune trajectoire d’extrusion trouvée"
+},
+"No se pudo mostrar la imagen; reintentando…": {
+"en": "The image could not be shown; retrying…",
+"fr": "Impossible d’afficher l’image ; nouvelle tentative…"
+},
+"La cámara tardó en responder; reintentando…": {
+"en": "The camera took too long to respond; retrying…",
+"fr": "La caméra a tardé à répondre ; nouvelle tentative…"
+},
+"Los trabajos que registres aparecerán aquí.": {
+"en": "The jobs you register will appear here.",
+"fr": "Les travaux enregistrés apparaîtront ici."
+},
+"El conector no permite descargar el archivo": {
+"en": "The connector does not allow downloading the file",
+"fr": "Le connecteur ne permet pas de télécharger le fichier"
+},
+"Código QR para abrir tu taller en el iPhone": {
+"en": "QR code to open your workshop on the iPhone",
+"fr": "Code QR pour ouvrir votre atelier sur l’iPhone"
+},
+"El trabajo cambió; no se vinculó el archivo": {
+"en": "The job changed; the file was not linked",
+"fr": "Le travail a changé ; le fichier n’a pas été associé"
+},
+"El trabajo local cambió durante la descarga": {
+"en": "The local job changed during the download",
+"fr": "Le travail local a changé pendant le téléchargement"
+},
+"La conexión cambió durante la comprobación.": {
+"en": "The connection changed during the check.",
+"fr": "La connexion a changé pendant la vérification."
+},
+"El trabajo Bambu cambió durante la descarga": {
+"en": "The Bambu job changed during the download",
+"fr": "Le travail Bambu a changé pendant le téléchargement"
+},
+"El servicio no devolvió identidad PrusaLink": {
+"en": "The service did not return a PrusaLink identity",
+"fr": "Le service n’a pas renvoyé d’identité PrusaLink"
+},
+"La lectura del servicio no pudo verificarse": {
+"en": "The service reading could not be verified",
+"fr": "Impossible de vérifier la lecture du service"
+},
+"La recepción LAN continua requiere Windows.": {
+"en": "Continuous LAN reception requires Windows.",
+"fr": "La réception LAN continue nécessite Windows."
+},
+"Este ajuste requiere un solo cabezal físico": {
+"en": "This setting requires a single physical toolhead",
+"fr": "Ce réglage exige une seule tête physique"
+},
+"No hay impresión activa con datos recientes": {
+"en": "There is no active print with recent data",
+"fr": "Aucune impression active avec données récentes"
+},
+"El trabajo cambió; vuelve a abrir la prueba": {
+"en": "The job changed; open the test again",
+"fr": "Le travail a changé ; rouvrez l’essai"
+},
+"La esquina {a} no es válida: vuelve a marcarla": {
+"en": "Corner {a} is not valid: mark it again",
+"fr": "Le coin {a} n’est pas valide : marquez-le à nouveau"
+},
+"En Flash Studio, agrega una conexión LAN a": {
+"en": "In Flash Studio, add a LAN connection to",
+"fr": "Dans Flash Studio, ajoutez une connexion LAN vers"
+},
+"La impresora no reporta el proceso exacto.": {
+"en": "The printer does not report the exact process.",
+"fr": "L’imprimante ne signale pas le processus exact."
+},
+"Protocolo de granja · motor compartido C5P": {
+"en": "Farm protocol · shared C5P engine",
+"fr": "Protocole de ferme · moteur partagé C5P"
+},
+"El visor sigue fallando; requiere revisión": {
+"en": "The viewer keeps failing; it needs review",
+"fr": "La vue échoue encore ; vérification requise"
+},
+"Verificar de nuevo las copias actualizadas": {
+"en": "Verify the updated copies again",
+"fr": "Vérifier à nouveau les copies actualisées"
+},
+"Confirma la cancelación del trabajo activo": {
+"en": "Confirm the cancellation of the active job",
+"fr": "Confirmez l’annulation du travail actif"
+},
+"Falta confirmar que es la misma impresora.": {
+"en": "It must be confirmed that it is the same printer.",
+"fr": "Il reste à confirmer qu’il s’agit de la même imprimante."
+},
+"Se inició otro trabajo durante la descarga": {
+"en": "Another job started during the download",
+"fr": "Un autre travail a démarré pendant le téléchargement"
+},
+"El trabajo se reinició durante la descarga": {
+"en": "The job restarted during the download",
+"fr": "Le travail a redémarré pendant le téléchargement"
+},
+"Introduce un porcentaje entero de 0 a 100.": {
+"en": "Enter a whole percentage from 0 to 100.",
+"fr": "Saisissez un pourcentage entier de 0 à 100."
+},
+"Caducó la solicitud; no se envió la orden.": {
+"en": "The request expired; the order was not sent.",
+"fr": "La demande a expiré ; l’ordre n’a pas été envoyé."
+},
+"No se pudo revalidar la identidad Creality": {
+"en": "The Creality identity could not be revalidated",
+"fr": "Impossible de revalider l’identité Creality"
+},
+"La identidad difiere del equipo registrado": {
+"en": "The identity differs from the registered machine",
+"fr": "L’identité diffère de l’équipement enregistré"
+},
+"El servicio no identifica su API PrusaLink": {
+"en": "The service does not identify its PrusaLink API",
+"fr": "Le service n’identifie pas son API PrusaLink"
+},
+"El conector no devolvió una lectura válida": {
+"en": "The connector did not return a valid reading",
+"fr": "Le connecteur n’a pas renvoyé de lecture valide"
+},
+"Conexión restablecida automáticamente en {a}.": {
+"en": "Connection restored automatically at {a}.",
+"fr": "Connexion rétablie automatiquement à {a}."
+},
+"espera · recorrido interno sin coordenadas": {
+"en": "waiting · internal path without coordinates",
+"fr": "attente · parcours interne sans coordonnées"
+},
+"Cuenta vinculada. Impresoras acreditadas:": {
+"en": "Account linked. Accredited printers:",
+"fr": "Compte associé. Imprimantes accréditées :"
+},
+"La vista solo admite arcos en el plano XY": {
+"en": "The view only supports arcs in the XY plane",
+"fr": "La vue n’accepte que les arcs dans le plan XY"
+},
+"ARRANQUE / PURGA · posición XYZ reportada": {
+"en": "START / PURGE · XYZ position reported",
+"fr": "DÉMARRAGE / PURGE · position XYZ signalée"
+},
+"CAMBIO DE MATERIAL · un cabezal físico T0": {
+"en": "MATERIAL CHANGE · one physical toolhead T0",
+"fr": "CHANGEMENT DE MATÉRIAU · une tête physique T0"
+},
+"· estacionamiento / recogida esquemáticos": {
+"en": "· schematic parking / pick-up",
+"fr": "· stationnement / prise schématiques"
+},
+"FlashForge HTTP · IP + serie + código LAN": {
+"en": "FlashForge HTTP · IP + serial + LAN code",
+"fr": "FlashForge HTTP · IP + n° de série + code LAN"
+},
+"Revisa las preferencias y el aviso de uso": {
+"en": "Check the preferences and the usage notice",
+"fr": "Vérifiez les préférences et l’avis d’utilisation"
+},
+"Ya hay un trabajo activo en esa impresora": {
+"en": "There is already an active job on that printer",
+"fr": "Un travail est déjà actif sur cette imprimante"
+},
+"La ruta activa cambió durante la descarga": {
+"en": "The active path changed during the download",
+"fr": "Le chemin actif a changé pendant le téléchargement"
+},
+"El trabajo cambió durante la recuperación": {
+"en": "The job changed during recovery",
+"fr": "Le travail a changé pendant la récupération"
+},
+"Selecciona las cuatro esquinas de la cama": {
+"en": "Select the four corners of the bed",
+"fr": "Sélectionnez les quatre coins du plateau"
+},
+"El modelo cambió; abre de nuevo el perfil": {
+"en": "The model changed; open the profile again",
+"fr": "Le modèle a changé ; rouvrez le profil"
+},
+"Lectura vencida: sincronía sin confirmar": {
+"en": "Reading expired: sync not confirmed",
+"fr": "Lecture expirée : synchronisation non confirmée"
+},
+"Centros de arco absolutos no compatibles": {
+"en": "Absolute arc centers not supported",
+"fr": "Centres d’arc absolus non pris en charge"
+},
+"REPRODUCCIÓN LOCAL ×30 · sin sincronizar": {
+"en": "LOCAL PLAYBACK ×30 · not synchronized",
+"fr": "LECTURE LOCALE ×30 · non synchronisée"
+},
+"Captura de cámara que activó esta alerta": {
+"en": "Camera capture that triggered this alert",
+"fr": "Capture de la caméra ayant déclenché cette alerte"
+},
+"Archivo vinculado y contenido verificado": {
+"en": "File linked and content verified",
+"fr": "Fichier associé et contenu vérifié"
+},
+"Leyendo metadatos del archivo vinculado…": {
+"en": "Reading metadata of the linked file…",
+"fr": "Lecture des métadonnées du fichier associé…"
+},
+"Falló la lectura del adaptador de datos.": {
+"en": "Reading from the data adapter failed.",
+"fr": "Échec de lecture de l’adaptateur de données."
+},
+"La conexión cambió; no se envió la orden": {
+"en": "The connection changed; the order was not sent",
+"fr": "La connexion a changé ; l’ordre n’a pas été envoyé"
+},
+"El video WebRTC solo admite la red local": {
+"en": "WebRTC video only allows the local network",
+"fr": "La vidéo WebRTC n’accepte que le réseau local"
+},
+"Este control requiere un trabajo activo.": {
+"en": "This control requires an active job.",
+"fr": "Ce contrôle nécessite un travail actif."
+},
+"No se pudo preparar el contexto de capas": {
+"en": "The layer context could not be prepared",
+"fr": "Impossible de préparer le contexte des couches"
+},
+"Esquinas no válidas o fuera de la imagen": {
+"en": "Invalid corners or outside the image",
+"fr": "Coins non valides ou hors de l’image"
+},
+"No se pudo leer la imagen de calibración": {
+"en": "The calibration image could not be read",
+"fr": "Impossible de lire l’image de calibration"
+},
+"Control desactivado para esta impresora.": {
+"en": "Control disabled for this printer.",
+"fr": "Contrôle désactivé pour cette imprimante."
+},
+"Serie y código de acceso del propietario": {
+"en": "Owner’s serial and access code",
+"fr": "N° de série et code d’accès du propriétaire"
+},
+"Serie y código LAN; permiso del firmware": {
+"en": "Serial and LAN code; firmware permission",
+"fr": "N° de série et code LAN ; autorisation du firmware"
+},
+"Identidad SDCP; permisos del dispositivo": {
+"en": "SDCP identity; device permissions",
+"fr": "Identité SDCP ; autorisations de l’appareil"
+},
+"Conexión verificada y equipo registrado.{a}": {
+"en": "Connection verified and machine registered.{a}",
+"fr": "Connexion vérifiée et équipement enregistré.{a}"
+},
+"Selecciona una imagen JPEG de hasta 4 MB": {
+"en": "Select a JPEG image of up to 4 MB",
+"fr": "Sélectionnez une image JPEG de 4 Mo maximum"
+},
+"Material nuevo corroborado con el G-code": {
+"en": "New material corroborated with the G-code",
+"fr": "Nouveau matériau corroboré avec le G-code"
+},
+"Excluir zona / elemento de esta captura": {
+"en": "Exclude zone / element from this capture",
+"fr": "Exclure une zone / un élément de cette capture"
+},
+"Exclusiones guardadas para esta máquina": {
+"en": "Exclusions saved for this machine",
+"fr": "Exclusions enregistrées pour cette machine"
+},
+"Receptor abierto; esperando tráfico LAN": {
+"en": "Receiver open; waiting for LAN traffic",
+"fr": "Récepteur ouvert ; en attente de trafic LAN"
+},
+"¿Cancelar definitivamente el trabajo de": {
+"en": "Permanently cancel the job of",
+"fr": "Annuler définitivement le travail de"
+},
+"Sin archivo vinculado al trabajo activo": {
+"en": "No file linked to the active job",
+"fr": "Aucun fichier associé au travail actif"
+},
+"El trabajo cambió: no se envió la orden": {
+"en": "The job changed: the order was not sent",
+"fr": "Le travail a changé : l’ordre n’a pas été envoyé"
+},
+"El trabajo cambió; no se envió la orden": {
+"en": "The job changed; the order was not sent",
+"fr": "Le travail a changé ; l’ordre n’a pas été envoyé"
+},
+"No hay un trabajo imprimiendo o pausado": {
+"en": "There is no job printing or paused",
+"fr": "Aucun travail en cours ou en pause"
+},
+"Esperando una imagen nueva de la cámara": {
+"en": "Waiting for a new camera image",
+"fr": "En attente d’une nouvelle image de la caméra"
+},
+"No hay candidatos de video de red local": {
+"en": "There are no local network video candidates",
+"fr": "Aucun candidat vidéo du réseau local"
+},
+"El conector devolvió telemetría vencida": {
+"en": "The connector returned expired telemetry",
+"fr": "Le connecteur a renvoyé une télémétrie expirée"
+},
+"HTTP Digest o clave API del propietario": {
+"en": "HTTP Digest or owner’s API key",
+"fr": "HTTP Digest ou clé API du propriétaire"
+},
+"Esperando cámara y telemetría recientes": {
+"en": "Waiting for recent camera and telemetry",
+"fr": "En attente de caméra et télémétrie récentes"
+},
+"estacionamiento / recogida esquemáticos": {
+"en": "schematic parking / pick-up",
+"fr": "stationnement / prise schématiques"
+},
+"Perfil genérico · sin máquina definida": {
+"en": "Generic profile · no machine defined",
+"fr": "Profil générique · machine non définie"
+},
+"Velocidad reportada por la impresora: {a}{b}": {
+"en": "Speed reported by the printer: {a}{b}",
+"fr": "Vitesse signalée par l’imprimante : {a}{b}"
+},
+"· recorrido estimado dentro de la capa": {
+"en": "· estimated path within the layer",
+"fr": "· trajet estimé dans la couche"
+},
+"Recorrido por comandos · capa simulada": {
+"en": "Path by commands · simulated layer",
+"fr": "Trajet par commandes · couche simulée"
+},
+"Carga primero el G-code en Abrir vista": {
+"en": "Load the G-code in Open view first",
+"fr": "Chargez d’abord le G-code dans Ouvrir la vue"
+},
+"? No se podrá reanudar esta impresión.": {
+"en": "? This print cannot be resumed.",
+"fr": "? Cette impression ne pourra pas être reprise."
+},
+"No se pudo enviar el G-code al monitor": {
+"en": "The G-code could not be sent to the monitor",
+"fr": "Impossible d’envoyer le G-code au moniteur"
+},
+"Última asignación registrada del visor": {
+"en": "Last recorded assignment of the viewer",
+"fr": "Dernière affectation enregistrée de la vue"
+},
+"Cancelación disponible para FlashForge": {
+"en": "Cancellation available for FlashForge",
+"fr": "Annulation disponible pour FlashForge"
+},
+"Falta el acceso LAN de esta impresora.": {
+"en": "This printer’s LAN access is missing.",
+"fr": "L’accès LAN de cette imprimante est manquant."
+},
+"El conector no confirmó esta capacidad": {
+"en": "The connector did not confirm this capability",
+"fr": "Le connecteur n’a pas confirmé cette capacité"
+},
+"Se requiere una IP privada IPv4 válida": {
+"en": "A valid private IPv4 is required",
+"fr": "Une IPv4 privée valide est requise"
+},
+"La copia recibida perdió su integridad": {
+"en": "The received copy lost its integrity",
+"fr": "La copie reçue a perdu son intégrité"
+},
+"El servidor no confirmó la cancelación": {
+"en": "The server did not confirm the cancellation",
+"fr": "Le serveur n’a pas confirmé l’annulation"
+},
+"esperando el G-code del trabajo actual": {
+"en": "waiting for the current job’s G-code",
+"fr": "en attente du G-code du travail actuel"
+},
+"esperando el comienzo de la deposición": {
+"en": "waiting for deposition to start",
+"fr": "en attente du début de la dépose"
+},
+"U1: imágenes JPEG periódicas recibidas": {
+"en": "U1: periodic JPEG images received",
+"fr": "U1 : images JPEG périodiques reçues"
+},
+"Imagen JPEG no válida o mayor que 4 MB": {
+"en": "JPEG image invalid or larger than 4 MB",
+"fr": "Image JPEG non valide ou supérieure à 4 Mo"
+},
+"La zona debe estar dentro de la imagen": {
+"en": "The zone must be inside the image",
+"fr": "La zone doit être dans l’image"
+},
+"Elige permanente o solo esta impresión": {
+"en": "Choose permanent or this print only",
+"fr": "Choisissez permanente ou cette impression uniquement"
+},
+"Servicios de búsqueda no disponibles: {a}": {
+"en": "Search services not available: {a}",
+"fr": "Services de recherche indisponibles : {a}"
+},
+"cabezales reconocidos automáticamente": {
+"en": "toolheads recognized automatically",
+"fr": "têtes reconnues automatiquement"
+},
+"Consultando autorización del monitor…": {
+"en": "Checking the monitor’s authorization…",
+"fr": "Consultation de l’autorisation du moniteur…"
+},
+"Selecciona y copia el enlace mostrado": {
+"en": "Select and copy the link shown",
+"fr": "Sélectionnez et copiez le lien affiché"
+},
+"Pausa solicitada; revisa la impresora": {
+"en": "Pause requested; check the printer",
+"fr": "Pause demandée ; vérifiez l’imprimante"
+},
+"Servicios de búsqueda no disponibles:": {
+"en": "Search services not available:",
+"fr": "Services de recherche indisponibles :"
+},
+"Procesamiento confirmado por el visor": {
+"en": "Processing confirmed by the viewer",
+"fr": "Traitement confirmé par la vue"
+},
+"La impresora no aceptó la cancelación": {
+"en": "The printer did not accept the cancellation",
+"fr": "L’imprimante n’a pas accepté l’annulation"
+},
+"El peso total debe ser mayor que cero": {
+"en": "Total weight must be greater than zero",
+"fr": "Le poids total doit être supérieur à zéro"
+},
+"Número de cabezales físicos no válido": {
+"en": "Invalid number of physical toolheads",
+"fr": "Nombre de têtes physiques non valide"
+},
+"Faltan los pesos de pieza y residuos.": {
+"en": "Part and waste weights are missing.",
+"fr": "Les poids de pièce et déchets manquent."
+},
+"Selecciona un tipo de conexión válido": {
+"en": "Select a valid connection type",
+"fr": "Sélectionnez un type de connexion valide"
+},
+"El modelo y el protocolo no coinciden": {
+"en": "The model and protocol do not match",
+"fr": "Le modèle et le protocole ne correspondent pas"
+},
+"Configura primero el detector externo": {
+"en": "Set up the external detector first",
+"fr": "Configurez d’abord le détecteur externe"
+},
+"Demostración local · sin sincronizar": {
+"en": "Local demo · not synchronized",
+"fr": "Démonstration locale · non synchronisée"
+},
+"El ventilador ya no está disponible.": {
+"en": "The fan is no longer available.",
+"fr": "Le ventilateur n’est plus disponible."
+},
+"Archivo demasiado grande para animar": {
+"en": "File too large to animate",
+"fr": "Fichier trop volumineux pour l’animation"
+},
+"selección reportada por la impresora": {
+"en": "selection reported by the printer",
+"fr": "sélection signalée par l’imprimante"
+},
+"El envío del G-code fue interrumpido": {
+"en": "The G-code transfer was interrupted",
+"fr": "L’envoi du G-code a été interrompu"
+},
+"El progreso debe estar entre 0 y 100": {
+"en": "Progress must be between 0 and 100",
+"fr": "La progression doit être entre 0 et 100"
+},
+"Identificador de impresora no válido": {
+"en": "Invalid printer identifier",
+"fr": "Identifiant d’imprimante non valide"
+},
+"El puerto debe estar entre 1 y 65535": {
+"en": "The port must be between 1 and 65535",
+"fr": "Le port doit être entre 1 et 65535"
+},
+"Demasiadas vistas de cámara abiertas": {
+"en": "Too many camera views open",
+"fr": "Trop de vues de caméra ouvertes"
+},
+"Tamaño de archivo recibido no válido": {
+"en": "Invalid size of received file",
+"fr": "Taille du fichier reçu non valide"
+},
+"Esperando una lectura nativa fechada": {
+"en": "Waiting for a dated native reading",
+"fr": "En attente d’une lecture native datée"
+},
+"Proceso reportado por la impresora: {a}": {
+"en": "Process reported by the printer: {a}",
+"fr": "Processus signalé par l’imprimante : {a}"
+},
+"Servicio Creality OS de la impresora": {
+"en": "The printer’s Creality OS service",
+"fr": "Service Creality OS de l’imprimante"
+},
+"esperando cámara y lectura recientes": {
+"en": "waiting for recent camera and reading",
+"fr": "en attente de caméra et lecture récentes"
+},
+"recorrido estimado dentro de la capa": {
+"en": "estimated path within the layer",
+"fr": "trajet estimé dans la couche"
+},
+"Cámara sin conexión · reconectando…": {
+"en": "Camera disconnected · reconnecting…",
+"fr": "Caméra déconnectée · reconnexion…"
+},
+"Trabajo activo · fase sin confirmar": {
+"en": "Active job · phase not confirmed",
+"fr": "Travail actif · phase non confirmée"
+},
+"Vista previa · sin avance reportado": {
+"en": "Preview · no progress reported",
+"fr": "Aperçu · aucune progression signalée"
+},
+"Sin impresión activa · vista limpia": {
+"en": "No active print · clean view",
+"fr": "Aucune impression active · vue vide"
+},
+"Atender alerta · mantener impresión": {
+"en": "Attend alert · keep printing",
+"fr": "Traiter l’alerte · poursuivre l’impression"
+},
+"Sonido de Windows activado · probar": {
+"en": "Windows sound on · test",
+"fr": "Son Windows activé · tester"
+},
+"No supera el umbral en esta imagen.": {
+"en": "Does not exceed the threshold in this image.",
+"fr": "Ne dépasse pas le seuil sur cette image."
+},
+"Slots reportados durante el trabajo": {
+"en": "Slots reported during the job",
+"fr": "Emplacements signalés pendant le travail"
+},
+"La impresora no aceptó la solicitud": {
+"en": "The printer did not accept the request",
+"fr": "L’imprimante n’a pas accepté la demande"
+},
+"La búsqueda caducó; vuelve a buscar": {
+"en": "The search expired; search again",
+"fr": "La recherche a expiré ; recommencez"
+},
+"Orden no permitida para el conector": {
+"en": "Order not allowed for the connector",
+"fr": "Ordre non autorisé pour le connecteur"
+},
+"El servicio no devolvió JSON válido": {
+"en": "The service did not return valid JSON",
+"fr": "Le service n’a pas renvoyé de JSON valide"
+},
+"Verificando en una segunda imagen: {a}": {
+"en": "Verifying in a second image: {a}",
+"fr": "Vérification sur une seconde image : {a}"
+},
+"Porcentaje de ventilador no válido.": {
+"en": "Invalid fan percentage.",
+"fr": "Pourcentage de ventilateur non valide."
+},
+"sin cámara; el G-code sigue activo.": {
+"en": "no camera; G-code stays active.",
+"fr": "sans caméra ; le G-code reste actif."
+},
+"El lector no entregó video visible": {
+"en": "The reader delivered no visible video",
+"fr": "Le lecteur n’a fourni aucune vidéo visible"
+},
+"Compatibilidad y datos confirmados": {
+"en": "Compatibility and confirmed data",
+"fr": "Compatibilité et données confirmées"
+},
+"leer la configuración del receptor": {
+"en": "read the receiver configuration",
+"fr": "lire la configuration du récepteur"
+},
+"habilitar la recepción de paquetes": {
+"en": "enable packet reception",
+"fr": "activer la réception de paquets"
+},
+"{a} Operación: {b}. Código de Windows: {c}.": {
+"en": "{a} Operation: {b}. Windows code: {c}.",
+"fr": "{a} Opération : {b}. Code Windows : {c}."
+},
+"sin cámara; el G-code sigue activo": {
+"en": "no camera; the G-code stays active",
+"fr": "sans caméra ; le G-code reste actif"
+},
+"Configura la IP para ver la cámara": {
+"en": "Set the IP to view the camera",
+"fr": "Configurez l’IP pour voir la caméra"
+},
+"Sonido pendiente: toca la pantalla": {
+"en": "Sound pending: touch the screen",
+"fr": "Son en attente : touchez l’écran"
+},
+"Recuperar por las vías verificadas": {
+"en": "Recover through the verified routes",
+"fr": "Récupérer par les sources vérifiées"
+},
+"Corroborada con lecturas recientes": {
+"en": "Corroborated by recent readings",
+"fr": "Corroborée par des lectures récentes"
+},
+"Esperando imagen de video reciente": {
+"en": "Waiting for a recent video image",
+"fr": "En attente d’une image vidéo récente"
+},
+"Solicitud de ventilación no válida": {
+"en": "Invalid fan request",
+"fr": "Demande de ventilation non valide"
+},
+"Solicitud de temperatura no válida": {
+"en": "Invalid temperature request",
+"fr": "Demande de température non valide"
+},
+"{a} · estado recibido de la impresora": {
+"en": "{a} · status received from the printer",
+"fr": "{a} · état reçu de l’imprimante"
+},
+"Revisa las credenciales del equipo": {
+"en": "Check the machine’s credentials",
+"fr": "Vérifiez les identifiants de l’équipement"
+},
+"No se recibió una lectura reciente": {
+"en": "No recent reading was received",
+"fr": "Aucune lecture récente reçue"
+},
+"Objetivo de temperatura no válido.": {
+"en": "Invalid temperature target.",
+"fr": "Cible de température non valide."
+},
+"Selecciona el estado de la cámara.": {
+"en": "Select the camera status.",
+"fr": "Sélectionnez l’état de la caméra."
+},
+"Selecciona una conexión Moonraker.": {
+"en": "Select a Moonraker connection.",
+"fr": "Sélectionnez une connexion Moonraker."
+},
+"Moonraker · autorización requerida": {
+"en": "Moonraker · authorization required",
+"fr": "Moonraker · autorisation requise"
+},
+"Última confianza: {a} % · umbral: {b} %": {
+"en": "Last confidence: {a} % · threshold: {b} %",
+"fr": "Dernière confiance : {a} % · seuil : {b} %"
+},
+"Sin lectura de velocidad reciente": {
+"en": "No recent speed reading",
+"fr": "Aucune lecture de vitesse récente"
+},
+"Impresora conectada · último dato": {
+"en": "Printer connected · last data",
+"fr": "Imprimante connectée · dernière donnée"
+},
+"Sin lectura actual de materiales.": {
+"en": "No current material reading.",
+"fr": "Aucune lecture actuelle des matériaux."
+},
+"La imagen de cámara está atrasada": {
+"en": "The camera image is delayed",
+"fr": "L’image de la caméra est en retard"
+},
+"Esperando cámara y detector local": {
+"en": "Waiting for camera and local detector",
+"fr": "En attente de la caméra et du détecteur local"
+},
+"esperando vinculación del archivo": {
+"en": "waiting for the file to be linked",
+"fr": "en attente d’association du fichier"
+},
+"Ventilador de cámara · cavity_fan": {
+"en": "Chamber fan · cavity_fan",
+"fr": "Ventilateur de chambre · cavity_fan"
+},
+"Recuperación del trabajo actual: {a}": {
+"en": "Current job recovery: {a}",
+"fr": "Récupération du travail actuel : {a}"
+},
+"Revisa nombre, impresora y estado": {
+"en": "Check name, printer and status",
+"fr": "Vérifiez le nom, l’imprimante et l’état"
+},
+"Carga el G-code de esta impresora": {
+"en": "Load this printer’s G-code",
+"fr": "Chargez le G-code de cette imprimante"
+},
+"Configura primero la dirección IP": {
+"en": "Set the IP address first",
+"fr": "Configurez d’abord l’adresse IP"
+},
+"Esperando capa actual verificable": {
+"en": "Waiting for a verifiable current layer",
+"fr": "En attente d’une couche actuelle vérifiable"
+},
+"No hay imagen nueva para analizar": {
+"en": "There is no new image to analyze",
+"fr": "Aucune nouvelle image à analyser"
+},
+"Capa terminada {a} · Z previsto {b} mm{c}": {
+"en": "Layer {a} finished · expected Z {b} mm{c}",
+"fr": "Couche {a} terminée · Z prévu {b} mm{c}"
+},
+"Cuenta propietaria de FlashForge": {
+"en": "FlashForge owner account",
+"fr": "Compte propriétaire FlashForge"
+},
+"Compatibilidad de mis impresoras": {
+"en": "Compatibility of my printers",
+"fr": "Compatibilité de mes imprimantes"
+},
+"Segmento sin movimiento temporal": {
+"en": "Segment without timed movement",
+"fr": "Segment sans mouvement temporel"
+},
+"esperando vinculación al trabajo": {
+"en": "waiting to be linked to the job",
+"fr": "en attente d’association au travail"
+},
+"Arco con centro o radio inválido": {
+"en": "Arc with invalid center or radius",
+"fr": "Arc avec centre ou rayon non valide"
+},
+"Registro manual · sin telemetría": {
+"en": "Manual record · no telemetry",
+"fr": "Enregistrement manuel · sans télémétrie"
+},
+"Imagen de otro equipo descartada": {
+"en": "Image from another machine discarded",
+"fr": "Image d’un autre équipement ignorée"
+},
+"Espera a que se cargue el taller": {
+"en": "Wait for the workshop to load",
+"fr": "Attendez le chargement de l’atelier"
+},
+"Analizando con el detector real…": {
+"en": "Analyzing with the real detector…",
+"fr": "Analyse avec le détecteur réel…"
+},
+"Supera el umbral en esta imagen.": {
+"en": "Exceeds the threshold in this image.",
+"fr": "Dépasse le seuil sur cette image."
+},
+"Ventilación · canales reportados": {
+"en": "Cooling · reported channels",
+"fr": "Ventilation · canaux signalés"
+},
+"Detectado por modelo o impresora": {
+"en": "Detected by model or printer",
+"fr": "Détecté selon le modèle ou l’imprimante"
+},
+"Usa G-code de texto de hasta {a} MB": {
+"en": "Use text G-code of up to {a} MB",
+"fr": "Utilisez un G-code texte de {a} Mo maximum"
+},
+"La impresora no está imprimiendo": {
+"en": "The printer is not printing",
+"fr": "L’imprimante n’imprime pas"
+},
+"La captura ya no está disponible": {
+"en": "The capture is no longer available",
+"fr": "La capture n’est plus disponible"
+},
+"Tamaño de solicitud no permitido": {
+"en": "Request size not allowed",
+"fr": "Taille de requête non autorisée"
+},
+"Selecciona un trabajo finalizado": {
+"en": "Select a finished job",
+"fr": "Sélectionnez un travail terminé"
+},
+"Método de autorización no válido": {
+"en": "Invalid authorization method",
+"fr": "Méthode d’autorisation non valide"
+},
+"telemetría de impresora caducada": {
+"en": "printer telemetry expired",
+"fr": "télémétrie de l’imprimante expirée"
+},
+"Archivo vacío o demasiado grande": {
+"en": "File empty or too large",
+"fr": "Fichier vide ou trop volumineux"
+},
+"Comparación de capas desactivada": {
+"en": "Layer comparison off",
+"fr": "Comparaison des couches désactivée"
+},
+"esperando una capa nativa válida": {
+"en": "waiting for a valid native layer",
+"fr": "en attente d’une couche native valide"
+},
+"Revisa la exclusión de cabezales": {
+"en": "Check the toolhead exclusion",
+"fr": "Vérifiez l’exclusion des têtes"
+},
+"Esperando imágenes de la cámara": {
+"en": "Waiting for camera images",
+"fr": "En attente des images de la caméra"
+},
+"¿Cómo se aplica esta selección?": {
+"en": "How does this selection apply?",
+"fr": "Comment s’applique cette sélection ?"
+},
+"Exclusiones para esta impresión": {
+"en": "Exclusions for this print",
+"fr": "Exclusions pour cette impression"
+},
+"Introduce un entero de 0 a 100.": {
+"en": "Enter a whole number from 0 to 100.",
+"fr": "Saisissez un nombre entier de 0 à 100."
+},
+"Consultando la evidencia local…": {
+"en": "Checking local evidence…",
+"fr": "Consultation des preuves locales…"
+},
+"Sincronía sin confirmar con XYZ": {
+"en": "Sync not confirmed with XYZ",
+"fr": "Synchronisation non confirmée avec XYZ"
+},
+"Esperando datos de la impresora": {
+"en": "Waiting for printer data",
+"fr": "En attente des données de l’imprimante"
+},
+"Proceso / mensaje de la máquina": {
+"en": "Machine process / message",
+"fr": "Processus / message de la machine"
+},
+"Purga · trayectoria del archivo": {
+"en": "Purge · file path",
+"fr": "Purge · trajectoire du fichier"
+},
+"No se pudo actualizar el taller": {
+"en": "The workshop could not be updated",
+"fr": "Impossible d’actualiser l’atelier"
+},
+"Buscando la dirección de tu PC…": {
+"en": "Looking for your PC’s address…",
+"fr": "Recherche de l’adresse de votre PC…"
+},
+"Actualizar copias del laminador": {
+"en": "Update slicer copies",
+"fr": "Actualiser les copies du trancheur"
+},
+"U1 · último avance conservado ·": {
+"en": "U1 · last progress kept ·",
+"fr": "U1 · dernière progression conservée ·"
+},
+"Consultar documentación oficial": {
+"en": "View official documentation",
+"fr": "Consulter la documentation officielle"
+},
+"Seleccionar impresoras visibles": {
+"en": "Select visible printers",
+"fr": "Sélectionner les imprimantes visibles"
+},
+"Solo si el servidor la requiere": {
+"en": "Only if the server requires it",
+"fr": "Seulement si le serveur l’exige"
+},
+"No se reconoció G-code de texto": {
+"en": "Text G-code was not recognized",
+"fr": "G-code texte non reconnu"
+},
+"El estado no permite esta orden": {
+"en": "The status does not allow this order",
+"fr": "L’état ne permet pas cet ordre"
+},
+"Imagen de calibración no válida": {
+"en": "Invalid calibration image",
+"fr": "Image de calibration non valide"
+},
+"Revisión geométrica desactivada": {
+"en": "Geometric review off",
+"fr": "Vérification géométrique désactivée"
+},
+"El diagnóstico ya está en curso": {
+"en": "The diagnosis is already in progress",
+"fr": "Le diagnostic est déjà en cours"
+},
+"COMPARACIÓN DE CAPAS INACTIVA: {a}": {
+"en": "LAYER COMPARISON INACTIVE: {a}",
+"fr": "COMPARAISON DES COUCHES INACTIVE : {a}"
+},
+"COMPARACIÓN DE CAPAS INACTIVA:": {
+"en": "LAYER COMPARISON INACTIVE:",
+"fr": "COMPARAISON DES COUCHES INACTIVE :"
+},
+"Consumo por cabezal · estimado": {
+"en": "Usage per toolhead · estimated",
+"fr": "Consommation par tête · estimée"
+},
+"Mensaje recibido de la máquina": {
+"en": "Message received from the machine",
+"fr": "Message reçu de la machine"
+},
+"Cargando captura de la alerta…": {
+"en": "Loading alert capture…",
+"fr": "Chargement de la capture de l’alerte…"
+},
+"· cabezal físico sin confirmar": {
+"en": "· physical toolhead not confirmed",
+"fr": "· tête physique non confirmée"
+},
+"Desvincular cuenta del monitor": {
+"en": "Unlink account from the monitor",
+"fr": "Dissocier le compte du moniteur"
+},
+"Recepción LAN requiere Windows": {
+"en": "LAN reception requires Windows",
+"fr": "La réception LAN nécessite Windows"
+},
+"Archivo del visor sin vincular": {
+"en": "Viewer file not linked",
+"fr": "Fichier affiché non associé"
+},
+"Motor de tiempos no disponible": {
+"en": "Timing engine not available",
+"fr": "Moteur de temps indisponible"
+},
+"Enlace completo para el iPhone": {
+"en": "Full link for the iPhone",
+"fr": "Lien complet pour l’iPhone"
+},
+"· verificando contador de capa": {
+"en": "· checking layer counter",
+"fr": "· vérification du compteur de couches"
+},
+"No se pudo recuperar el G-code": {
+"en": "The G-code could not be recovered",
+"fr": "Impossible de récupérer le G-code"
+},
+"Imagen que activó la alerta · {a}": {
+"en": "Image that triggered the alert · {a}",
+"fr": "Image ayant déclenché l’alerte · {a}"
+},
+"Captura del incidente anterior": {
+"en": "Capture of the previous incident",
+"fr": "Capture de l’incident précédent"
+},
+"Conecta esta PC a tu red local": {
+"en": "Connect this PC to your local network",
+"fr": "Connectez ce PC à votre réseau local"
+},
+"Cuerpos de cabezal reconocidos": {
+"en": "Toolhead bodies recognized",
+"fr": "Corps de têtes reconnus"
+},
+"El aviso ya no está disponible": {
+"en": "The notice is no longer available",
+"fr": "L’avis n’est plus disponible"
+},
+"El archivo Bambu supera 512 MB": {
+"en": "The Bambu file exceeds 512 MB",
+"fr": "Le fichier Bambu dépasse 512 Mo"
+},
+"Estado PrusaLink no reconocido": {
+"en": "PrusaLink status not recognized",
+"fr": "État PrusaLink non reconnu"
+},
+"Archivo recibido no compatible": {
+"en": "Received file not compatible",
+"fr": "Fichier reçu non compatible"
+},
+"Dimensiones de cama no válidas": {
+"en": "Invalid bed dimensions",
+"fr": "Dimensions du plateau non valides"
+},
+"{a}\nCopia instalada sin verificar": {
+"en": "{a}\nInstalled copy not verified",
+"fr": "{a}\nCopie installée non vérifiée"
+},
+"Esperando el flujo de cámara…": {
+"en": "Waiting for the camera stream…",
+"fr": "En attente du flux de la caméra…"
+},
+"Estado recibido de la máquina": {
+"en": "Status received from the machine",
+"fr": "État reçu de la machine"
+},
+"No se pudo consultar la tabla": {
+"en": "The table could not be loaded",
+"fr": "Impossible de consulter le tableau"
+},
+"Sincronía estimada por G-code": {
+"en": "Sync estimated from G-code",
+"fr": "Synchronisation estimée par le G-code"
+},
+"Recuperando sincronía con XYZ": {
+"en": "Recovering sync with XYZ",
+"fr": "Récupération de la synchronisation avec XYZ"
+},
+"respuesta LAN de la impresora": {
+"en": "LAN response from the printer",
+"fr": "réponse LAN de l’imprimante"
+},
+"Impresora sin datos recientes": {
+"en": "Printer without recent data",
+"fr": "Imprimante sans données récentes"
+},
+"Capa validada para simulación": {
+"en": "Layer validated for simulation",
+"fr": "Couche validée pour la simulation"
+},
+"Buscando archivo del trabajo…": {
+"en": "Looking for the job’s file…",
+"fr": "Recherche du fichier du travail…"
+},
+"Carga el G-code de esta pieza": {
+"en": "Load this part’s G-code",
+"fr": "Chargez le G-code de cette pièce"
+},
+"Imagen que activó la alerta ·": {
+"en": "Image that triggered the alert ·",
+"fr": "Image ayant déclenché l’alerte ·"
+},
+"Copia instalada sin verificar": {
+"en": "Installed copy not verified",
+"fr": "Copie installée non vérifiée"
+},
+"FlashForge no devolvió estado": {
+"en": "FlashForge did not return a status",
+"fr": "FlashForge n’a pas renvoyé d’état"
+},
+"Conexión comprobada · puerto {a}{b}": {
+"en": "Connection checked · port {a}{b}",
+"fr": "Connexion vérifiée · port {a}{b}"
+},
+"imagen y telemetría caducadas": {
+"en": "image and telemetry expired",
+"fr": "image et télémétrie expirées"
+},
+"Referencia vertical no válida": {
+"en": "Invalid vertical reference",
+"fr": "Référence verticale non valide"
+},
+"Respuesta de IA no reconocida": {
+"en": "AI response not recognized",
+"fr": "Réponse de l’IA non reconnue"
+},
+"Detección de IA no reconocida": {
+"en": "AI detection not recognized",
+"fr": "Détection de l’IA non reconnue"
+},
+"Permanente para esta máquina": {
+"en": "Permanently for this machine",
+"fr": "Permanente pour cette machine"
+},
+"No se pudo mostrar la cámara": {
+"en": "The camera could not be shown",
+"fr": "Impossible d’afficher la caméra"
+},
+"Carpeta con FlashNetwork.dll": {
+"en": "Folder with FlashNetwork.dll",
+"fr": "Dossier contenant FlashNetwork.dll"
+},
+"Esperando permiso de Windows": {
+"en": "Waiting for Windows permission",
+"fr": "En attente de l’autorisation de Windows"
+},
+"Permiso de Windows pendiente": {
+"en": "Windows permission pending",
+"fr": "Autorisation de Windows en attente"
+},
+"Cambio de material reportado": {
+"en": "Material change reported",
+"fr": "Changement de matériau signalé"
+},
+"Cabezal físico por confirmar": {
+"en": "Physical toolhead to be confirmed",
+"fr": "Tête physique à confirmer"
+},
+"No se pudo obtener el enlace": {
+"en": "The link could not be obtained",
+"fr": "Impossible d’obtenir le lien"
+},
+"· asignación física estimada": {
+"en": "· estimated physical assignment",
+"fr": "· affectation physique estimée"
+},
+"Sin calentamiento solicitado": {
+"en": "No heating requested",
+"fr": "Aucune chauffe demandée"
+},
+"Impresión pausada por prueba": {
+"en": "Print paused by test",
+"fr": "Impression mise en pause par l’essai"
+},
+"No se pudo guardar el G-code": {
+"en": "The G-code could not be saved",
+"fr": "Impossible d’enregistrer le G-code"
+},
+"Trabajo o conexión cambiaron": {
+"en": "Job or connection changed",
+"fr": "Travail ou connexion modifiés"
+},
+"Zona detectada por el modelo": {
+"en": "Zone detected by the model",
+"fr": "Zone détectée par le modèle"
+},
+"Revisa los valores numéricos": {
+"en": "Check the numeric values",
+"fr": "Vérifiez les valeurs numériques"
+},
+"La impresora no está pausada": {
+"en": "The printer is not paused",
+"fr": "L’imprimante n’est pas en pause"
+},
+"Esperando archivo automático": {
+"en": "Waiting for automatic file",
+"fr": "En attente du fichier automatique"
+},
+"La búsqueda ya está en curso": {
+"en": "The search is already in progress",
+"fr": "La recherche est déjà en cours"
+},
+"Puntos verticales no válidos": {
+"en": "Invalid vertical points",
+"fr": "Points verticaux non valides"
+},
+"Color de filamento no válido": {
+"en": "Invalid filament color",
+"fr": "Couleur de filament non valide"
+},
+"cabezal físico sin confirmar": {
+"en": "physical toolhead not confirmed",
+"fr": "tête physique non confirmée"
+},
+"verificando contador de capa": {
+"en": "checking layer counter",
+"fr": "vérification du compteur de couches"
+},
+"Agrega tu primera impresora": {
+"en": "Add your first printer",
+"fr": "Ajoutez votre première imprimante"
+},
+"Velocidad inválida en línea": {
+"en": "Invalid speed on line",
+"fr": "Vitesse non valide à la ligne"
+},
+"Recepción LAN sin respuesta": {
+"en": "LAN reception not responding",
+"fr": "Réception LAN sans réponse"
+},
+"Pantalla · estado reportado": {
+"en": "Screen · reported status",
+"fr": "Écran · état signalé"
+},
+"No hay una impresión activa": {
+"en": "There is no active print",
+"fr": "Aucune impression active"
+},
+"Ajustando hacia el objetivo": {
+"en": "Adjusting towards target",
+"fr": "Ajustement vers la cible"
+},
+"Enfriando hacia el objetivo": {
+"en": "Cooling towards target",
+"fr": "Refroidissement vers la cible"
+},
+"s si no atiendes la alerta.": {
+"en": "s if you do not attend the alert.",
+"fr": "s si vous ne traitez pas l’alerte."
+},
+"Prueba de sonido de Windows": {
+"en": "Windows sound test",
+"fr": "Essai du son Windows"
+},
+"Selecciona una imagen JPEG.": {
+"en": "Select a JPEG image.",
+"fr": "Sélectionnez une image JPEG."
+},
+"Asignación física pendiente": {
+"en": "Physical assignment pending",
+"fr": "Affectation physique en attente"
+},
+"Total previsto del archivo:": {
+"en": "File’s expected total:",
+"fr": "Total prévu du fichier :"
+},
+"Captura de alerta no válida": {
+"en": "Invalid alert capture",
+"fr": "Capture d’alerte non valide"
+},
+"Esperando imagen de cámara…": {
+"en": "Waiting for camera image…",
+"fr": "En attente de l’image de la caméra…"
+},
+"La alerta ya no está activa": {
+"en": "The alert is no longer active",
+"fr": "L’alerte n’est plus active"
+},
+"La conexión activa está en {a}": {
+"en": "The active connection is on {a}",
+"fr": "La connexion active est sur {a}"
+},
+"El flujo de cámara terminó": {
+"en": "The camera stream ended",
+"fr": "Le flux de la caméra s’est terminé"
+},
+"Simulación estimada · capa": {
+"en": "Estimated simulation · layer",
+"fr": "Simulation estimée · couche"
+},
+"Esperando el próximo envío": {
+"en": "Waiting for the next transfer",
+"fr": "En attente du prochain envoi"
+},
+"Capa {n} · total no reportado": {
+"en": "Layer {n} · total not reported",
+"fr": "Couche {n} · total non signalé"
+},
+"Cambio de cabezal simulado": {
+"en": "Simulated toolhead change",
+"fr": "Changement de tête simulé"
+},
+"Cámara sin imagen reciente": {
+"en": "Camera without recent image",
+"fr": "Caméra sans image récente"
+},
+"Imagen de cámara no válida": {
+"en": "Invalid camera image",
+"fr": "Image de caméra non valide"
+},
+"Posible falla de impresión": {
+"en": "Possible print failure",
+"fr": "Défaut d’impression possible"
+},
+". Puntuación de espagueti:": {
+"en": ". Spaghetti score:",
+"fr": ". Score de spaghetti :"
+},
+"La conexión activa está en": {
+"en": "The active connection is on",
+"fr": "La connexion active est sur"
+},
+"Zona probable de la alerta": {
+"en": "Probable alert zone",
+"fr": "Zone probable de l’alerte"
+},
+"sin diferencias detectadas": {
+"en": "no differences detected",
+"fr": "aucune différence détectée"
+},
+"asignación física estimada": {
+"en": "estimated physical assignment",
+"fr": "affectation physique estimée"
+},
+"Primera capa / boquilla: {a}": {
+"en": "First layer / nozzle: {a}",
+"fr": "Première couche / buse : {a}"
+},
+"Esperando interfaz de red": {
+"en": "Waiting for network interface",
+"fr": "En attente de l’interface réseau"
+},
+"Recepción LAN desactivada": {
+"en": "LAN reception off",
+"fr": "Réception LAN désactivée"
+},
+"Comprobando recepción LAN": {
+"en": "Checking LAN reception",
+"fr": "Vérification de la réception LAN"
+},
+"Monitoreo en tu red local": {
+"en": "Monitoring on your local network",
+"fr": "Surveillance sur votre réseau local"
+},
+"No hay trabajos en espera": {
+"en": "No jobs waiting",
+"fr": "Aucun travail en attente"
+},
+"Otra dirección de esta PC": {
+"en": "Another address of this PC",
+"fr": "Autre adresse de ce PC"
+},
+"Buscar G-code del trabajo": {
+"en": "Find the job’s G-code",
+"fr": "Rechercher le G-code du travail"
+},
+"Sin slot activo reportado": {
+"en": "No active slot reported",
+"fr": "Aucun emplacement actif signalé"
+},
+"{a} · {b} · asignación estimada": {
+"en": "{a} · {b} · estimated assignment",
+"fr": "{a} · {b} · affectation estimée"
+},
+"Imagen JPEG · máximo 4 MB": {
+"en": "JPEG image · 4 MB maximum",
+"fr": "Image JPEG · 4 Mo maximum"
+},
+"No se pudo leer la imagen": {
+"en": "The image could not be read",
+"fr": "Impossible de lire l’image"
+},
+"Ruta de archivo no válida": {
+"en": "Invalid file path",
+"fr": "Chemin de fichier non valide"
+},
+"Conectando con la cámara…": {
+"en": "Connecting to the camera…",
+"fr": "Connexion à la caméra…"
+},
+"imagen de cámara caducada": {
+"en": "camera image expired",
+"fr": "image de caméra expirée"
+},
+"Copia del envío no válida": {
+"en": "Invalid copy of the transfer",
+"fr": "Copie de l’envoi non valide"
+},
+"Segundo análisis visual: {a}": {
+"en": "Second visual analysis: {a}",
+"fr": "Seconde analyse visuelle : {a}"
+},
+"{a} impresoras en producción": {
+"en": "{a} printers in production",
+"fr": "{a} imprimantes en production"
+},
+"Imágenes JPEG periódicas": {
+"en": "Periodic JPEG images",
+"fr": "Images JPEG périodiques"
+},
+"pendiente de vinculación": {
+"en": "pending link",
+"fr": "association en attente"
+},
+"Desactivar recepción LAN": {
+"en": "Turn off LAN reception",
+"fr": "Désactiver la réception LAN"
+},
+"Reintentar recepción LAN": {
+"en": "Retry LAN reception",
+"fr": "Réessayer la réception LAN"
+},
+"ACTIVIDAD EN TIEMPO REAL": {
+"en": "LIVE ACTIVITY",
+"fr": "ACTIVITÉ EN DIRECT"
+},
+"Cabezal fuera de la cama": {
+"en": "Toolhead off the bed",
+"fr": "Tête hors du plateau"
+},
+"impresoras en producción": {
+"en": "printers in production",
+"fr": "imprimantes en production"
+},
+"· tiempo físico estimado": {
+"en": "· estimated physical time",
+"fr": "· temps physique estimé"
+},
+"Selecciona una impresora": {
+"en": "Select a printer",
+"fr": "Sélectionnez une imprimante"
+},
+"Diagnóstico y reparación": {
+"en": "Diagnostics and repair",
+"fr": "Diagnostic et réparation"
+},
+"Detalle técnico original": {
+"en": "Original technical detail",
+"fr": "Détail technique d’origine"
+},
+"En Ajustes → Información": {
+"en": "In Settings → Information",
+"fr": "Dans Réglages → Informations"
+},
+"Automática en FlashForge": {
+"en": "Automatic on FlashForge",
+"fr": "Automatique sur FlashForge"
+},
+"El archivo supera 512 MB": {
+"en": "The file exceeds 512 MB",
+"fr": "Le fichier dépasse 512 Mo"
+},
+"Flujo de cámara recibido": {
+"en": "Camera stream received",
+"fr": "Flux de caméra reçu"
+},
+"Dato de acceso no válido": {
+"en": "Invalid access data",
+"fr": "Donnée d’accès non valide"
+},
+"Sin mecanismo verificado": {
+"en": "No verified mechanism",
+"fr": "Aucun mécanisme vérifié"
+},
+"{a} impresora en producción": {
+"en": "{a} printer in production",
+"fr": "{a} imprimante en production"
+},
+"Iniciando recepción LAN": {
+"en": "Starting LAN reception",
+"fr": "Démarrage de la réception LAN"
+},
+"Recepción LAN pendiente": {
+"en": "LAN reception pending",
+"fr": "Réception LAN en attente"
+},
+"Situación de la máquina": {
+"en": "Machine status",
+"fr": "Situation de la machine"
+},
+"Observación del monitor": {
+"en": "Monitor observation",
+"fr": "Observation du moniteur"
+},
+"Último consumo guardado": {
+"en": "Last saved usage",
+"fr": "Dernière consommation enregistrée"
+},
+"El respaldo supera 2 MB": {
+"en": "The backup exceeds 2 MB",
+"fr": "La sauvegarde dépasse 2 Mo"
+},
+"Última captura de falla": {
+"en": "Last failure capture",
+"fr": "Dernière capture de défaut"
+},
+"Atención a la impresión": {
+"en": "Print attention",
+"fr": "Attention à l’impression"
+},
+"Tu taller comienza aquí": {
+"en": "Your workshop starts here",
+"fr": "Votre atelier commence ici"
+},
+"Ejecutando recuperación": {
+"en": "Running recovery",
+"fr": "Récupération en cours"
+},
+"Supervisor de la granja": {
+"en": "Farm supervisor",
+"fr": "Superviseur de la ferme"
+},
+"Recuperación automática": {
+"en": "Automatic recovery",
+"fr": "Récupération automatique"
+},
+"Programa en ejecución ·": {
+"en": "Running program ·",
+"fr": "Programme en cours ·"
+},
+"Identificador no válido": {
+"en": "Invalid identifier",
+"fr": "Identifiant non valide"
+},
+"Configuración no válida": {
+"en": "Invalid configuration",
+"fr": "Configuration non valide"
+},
+"acumulación de plástico": {
+"en": "plastic build-up",
+"fr": "accumulation de plastique"
+},
+"Comparación pendiente: {a}": {
+"en": "Comparison pending: {a}",
+"fr": "Comparaison en attente : {a}"
+},
+"El trabajo Bambu cambió": {
+"en": "The Bambu job changed",
+"fr": "Le travail Bambu a changé"
+},
+"Recepción no confirmada": {
+"en": "Reception not confirmed",
+"fr": "Réception non confirmée"
+},
+"Esperando datos de capa": {
+"en": "Waiting for layer data",
+"fr": "En attente de données de couche"
+},
+"Detectado por modelo o {a}": {
+"en": "Detected by model or {a}",
+"fr": "Détecté selon le modèle ou {a}"
+},
+"· recepción → pantalla": {
+"en": "· reception → screen",
+"fr": "· réception → écran"
+},
+"Avisos de la impresora": {
+"en": "Printer notices",
+"fr": "Avis de l’imprimante"
+},
+"Excluir zonas de la IA": {
+"en": "Exclude zones from the AI",
+"fr": "Exclure des zones de l’IA"
+},
+"Recepción LAN detenida": {
+"en": "LAN reception stopped",
+"fr": "Réception LAN arrêtée"
+},
+"Error de recepción LAN": {
+"en": "LAN reception error",
+"fr": "Erreur de réception LAN"
+},
+"El receptor se detuvo.": {
+"en": "The receiver stopped.",
+"fr": "Le récepteur s’est arrêté."
+},
+"segmentos de extrusión": {
+"en": "extrusion segments",
+"fr": "segments d’extrusion"
+},
+"· recorrido del G-code": {
+"en": "· G-code path",
+"fr": "· trajet du G-code"
+},
+"Sin reparto confirmado": {
+"en": "Split not confirmed",
+"fr": "Répartition non confirmée"
+},
+"Usa un G-code de hasta": {
+"en": "Use a G-code of up to",
+"fr": "Utilisez un G-code de jusqu’à"
+},
+"Se solicitará pausa en": {
+"en": "A pause will be requested in",
+"fr": "Une pause sera demandée dans"
+},
+"La imagen supera 4 MB.": {
+"en": "The image exceeds 4 MB.",
+"fr": "L’image dépasse 4 Mo."
+},
+"Código de tu impresora": {
+"en": "Your printer’s code",
+"fr": "Code de votre imprimante"
+},
+"Clave API con permisos": {
+"en": "API key with permissions",
+"fr": "Clé API avec autorisations"
+},
+"Código local no válido": {
+"en": "Invalid local code",
+"fr": "Code local non valide"
+},
+"Coordenadas no válidas": {
+"en": "Invalid coordinates",
+"fr": "Coordonnées non valides"
+},
+"{a}\nPrograma en ejecución": {
+"en": "{a}\nRunning program",
+"fr": "{a}\nProgramme en cours"
+},
+"· ajuste de velocidad": {
+"en": "· speed adjustment",
+"fr": "· ajustement de vitesse"
+},
+"{a} · {b} zonas automáticas": {
+"en": "{a} · {b} automatic zones",
+"fr": "{a} · {b} zones automatiques"
+},
+"Sin asignar / cambios": {
+"en": "Unassigned / changes",
+"fr": "Non attribué / changements"
+},
+"Solicitar reanudación": {
+"en": "Request resume",
+"fr": "Demander la reprise"
+},
+"Ingresar dirección IP": {
+"en": "Enter IP address",
+"fr": "Saisir l’adresse IP"
+},
+"Contraseña FlashForge": {
+"en": "FlashForge password",
+"fr": "Mot de passe FlashForge"
+},
+"Recepción de G-code ·": {
+"en": "G-code reception ·",
+"fr": "Réception de G-code ·"
+},
+"Receptor sin conexión": {
+"en": "Receiver disconnected",
+"fr": "Récepteur déconnecté"
+},
+"Archivo: {a} · {b} bytes · {c}": {
+"en": "File: {a} · {b} bytes · {c}",
+"fr": "Fichier : {a} · {b} octets · {c}"
+},
+"Sin archivo vinculado": {
+"en": "No linked file",
+"fr": "Aucun fichier associé"
+},
+"Activar recepción LAN": {
+"en": "Turn on LAN reception",
+"fr": "Activer la réception LAN"
+},
+"Enlace para el iPhone": {
+"en": "Link for the iPhone",
+"fr": "Lien pour l’iPhone"
+},
+"Vista de la pieza de {a}": {
+"en": "Part view of {a}",
+"fr": "Vue de la pièce de {a}"
+},
+"Reintentando el visor": {
+"en": "Retrying the viewer",
+"fr": "Nouvelle tentative de la vue"
+},
+"Restableciendo sesión": {
+"en": "Restoring session",
+"fr": "Rétablissement de la session"
+},
+"Editar objetivo de {a}: {b}": {
+"en": "Edit target of {a}: {b}",
+"fr": "Modifier la cible de {a} : {b}"
+},
+"Versión no disponible": {
+"en": "Version not available",
+"fr": "Version indisponible"
+},
+"· copia sin verificar": {
+"en": "· copy not verified",
+"fr": "· copie non vérifiée"
+},
+"Ej. Bases para trofeo": {
+"en": "E.g. trophy bases",
+"fr": "Ex. socles de trophée"
+},
+"Instalador de Windows": {
+"en": "Windows installer",
+"fr": "Installateur Windows"
+},
+"Motor de IA no válido": {
+"en": "Invalid AI engine",
+"fr": "Moteur d’IA non valide"
+},
+"Ventilador de capa · {a}": {
+"en": "Layer fan · {a}",
+"fr": "Ventilateur de couche · {a}"
+},
+"Calentador no válido.": {
+"en": "Invalid heater.",
+"fr": "Élément chauffant non valide."
+},
+"Ventilador no válido.": {
+"en": "Invalid fan.",
+"fr": "Ventilateur non valide."
+},
+"Imagen JPEG no válida": {
+"en": "Invalid JPEG image",
+"fr": "Image JPEG non valide"
+},
+"Próximo reintento en {a}": {
+"en": "Next retry in {a}",
+"fr": "Prochaine tentative dans {a}"
+},
+"Código de pantalla · {a}": {
+"en": "Screen code · {a}",
+"fr": "Code d’écran · {a}"
+},
+"Imagen de la familia": {
+"en": "Family image",
+"fr": "Image de la famille"
+},
+"Próximo reintento en": {
+"en": "Next retry in",
+"fr": "Prochaine tentative dans"
+},
+"Recepción LAN activa": {
+"en": "LAN reception active",
+"fr": "Réception LAN active"
+},
+"requieren reparación": {
+"en": "need repair",
+"fr": "nécessitent une réparation"
+},
+"Máquina · confirmada": {
+"en": "Machine · confirmed",
+"fr": "Machine · confirmée"
+},
+"Sin dato de longitud": {
+"en": "No length data",
+"fr": "Aucune donnée de longueur"
+},
+"Código de pantalla ·": {
+"en": "Screen code ·",
+"fr": "Code d’écran ·"
+},
+"Impresión sin nombre": {
+"en": "Unnamed print",
+"fr": "Impression sans nom"
+},
+"Modelo por confirmar": {
+"en": "Model to be confirmed",
+"fr": "Modèle à confirmer"
+},
+"Exportar lectura de {a}": {
+"en": "Export reading of {a}",
+"fr": "Exporter la lecture de {a}"
+},
+"Completa X e Y para {a}": {
+"en": "Fill in X and Y for {a}",
+"fr": "Renseignez X et Y pour {a}"
+},
+"recepción → pantalla": {
+"en": "reception → screen",
+"fr": "réception → écran"
+},
+"recorrido del G-code": {
+"en": "G-code path",
+"fr": "trajet du G-code"
+},
+"Solo esta impresión": {
+"en": "This print only",
+"fr": "Cette impression uniquement"
+},
+"Guardar exclusiones": {
+"en": "Save exclusions",
+"fr": "Enregistrer les exclusions"
+},
+"Descarga de archivo": {
+"en": "File download",
+"fr": "Téléchargement de fichier"
+},
+"Abrir monitoreo de {a}": {
+"en": "Open monitoring of {a}",
+"fr": "Ouvrir la surveillance de {a}"
+},
+"Sin datos recientes": {
+"en": "No recent data",
+"fr": "Aucune donnée récente"
+},
+"Estado no reportado": {
+"en": "Status not reported",
+"fr": "État non signalé"
+},
+"Arco sin centro I/J": {
+"en": "Arc without I/J center",
+"fr": "Arc sans centre I/J"
+},
+"Resumen del trabajo": {
+"en": "Job summary",
+"fr": "Résumé du travail"
+},
+"Consumo del trabajo": {
+"en": "Job usage",
+"fr": "Consommation du travail"
+},
+"Aún no hay trabajos": {
+"en": "No jobs yet",
+"fr": "Aucun travail pour l’instant"
+},
+"Vista manual · capa": {
+"en": "Manual view · layer",
+"fr": "Vue manuelle · couche"
+},
+"Consumo por cabezal": {
+"en": "Usage per toolhead",
+"fr": "Consommation par tête"
+},
+"Exportar lectura de": {
+"en": "Export reading of",
+"fr": "Exporter la lecture de"
+},
+"Reinicios de sesión": {
+"en": "Session restarts",
+"fr": "Redémarrages de session"
+},
+"Recuperando archivo": {
+"en": "Recovering file",
+"fr": "Récupération du fichier"
+},
+"Completa X e Y para": {
+"en": "Fill in X and Y for",
+"fr": "Renseignez X et Y pour"
+},
+"Impresora no válida": {
+"en": "Invalid printer",
+"fr": "Imprimante non valide"
+},
+"Opciones no válidas": {
+"en": "Invalid options",
+"fr": "Options non valides"
+},
+"No se pudo conectar": {
+"en": "Could not connect",
+"fr": "Connexion impossible"
+},
+"Protocolo no válido": {
+"en": "Invalid protocol",
+"fr": "Protocole non valide"
+},
+"Acción no permitida": {
+"en": "Action not allowed",
+"fr": "Action non autorisée"
+},
+"Reconectando cámara": {
+"en": "Reconnecting camera",
+"fr": "Reconnexion de la caméra"
+},
+"Selección no válida": {
+"en": "Invalid selection",
+"fr": "Sélection non valide"
+},
+"Impresora eliminada": {
+"en": "Printer deleted",
+"fr": "Imprimante supprimée"
+},
+"Sin conector de red": {
+"en": "No network connector",
+"fr": "Aucun connecteur réseau"
+},
+"Clave API no válida": {
+"en": "Invalid API key",
+"fr": "Clé API non valide"
+},
+"ajuste de velocidad": {
+"en": "speed adjustment",
+"fr": "ajustement de vitesse"
+},
+"copia sin verificar": {
+"en": "copy not verified",
+"fr": "copie non vérifiée"
+},
+"Cabezal automático": {
+"en": "Automatic toolhead",
+"fr": "Tête automatique"
+},
+"Quitar última zona": {
+"en": "Remove last zone",
+"fr": "Retirer la dernière zone"
+},
+"Buscar LAN / Wi-Fi": {
+"en": "Search LAN / Wi-Fi",
+"fr": "Rechercher LAN / Wi-Fi"
+},
+"Preparando trabajo": {
+"en": "Preparing job",
+"fr": "Préparation du travail"
+},
+"No se pudo guardar": {
+"en": "Could not be saved",
+"fr": "Impossible d’enregistrer"
+},
+"Sin trabajo activo": {
+"en": "No active job",
+"fr": "Aucun travail actif"
+},
+"Respaldo no válido": {
+"en": "Invalid backup",
+"fr": "Sauvegarde non valide"
+},
+"falta de extrusión": {
+"en": "under-extrusion",
+"fr": "sous-extrusion"
+},
+"Alturas no válidas": {
+"en": "Invalid heights",
+"fr": "Hauteurs non valides"
+},
+"{a} equipos con datos": {
+"en": "{a} machines with data",
+"fr": "{a} équipements avec données"
+},
+"Servidor conectado": {
+"en": "Server connected",
+"fr": "Serveur connecté"
+},
+"Código de pantalla": {
+"en": "Screen code",
+"fr": "Code d’écran"
+},
+"Imagen del modelo": {
+"en": "Model image",
+"fr": "Image du modèle"
+},
+"XYZ en movimiento": {
+"en": "XYZ in motion",
+"fr": "XYZ en mouvement"
+},
+"Líneas revisadas:": {
+"en": "Lines reviewed:",
+"fr": "Lignes vérifiées :"
+},
+"Aviso del monitor": {
+"en": "Monitor notice",
+"fr": "Avis du moniteur"
+},
+"cámara disponible": {
+"en": "camera available",
+"fr": "caméra disponible"
+},
+"No se pudo cargar": {
+"en": "Could not be loaded",
+"fr": "Impossible de charger"
+},
+"Siguiendo trabajo": {
+"en": "Following job",
+"fr": "Suivi du travail"
+},
+"Archivo vinculado": {
+"en": "File linked",
+"fr": "Fichier associé"
+},
+"Esperando trabajo": {
+"en": "Waiting for job",
+"fr": "En attente du travail"
+},
+"Captura no válida": {
+"en": "Invalid capture",
+"fr": "Capture non valide"
+},
+"cámara habilitada": {
+"en": "camera enabled",
+"fr": "caméra activée"
+},
+"un extrusor móvil": {
+"en": "one moving extruder",
+"fr": "un extrudeur mobile"
+},
+"Buscar en la red": {
+"en": "Search the network",
+"fr": "Rechercher sur le réseau"
+},
+"Vista del G-code": {
+"en": "G-code view",
+"fr": "Vue du G-code"
+},
+"TORRE DE PURGA ·": {
+"en": "PURGE TOWER ·",
+"fr": "TOUR DE PURGE ·"
+},
+"· última lectura": {
+"en": "· last reading",
+"fr": "· dernière lecture"
+},
+"Trabajo guardado": {
+"en": "Job saved",
+"fr": "Travail enregistré"
+},
+"Cancelar trabajo": {
+"en": "Cancel job",
+"fr": "Annuler le travail"
+},
+"Equipo conectado": {
+"en": "Machine connected",
+"fr": "Équipement connecté"
+},
+"Equipo eliminado": {
+"en": "Machine deleted",
+"fr": "Équipement supprimé"
+},
+"Versión inválida": {
+"en": "Invalid version",
+"fr": "Version non valide"
+},
+"Capa del archivo": {
+"en": "File layer",
+"fr": "Couche du fichier"
+},
+"Idioma no válido": {
+"en": "Invalid language",
+"fr": "Langue non valide"
+},
+"Puerto no válido": {
+"en": "Invalid port",
+"fr": "Port non valide"
+},
+"Modelo no válido": {
+"en": "Invalid model",
+"fr": "Modèle non valide"
+},
+"Cámara reciente": {
+"en": "Recent camera",
+"fr": "Caméra récente"
+},
+"Recepción LAN ·": {
+"en": "LAN reception ·",
+"fr": "Réception LAN ·"
+},
+"· sin filamento": {
+"en": "· no filament",
+"fr": "· sans filament"
+},
+"Buscar de nuevo": {
+"en": "Search again",
+"fr": "Rechercher à nouveau"
+},
+"En verificación": {
+"en": "Being verified",
+"fr": "En vérification"
+},
+"Fecha no válida": {
+"en": "Invalid date",
+"fr": "Date non valide"
+},
+"Nueva impresora": {
+"en": "New printer",
+"fr": "Nouvelle imprimante"
+},
+"Cama registrada": {
+"en": "Bed registered",
+"fr": "Plateau enregistré"
+},
+"Abre Impresoras": {
+"en": "Open Printers",
+"fr": "Ouvrir Imprimantes"
+},
+"capas · altura": {
+"en": "layers · height",
+"fr": "couches · hauteur"
+},
+"Ampliar cámara": {
+"en": "Enlarge camera",
+"fr": "Agrandir la caméra"
+},
+"Explorar capas": {
+"en": "Explore layers",
+"fr": "Explorer les couches"
+},
+"Última lectura": {
+"en": "Last reading",
+"fr": "Dernière lecture"
+},
+"Capa reportada": {
+"en": "Reported layer",
+"fr": "Couche signalée"
+},
+"Último trabajo": {
+"en": "Last job",
+"fr": "Dernier travail"
+},
+"Trabajo actual": {
+"en": "Current job",
+"fr": "Travail actuel"
+},
+"En seguimiento": {
+"en": "Being tracked",
+"fr": "En suivi"
+},
+"Pausar trabajo": {
+"en": "Pause job",
+"fr": "Mettre le travail en pause"
+},
+"Guardar equipo": {
+"en": "Save machine",
+"fr": "Enregistrer l’équipement"
+},
+"{a}–{b} de {c} trabajos": {
+"en": "{a}–{b} of {c} jobs",
+"fr": "{a}–{b} sur {c} travaux"
+},
+"Cabezal físico": {
+"en": "Physical toolhead",
+"fr": "Tête physique"
+},
+"servidor de IA": {
+"en": "AI server",
+"fr": "serveur d’IA"
+},
+"Zona no válida": {
+"en": "Invalid zone",
+"fr": "Zone non valide"
+},
+"última lectura": {
+"en": "last reading",
+"fr": "dernière lecture"
+},
+"Cámara nativa": {
+"en": "Native camera",
+"fr": "Caméra native"
+},
+"Prueba física": {
+"en": "Physical test",
+"fr": "Essai physique"
+},
+"Sin confirmar": {
+"en": "Not confirmed",
+"fr": "Non confirmé"
+},
+"· capa nativa": {
+"en": "· native layer",
+"fr": "· couche native"
+},
+"Sin registrar": {
+"en": "Not registered",
+"fr": "Non enregistré"
+},
+"EN USO · SLOT": {
+"en": "IN USE · SLOT",
+"fr": "UTILISÉ · EMPLACEMENT"
+},
+"Video en vivo": {
+"en": "Live video",
+"fr": "Vidéo en direct"
+},
+"Avisos de la {a}": {
+"en": "{a} notices",
+"fr": "Avis de {a}"
+},
+"Código de tu {a}": {
+"en": "Code of your {a}",
+"fr": "Code de votre {a}"
+},
+"sin filamento": {
+"en": "no filament",
+"fr": "sans filament"
+},
+"Sin conexión": {
+"en": "Offline",
+"fr": "Hors ligne"
+},
+"Comunicación": {
+"en": "Communication",
+"fr": "Communication"
+},
+"Capa nativa": {
+"en": "Native layer",
+"fr": "Couche native"
+},
+"Sin lectura": {
+"en": "No reading",
+"fr": "Aucune lecture"
+},
+"· extrusión": {
+"en": "· extrusion",
+"fr": "· extrusion"
+},
+"(archivo) ·": {
+"en": "(file) ·",
+"fr": "(fichier) ·"
+},
+"capa nativa": {
+"en": "native layer",
+"fr": "couche native"
+},
+"imágenes/s": {
+"en": "images/s",
+"fr": "images/s"
+},
+"Cámara de {a}": {
+"en": "{a} camera",
+"fr": "Caméra de {a}"
+},
+"Automático": {
+"en": "Automatic",
+"fr": "Automatique"
+},
+"Animación": {
+"en": "Animation",
+"fr": "Animation"
+},
+"Sin datos": {
+"en": "No data",
+"fr": "Aucune donnée"
+},
+"Vista de {a}": {
+"en": "View of {a}",
+"fr": "Vue de {a}"
+},
+"¿Eliminar": {
+"en": "Delete",
+"fr": "Supprimer"
+},
+"· cámara": {
+"en": "· camera",
+"fr": "· caméra"
+},
+"En pause": {
+"en": "Paused",
+"fr": "En pause"
+},
+"Sin dato": {
+"en": "No data",
+"fr": "Aucune donnée"
+},
+"Duración": {
+"en": "Duration",
+"fr": "Durée"
+},
+"Trabajo": {
+"en": "Job",
+"fr": "Travail"
+},
+"Archivo": {
+"en": "File",
+"fr": "Fichier"
+},
+"En cola": {
+"en": "Queued",
+"fr": "En file d’attente"
+},
+"De 0 a {a}": {
+"en": "From 0 to {a}",
+"fr": "De 0 à {a}"
+},
+"Acción": {
+"en": "Action",
+"fr": "Action"
+},
+"De 0 a": {
+"en": "From 0 to",
+"fr": "De 0 à"
+},
+"cámara": {
+"en": "camera",
+"fr": "caméra"
+},
+"Falló": {
+"en": "Failed",
+"fr": "Échec"
+},
+"Ver {a}": {
+"en": "View {a}",
+"fr": "Voir {a}"
+},
+"sí": {
+"en": "yes",
+"fr": "oui"
+},
+"Sí": {
+"en": "Yes",
+"fr": "Oui"
+},
+"Naranja: la pieza tal como debe quedar, al 75 %, para ver la foto a través de ella. Amarillo: soportes. Morado: torre de purga. Azul: borde de la cama. Las flechas X e Y marcan la orientación. Comprueba posición, tamaño, giro y altura; esta vista previa no certifica por sí sola la calibración.": {
+"en": "Orange: the part as it must end up, at 75%, so you can see the photo through it. Yellow: supports. Purple: purge tower. Blue: bed edge. The X and Y arrows show the orientation. Check position, size, rotation and height; this preview does not certify the calibration by itself.",
+"fr": "Orange : la pièce telle qu’elle doit être, à 75 %, pour voir la photo au travers. Jaune : supports. Violet : tour de purge. Bleu : bord du plateau. Les flèches X et Y indiquent l’orientation. Vérifiez la position, la taille, la rotation et la hauteur ; cet aperçu ne certifie pas à lui seul le calibrage."
+},
+"Vigilando la pieza con la cama localizada": {
+"en": "Watching the part, bed located",
+"fr": "Surveillance de la pièce, plateau localisé"
+},
+"Aprendiendo cómo se ve la pieza en esta impresión": {
+"en": "Learning how the part looks in this print",
+"fr": "Apprentissage de l’aspect de la pièce dans cette impression"
+},
+"Buscando la cama en la imagen": {
+"en": "Looking for the bed in the image",
+"fr": "Recherche du plateau dans l’image"
+},
+"Cámara sin calibrar: solo vigilan las redes neuronales": {
+"en": "Camera not calibrated: only the neural networks are watching",
+"fr": "Caméra non calibrée : seuls les réseaux neuronaux surveillent"
+},
+"Sin el G-code de este trabajo: solo vigilan las redes neuronales": {
+"en": "No G-code for this job: only the neural networks are watching",
+"fr": "Pas de G-code pour ce travail : seuls les réseaux neuronaux surveillent"
+},
+"Esperando las primeras capas": {
+"en": "Waiting for the first layers",
+"fr": "En attente des premières couches"
+},
+"Cambió la luz: esperando una imagen estable": {
+"en": "The lighting changed: waiting for a stable image",
+"fr": "La lumière a changé : en attente d’une image stable"
+},
+"Una pieza se soltó de la cama o cambió de sitio": {
+"en": "A part came off the bed or moved",
+"fr": "Une pièce s’est décollée du plateau ou a bougé"
+},
+"Hay plástico fuera del lugar de la pieza": {
+"en": "There is plastic outside the part’s place",
+"fr": "Il y a du plastique hors de l’emplacement de la pièce"
+},
+"La pieza no está donde debería: revisa la impresión y, si está bien, vuelve a calibrar la cámara": {
+"en": "The part is not where it should be: check the print and, if it is fine, calibrate the camera again",
+"fr": "La pièce n’est pas où elle devrait : vérifiez l’impression et, si elle est correcte, recalibrez la caméra"
+},
+"El cabezal se mueve pero la pieza no crece: puede que no esté saliendo filamento": {
+"en": "The print head is moving but the part is not growing: filament may not be coming out",
+"fr": "La tête bouge mais la pièce ne grandit pas : le filament ne sort peut-être pas"
+},
+"La red neuronal ve un fallo en varias imágenes seguidas": {
+"en": "The neural network sees a failure in several images in a row",
+"fr": "Le réseau neuronal voit un défaut sur plusieurs images de suite"
+},
+"VISTA LIBRE": {
+"en": "FREE VIEW",
+"fr": "VUE LIBRE"
+},
+"Restablecer": {
+"en": "Reset",
+"fr": "Réinitialiser"
+},
+"Volver": {
+"en": "Back",
+"fr": "Retour"
+},
+"Aquí se ve el G-code trabajando cuando hay una impresión.": {
+"en": "The G-code is shown working here when there is a print.",
+"fr": "Le G-code s’affiche ici en action quand il y a une impression."
+},
+"Ver la vista libre a pantalla completa": {
+"en": "Show the free view full screen",
+"fr": "Afficher la vue libre en plein écran"
+},
+"Vista libre del G-code": {
+"en": "Free G-code view",
+"fr": "Vue libre du G-code"
+},
+"Volver a la vista original": {
+"en": "Back to the original view",
+"fr": "Revenir à la vue d’origine"
+},
+"Capa": {
+"en": "Layer",
+"fr": "Couche"
+}
+}

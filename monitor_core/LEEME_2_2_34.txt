@@ -1,0 +1,21 @@
+Imaquina Print2.2.34 — reparación con evidencia de diagnóstico10
+
+Base funcional2.2.28 conservada, con los cambios autorizados de33 y estas correcciones:
+- El PNG nativo110x110 del anillo es la reducción centrada de su miniaturaG-code140x110. Se comprueba únicamente esa transformación con errorRGB medio máximo1.5/255, error medio sobre figura máximo10/255 y correlación mínima0.997; no se identifica por número de capas solo. Se mantienen comprobaciones de placa, modelo, capas y recorrido único.
+- Se probó carga automática y vinculación usando tu G-code35 capas y la miniatura recibida realmente de la impresora, sin importación manual. Se rechazaron el icono genérico, otras piezas, figuras reflejadas y dos recorridos distintos con la misma miniatura.
+- Creator: el primer valor de cumulativeFilament se registra como línea base. No se suma como consumo de la pieza. Se contabilizan incrementos posteriores y se identifican intervalos faltantes como consumo parcial.
+- Los totales de Creator con el esquema previo se conservan en priorUnverifiedConsumption al actualizar la sesión activa, pero dejan de sumarse/mostrarse como datos fiables. El historial anterior no se utiliza para restar material de bobinas como si estuviera verificado. No se borra la base de datos ni las impresoras.
+- Los avisos de preparación se asocian al nombre del trabajo y un envío nuevo no hereda la marca de atendido de uno anterior. Se conserva la lectura de avisos nativos existentes. El diagnóstico10 sí contiene un aviso de preparación del trabajo actual marcado atendido unos10s después; esa evidencia no demuestra ausencia de captura del aviso.
+- El botón de búsqueda de FlashForge indica BuscarG-code del trabajo: la API nativa no aporta una descarga del contenido del archivo, y la obtención utiliza la copia capturada en Flash Studio.
+
+Geometría, visualizador, animación, sincronización, detector de espagueti, exclusiones y cámara permanecen iguales a33. La comparación por capas recibe el G-code una vez que se vincula y todavía necesita calibración válida de cama/cámara.
+
+Velocidad: el diagnóstico10 durante impresión reporta currentPrintSpeed=0. No se ha recuperado la fuente histórica150mm/s. Se conserva la lectura de valores positivos cuando existen; no se inventa un valor desde el ajuste100% ni desde el G-code. Este punto sigue sin resolución confirmada en hardware.
+La transmisión de cámara y el reconocimiento del cabezal móvil no tienen cambios nuevos en34.
+No se ha ejecutado aquí el instalador en Windows ni realizado una impresión física. Las pruebas reproducen las imágenes/datos reales recibidos en un entorno local. No se garantiza ausencia absoluta de fallos ni que todos los mensajes de pantalla sean accesibles por la API.
+
+Cerrar ImaquinaPrint, ejecutar el instalador de actualización y comprobar2.2.34 al abrir. Conserva las máquinas y los registros. Verificación de funciones protegidas antes de compilar.
+
+Cuando la impresora entrega miniatura del trabajo actual, esa imagen tiene prioridad para la identidad; una respuesta antigua o genérica de gcodeThumb no autoriza otra pieza. Se mantienen esas respuestas en el diagnóstico para investigación.
+
+Validación:55 pruebasPython y6 comprobacionesJavaScript aprobadas, incluidas3 pruebasONNX real con imagen de evidencia; núcleo de geometría, animación, cámara, detector y adaptadorAD5X conservados. Protección comprobada enPython3.11/3.12/3.13.

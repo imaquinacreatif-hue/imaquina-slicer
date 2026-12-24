@@ -1,0 +1,45 @@
+{
+  "base": "published 4.2.10-test",
+  "scope": "visual presentation only; no runtime behaviour repair",
+  "currentPresentationFileSeals": {
+    "models.js": {
+      "before": "703cd66fcbca665f452518212d5a28cbccf7424b4d4ce3c3ac27c7fe29442aa6",
+      "after": "b015d283fad1175bdd63dc17f22e47cb5ea0c4ee7fbeedd51bd7491c42b8173c"
+    },
+    "dashboard.js": {
+      "before": "c33d86cf92f220db7ec6d0e3762dfff2950de2165055fdc4a1f9a0a1b3d057a3",
+      "after": "c33d86cf92f220db7ec6d0e3762dfff2950de2165055fdc4a1f9a0a1b3d057a3"
+    },
+    "dashboard.css": {
+      "before": "dc45e23594c39caa2dd468f6fe3632c6367ae0997237c1c7f519930c05e41793",
+      "after": "2b91446ee0cac0cb13a3b9c458e67a2485c2998d3e85c67b94b555cb5ab09a1a"
+    },
+    "release_info.py": {
+      "before": "dd463f5a529e8c99e919614bf57febd5e7948598450b6f4710fc89db53135a50",
+      "after": "ace56a58f75490350d7249ea175aab1e1470f1fbb99ebb1200a76dee8809e9dc"
+    },
+    "setup_worker.ps1": {
+      "before": "b103999a22497f15e659eb5283a37642bf158d14330f2f27c1702c3af8adcc37",
+      "after": "238af1f22ba6821b529efbb2b30abcdb4bb640d51e0654adc1d7756207f24b89"
+    },
+    "setup_windows.ps1": {
+      "before": "6fe6f67fa21325e3d3d2e277271c9ad7603629a6bb9442b64602c65561fc8b7f",
+      "after": "a60b1f66d2bfc71ffb14652a03b1015ac6ccef67e05f9a849afd27e448153bdd"
+    },
+    "offline_manifest.json": {
+      "before": "92a11b0ca2275ee2afff0dd48d92db682745ba9081406b6c7ed63fb70543b2a0",
+      "after": "23f69c97588b30a5fef0299be9d02c4c51cb1ddf98d7fa78d231932832fa290d"
+    },
+    "fleet_protocol_manifest.json": {
+      "before": "b36c4c1da7e1b249b1342523ffbb73f56554301aac302dbc25734669ca3c183d",
+      "after": "af577276ae6a9114718446d3bc41ad035b2911eeff74977ec040302cf233c6db"
+    },
+    "protocol_reference/dashboard.css": {
+      "before": "dc45e23594c39caa2dd468f6fe3632c6367ae0997237c1c7f519930c05e41793",
+      "after": "2b91446ee0cac0cb13a3b9c458e67a2485c2998d3e85c67b94b555cb5ab09a1a"
+    }
+  },
+  "protectedFunctionDigestsChanged": false,
+  "gcodeTimingPreserved": true,
+  "historicalTestsPreserved": true
+}

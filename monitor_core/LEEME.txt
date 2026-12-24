@@ -1,0 +1,17 @@
+IMAQUINA PRINT2.2.37 — CORRECCION DEL ACCESO A ARCHIVOS DEL RECEPTOR LAN
+
+El status.json real confirma PermissionError, pero2.2.36 no registraba operación ni código de Windows. Por tanto no se puede asegurar si el error observado fue de archivo o de red.
+Esta corrección elimina el conflicto identificado en el código entre las lecturas normales de Windows y el reemplazo de los archivos compartidos del receptor. Las lecturas ahora comparten eliminación/reemplazo y los conflictos de acceso transitorios se reintentan de manera breve y limitada. No se cambian permisos de carpetas, antivirus, firewall ni configuración de red.
+Los archivos y eventos pendientes se conservan si falla su lectura; el procesamiento conserva orden y evita volver a vincular un archivo cuando solo falló su limpieza.
+El diagnóstico conserva errores terminales con fase, errno y winerror. Si guardar el propio estado falla, usa un archivo separado de fallo. La ventana Recepción LAN muestra operación y código cuando están disponibles.
+
+INSTALACION
+Cierra Imaquina Print, ejecuta el EXE y pulsa Instalar / actualizar. Abre la aplicación desde su acceso directo y acepta el permiso del receptor auxiliar.
+Antes de enviar el siguiente trabajo desde Flash Studio en esta misma PC, comprueba Recepción LAN activa. Conserva la conexión LAN habitual de Flash Studio.
+Una impresión ya enviada con el receptor detenido no puede recuperarse retroactivamente por esta ruta. No canceles una impresión en curso solo para instalar esta corrección; puedes comprobarla con tu siguiente trabajo normal.
+Si reaparece un error, usa Diagnóstico > Descargar diagnóstico: ahora incluye el error original, su operación y código, sin buscar status.json manualmente.
+
+VALIDACION Y LIMITES
+17 pruebas de acceso a archivos, reintentos, conservación de eventos, idempotencia y errores por operación;30 regresiones de recepción; comprobación JavaScript; manifiesto base28 protegido; reproducción de las dos capturas reales con extracción y vinculación del G-code exacto.
+Las llamadas Windows y sus errores se comprobaron con simulaciones de API. El receptor nuevo y el instalador no se ejecutaron físicamente en Windows desde este entorno. Esto no confirma todavía que el PermissionError observado en tu PC haya desaparecido.
+No hay cambios de velocidad, transporte de captura, parser TCP/HTTP, geometría, simulación, seguimiento, IA, cámara, avisos o consumo. Las capturas reales siguen reportando velocidad0 y no se sustituye por valores inventados.

@@ -1,0 +1,27 @@
+{
+  "version": "2.2.44",
+  "browser": "Chromium",
+  "realGcode": {
+    "layers": 93,
+    "segments": 73348,
+    "changes": 5
+  },
+  "rendered": [
+    "preview",
+    "deposit",
+    "pickup",
+    "purge",
+    "light"
+  ],
+  "app": [
+    "dashboard desktop/mobile",
+    "floor controls removed",
+    "native audio button hidden",
+    "LAN discovery from Inicio",
+    "LAN code pair",
+    "manual form from Inicio",
+    "no mobile overflow"
+  ],
+  "pageErrors": [],
+  "limitations": "Mock API only; printer/Windows execution not physically validated"
+}

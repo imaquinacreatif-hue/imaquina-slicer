@@ -1,0 +1,83 @@
+/* 051 · Estudio: módulos arriba, franja de impresoras, tonos grises suaves (sin blanco intenso) y nombres de máquina resaltados.
+   Solo aspecto: no cambia qué hace ningún botón. El tema oscuro sigue disponible con el botón de contraste. */
+:root{--top-h:54px;--band:#233142;--band-text:#eef3f8;--band-line:#33465a}
+body{font-family:'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif}
+
+/* ---- Barra superior: marca, módulos y controles globales en una fila ---- */
+.sidebar{inset:0 0 auto 0;width:auto;height:var(--top-h);flex-direction:row;align-items:center;gap:14px;padding:0 12px 0 16px;z-index:60;background:#17212c;border-right:0;border-bottom:1px solid #2b3a4b}
+.brand{margin:0;font-size:14px;gap:8px;letter-spacing:.6px;flex:none}
+.brand small{display:none}
+.logo{font-size:28px}
+.eyebrow,.sidefoot{display:none}
+nav{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+nav button{font-size:14px;padding:7px 9px;gap:7px;white-space:nowrap;border-radius:8px;color:#b9c6d4}
+nav button span{font-size:13.5px}
+nav button:hover{background:#223040;border-color:transparent;color:#fff}
+nav button.active{background:#2a6f6b;border-color:#2a6f6b;color:#fff}
+.sidebar .header-actions{flex:none;gap:6px;font-size:11.5px;color:#b9c6d4}
+.sidebar .header-actions>span{color:#9fb0c2}
+.sidebar .header-actions button{color:#d7e1ea;background:transparent;border-color:transparent;padding:6px 8px}
+.sidebar .header-actions button:hover{background:#223040}
+.sidebar .header-actions button[aria-pressed=true]{background:#2a6f6b}
+.sidebar .language-pick select{background:#223040;color:#e8eef4;border:1px solid #33465a;border-radius:7px;padding:4px 6px;font-size:12px}
+.sidebar #top-clock{color:#c9d5e1;font-variant-numeric:tabular-nums}
+.sidebar #top-fleet,.sidebar .language-pick>span{display:none!important}
+.sidebar #top-clock{font-size:11px;line-height:1.15;max-width:128px;white-space:normal;text-align:right}
+.sidebar #connection{font-size:11px;max-width:120px;line-height:1.15}
+@media (max-width:1540px){nav button{font-size:0;gap:0;padding:7px 9px}nav button span{font-size:13.5px}}
+@media (max-width:1180px){.sidebar #top-clock,.sidebar #connection{display:none}}
+main{margin-left:0;padding-top:var(--top-h)}
+main>header{height:auto;min-height:0;padding:0;border-bottom:1px solid var(--border);gap:0;display:block}
+.breadcrumb{display:none}
+
+/* ---- Franja de impresoras (como en «Capa por capa») ---- */
+.fleet-strip{display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:thin;min-height:52px}
+.fleet-strip .fs-sum{flex:none;display:flex;flex-direction:column;justify-content:center;padding:6px 16px;font-size:11.5px;color:var(--muted);border-right:1px solid var(--border);white-space:nowrap}
+.fleet-strip .fs-sum b{font-size:13px;color:var(--text)}
+.fleet-strip button{flex:none;display:grid;grid-template-columns:auto auto;align-items:center;gap:0 14px;text-align:left;min-width:180px;max-width:260px;padding:6px 14px;border:0;border-right:1px solid var(--border);border-radius:0;background:transparent;font-weight:400}
+.fleet-strip button:hover{background:rgba(127,145,165,.12)}
+.fleet-strip .fs-name{font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fleet-strip .fs-sub{grid-column:1;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fleet-strip .fs-val{grid-column:2;grid-row:1/3;font-weight:800;font-size:15px;color:var(--muted)}
+.fleet-strip .fs-val.ok{color:#2f9e5f}.fleet-strip .fs-val.run{color:#1f8a84}.fleet-strip .fs-val.bad{color:#d0583f}
+.fleet-strip .fs-bar{grid-column:1/3;height:3px;border-radius:3px;background:rgba(127,145,165,.25);margin-top:4px;overflow:hidden}
+.fleet-strip .fs-bar i{display:block;height:100%;background:#1f8a84}
+
+/* ---- Nombre de cada máquina resaltado en una banda, con su contenido enmarcado ---- */
+.spool-machine{border:1px solid var(--border);border-radius:12px;margin:0 0 16px;overflow:hidden}
+.spool-machine>.spool-printer{margin:0;padding:8px 14px;background:var(--band);color:var(--band-text);font-size:15px;border-bottom:1px solid var(--band-line)}
+.spool-machine>.spool-slots{padding:12px}
+html body .cost-card.cost-mach>header{display:flex;justify-content:space-between;background:var(--band);color:var(--band-text);margin:-22px -22px 14px;padding:10px 14px;border-radius:12px 12px 0 0;align-items:center}
+html body .cost-card.cost-mach>header h3{color:var(--band-text);margin:0}
+html body .cost-card.cost-mach>header .muted{color:#b8c6d4;margin:0}
+
+/* ---- Barra de capas: número de capa y altura junto al deslizador; menú de clic derecho ---- */
+.layer-thumb{position:absolute;right:calc(50% + 15px);transform:translateY(50%);pointer-events:none;display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;background:#17212c;color:#fff;border:1px solid #3c5368;border-radius:6px;padding:3px 6px;z-index:3;white-space:nowrap}
+.layer-thumb b{font-size:12px}
+.layer-thumb small{font-size:10px;color:#a9d8d0}
+.layer-thumb.paused{border-color:#e69c26;box-shadow:0 0 0 2px rgba(230,156,38,.35)}
+.layer-menu{position:fixed;z-index:3000;min-width:250px;background:#17212c;color:#e8eef4;border:1px solid #3c5368;border-radius:10px;padding:5px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.layer-menu-head{font-size:11.5px;color:#9fb0c2;padding:5px 9px 6px}
+.layer-menu button{display:block;width:100%;text-align:left;background:transparent;border:0;border-radius:7px;padding:8px 10px;font-weight:500;font-size:13px;color:inherit}
+.layer-menu button:hover,.layer-menu button:focus{background:#2a6f6b;outline:none}
+
+/* ---- Tema claro «Estudio»: gris suave, sin blanco intenso ---- */
+html body.light{--band:#b9c4cf;--band-text:#16212c;--band-line:#aeb9c5}
+html body.light .sidebar{background:#1d2935;border-bottom-color:#2b3a4b}
+html body.light .sidebar .brand{color:#eef3f8}
+html body.light nav button{color:#c3cfdb;background:transparent}
+html body.light nav button:hover{background:#2a3a4b;color:#fff}
+html body.light nav button.active{background:#2a6f6b;color:#fff;border-color:#2a6f6b}
+html body.light .sidebar .header-actions button{color:#d7e1ea;background:transparent;border-color:transparent}
+html body.light .sidebar .header-actions button:hover{background:#2a3a4b}
+html body.light .sidebar .language-pick select{background:#2a3a4b;color:#eef3f8;border-color:#3c5064}
+html body.light .sidebar #top-clock,html body.light .sidebar #connection{color:#c9d5e1}
+html body.light main>header{background:#cfd6dd;border-bottom-color:#b4bfca}
+html body.light .fleet-strip button:hover{background:#c3ccd5}
+html body.light .cost-card.cost-mach>header .muted{color:#3d4b59}
+html body.light button.primary{background:#1f6f6a;border-color:#1f6f6a}
+html body.light button.primary:hover{background:#185b57}
+html body.light .layer-thumb{background:#1d2935}
+
+/* El Monitor ocupa el área sin borde (igual al estacionarlo oculto): el tema claro no debe devolverle el borde */
+html body main>.monitor-frame:not([hidden]){border-width:0}

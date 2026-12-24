@@ -1,0 +1,293 @@
+Inicio|Home|Accueil
+Mis impresoras|My printers|Mes imprimantes
+Cámaras|Cameras|Caméras
+Trabajos|Jobs|Travaux
+Historial|History|Historique
+Producción|Production|Production
+PRODUCCIÓN|PRODUCTION|PRODUCTION
+TU TALLER|YOUR WORKSHOP|VOTRE ATELIER
+IMPRESORAS|PRINTERS|IMPRIMANTES
+EN PRODUCCIÓN|IN PRODUCTION|EN PRODUCTION
+DISPONIBLES|AVAILABLE|DISPONIBLES
+FINALIZADOS|COMPLETED|TERMINÉS
+CENTRO DE OPERACIÓN|OPERATIONS CENTER|CENTRE DES OPÉRATIONS
+CONTROL DEL TALLER|WORKSHOP CONTROL|GESTION DE L’ATELIER
+MATERIAL REGISTRADO|RECORDED MATERIAL|MATÉRIAU ENREGISTRÉ
+TASA DE ÉXITO|SUCCESS RATE|TAUX DE RÉUSSITE
+TU EQUIPO · TU RED|YOUR COMPUTER · YOUR NETWORK|VOTRE ORDINATEUR · VOTRE RÉSEAU
+COSTO ESTIMADO|ESTIMATED COST|COÛT ESTIMÉ
+VISTA DEL ARCHIVO|FILE VIEW|VUE DU FICHIER
+Tu granja, conectada.|Your farm, connected.|Votre ferme, connectée.
+Tu granja, de un vistazo|Your farm at a glance|Votre ferme en un coup d’œil
+Vista conjunta de tu granja|Your farm overview|Vue d’ensemble de votre ferme
+El centro de operación de tu granja de impresión.|The operations center for your print farm.|Le centre de gestion de votre ferme d’impression.
+Hecho para tu taller|Built for your workshop|Conçu pour votre atelier
+Impresora|Printer|Imprimante
+Impresoras registradas|Registered printers|Imprimantes enregistrées
+Flota de impresoras|Printer fleet|Parc d’imprimantes
+Agregar impresora|Add printer|Ajouter une imprimante
++ Agregar impresora|+ Add printer|+ Ajouter une imprimante
+Selecciona tu impresora|Select your printer|Sélectionnez votre imprimante
+Selecciona un equipo|Select a printer|Sélectionnez une imprimante
+Selecciona una máquina y consulta sus trabajos|Select a printer to view its jobs|Sélectionnez une imprimante pour consulter ses travaux
+Selecciona una impresora para abrir su cámara, pieza y monitoreo. Toda tu flota, organizada por marca.|Select a printer to open its camera, model and monitoring. Your fleet, organized by brand.|Sélectionnez une imprimante pour afficher sa caméra, son modèle et son suivi. Votre parc, organisé par marque.
+Todas las cámaras|All cameras|Toutes les caméras
+Todas las cámaras de tu taller, sin controles ni datos de producción.|All workshop cameras, without controls or production data.|Toutes les caméras de l’atelier, sans commandes ni données de production.
+Mostrar todas|Show all|Tout afficher
+Mostrar cámara|Show camera|Afficher la caméra
+Cámara|Camera|Caméra
+Cámara (opcional)|Camera (optional)|Caméra (facultative)
+Nombre|Name|Nom
+Modelo|Model|Modèle
+Tipo de impresora|Printer type|Type d’imprimante
+Dirección IP|IP address|Adresse IP
+Puerto (opcional)|Port (optional)|Port (facultatif)
+Número de serie|Serial number|Numéro de série
+Código de acceso LAN|LAN access code|Code d’accès LAN
+Clave API (opcional)|API key (optional)|Clé API (facultative)
+Vigilancia por IA|AI monitoring|Surveillance par IA
+IA integrada|Built-in AI|IA intégrée
+Externa|External|Externe
+Automática|Automatic|Automatique
+Manual|Manual|Manuel
+Otra · registro manual|Other · manual registration|Autre · enregistrement manuel
+Cabezales físicos (opcional; vacío = automático)|Physical heads (optional; blank = automatic)|Têtes physiques (facultatif ; vide = automatique)
+Indica cabezales físicos, no bobinas ni colores. La simulación funciona también sin cámara.|Enter physical heads, not spools or colors. Simulation also works without a camera.|Indiquez les têtes physiques, pas les bobines ni les couleurs. La simulation fonctionne aussi sans caméra.
+Conexiones de tu granja|Farm connections|Connexions de votre ferme
+Configurar conexiones|Configure connections|Configurer les connexions
+Configurar|Configure|Configurer
+Configura tus equipos desde la app de Windows.|Configure your printers from the Windows app.|Configurez vos imprimantes depuis l’application Windows.
+Elige el tipo y escribe el modelo. Completa los datos que aparecen en la pantalla de tu impresora.|Choose the type and enter the model. Enter the details shown on your printer screen.|Choisissez le type et saisissez le modèle. Renseignez les données affichées sur l’écran de l’imprimante.
+Agrega las direcciones de tus impresoras|Add your printer addresses|Ajoutez les adresses de vos imprimantes
+Guardar y conectar|Save and connect|Enregistrer et connecter
+Guardar sin probar|Save without testing|Enregistrer sans tester
+Probar|Test|Tester
+Probar conexión|Test connection|Tester la connexion
+Probando…|Testing…|Test en cours…
+Conectando|Connecting|Connexion en cours
+Conectando con tu impresora…|Connecting to your printer…|Connexion à votre imprimante…
+Conexión comprobada|Connection verified|Connexion vérifiée
+Esperando conexión|Waiting for connection|En attente de connexion
+Esperando conexión con este equipo…|Waiting for this printer to connect…|En attente de connexion à cette imprimante…
+Sin imagen recibida|No image received|Aucune image reçue
+No se pudo comunicar con el servicio de datos.|Could not reach the data service.|Impossible de joindre le service de données.
+Respuesta reciente recibida|Recent response received|Réponse récente reçue
+Pendiente de prueba en tu red|Awaiting a test on your network|En attente d’un test sur votre réseau
+Panel local · tu red|Local panel · your network|Panneau local · votre réseau
+Panel local de tu PC|Local panel on your PC|Panneau local de votre ordinateur
+Panel en línea|Online panel|Panneau en ligne
+Gestión en línea|Online management|Gestion en ligne
+Gestión manual disponible|Manual management available|Gestion manuelle disponible
+Estados registrados manualmente|Manually recorded states|États enregistrés manuellement
+Con datos recientes|With recent data|Avec des données récentes
+Lecturas reales donde hay conexión|Live readings where connected|Lectures réelles lorsque connecté
+Sin conexión configurada|No connection configured|Aucune connexion configurée
+Conectar iPhone|Connect iPhone|Connecter l’iPhone
+Conectar tu iPhone|Connect your iPhone|Connecter votre iPhone
+Conecta el iPhone al mismo Wi-Fi y escanea este código con su cámara.|Connect your iPhone to the same Wi-Fi and scan this code with its camera.|Connectez votre iPhone au même Wi-Fi et scannez ce code avec sa caméra.
+PC e iPhone al mismo tiempo|PC and iPhone at the same time|Ordinateur et iPhone simultanément
+El enlace da acceso a tu taller. Si cambia la IP de esta PC, vuelve a escanear el QR. Cerrar la aplicación detiene el acceso del teléfono.|The link grants access to your workshop. If this PC’s IP changes, scan the QR code again. Closing the app stops phone access.|Le lien donne accès à votre atelier. Si l’adresse IP de l’ordinateur change, scannez à nouveau le code QR. Fermer l’application arrête l’accès du téléphone.
+Nuevo trabajo|New job|Nouveau travail
+＋ Nuevo trabajo|＋ New job|＋ Nouveau travail
+Guardar trabajo|Save job|Enregistrer le travail
+Editar trabajo|Edit job|Modifier le travail
+Ver trabajos|View jobs|Voir les travaux
+Próximos trabajos|Upcoming jobs|Travaux à venir
+Nombre del trabajo|Job name|Nom du travail
+Buscar trabajo|Search jobs|Rechercher un travail
+Buscar en historial|Search history|Rechercher dans l’historique
+Buscar impresora|Find printer|Rechercher une imprimante
+Estado|Status|État
+Todos|All|Tous
+En espera|Queued|En attente
+En impresión|Printing|En impression
+En producción|In production|En production
+En pausa|Paused|En pause
+Finalizado|Completed|Terminé
+Finalizados|Completed|Terminés
+Fallido|Failed|Échec
+Fallidos|Failed|Échecs
+Material|Material|Matériau
+Sin material|No material|Aucun matériau
+Notas|Notes|Notes
+Color de referencia|Reference color|Couleur de référence
+Material estimado (g)|Estimated material (g)|Matériau estimé (g)
+Duración estimada (horas)|Estimated duration (hours)|Durée estimée (heures)
+Precio del material (CA$/kg)|Material price (CA$/kg)|Prix du matériau (CA$/kg)
+Costo máquina (CA$/hora)|Machine cost (CA$/hour)|Coût machine (CA$/heure)
+Costo estimado|Estimated cost|Coût estimé
+Progreso registrado (%)|Recorded progress (%)|Progression enregistrée (%)
+Impresiones anteriores de cada equipo|Previous prints for each printer|Impressions précédentes de chaque imprimante
+Sesiones detectadas en la máquina|Sessions detected on the printer|Sessions détectées sur l’imprimante
+Estadísticas de los trabajos cerrados. Los costos usan gramos y horas registrados; no incluyen impuestos.|Statistics for closed jobs. Costs use recorded grams and hours; taxes are excluded.|Statistiques des travaux terminés. Les coûts utilisent les grammes et heures enregistrés ; taxes exclues.
+Cancelar|Cancel|Annuler
+Cerrar|Close|Fermer
+Aceptar|Accept|Accepter
+Guardar|Save|Enregistrer
+Eliminar|Delete|Supprimer
+Eliminar equipo|Delete printer|Supprimer l’imprimante
+Editar|Edit|Modifier
+Actualizar|Refresh|Actualiser
+↻ Actualizar|↻ Refresh|↻ Actualiser
+Descargar diagnóstico|Download diagnostics|Télécharger le diagnostic
+Exportar lectura|Export readings|Exporter les lectures
+Diagnóstico|Diagnostics|Diagnostic
+Diagnóstico del envío automático|Automatic transfer diagnostics|Diagnostic du transfert automatique
+Sin diagnóstico iniciado|No diagnostics started|Aucun diagnostic démarré
+Registrar próximo envío (120 s)|Record next transfer (120 s)|Enregistrer le prochain transfert (120 s)
+El informe contiene rutas locales de los archivos candidatos.|The report contains local paths of candidate files.|Le rapport contient les chemins locaux des fichiers candidats.
+Exportar respaldo|Export backup|Exporter une sauvegarde
+Importar respaldo|Import backup|Importer une sauvegarde
+Respaldo de tus trabajos|Job backup|Sauvegarde de vos travaux
+Calibración por pesaje|Weight calibration|Étalonnage par pesée
+Calibración del consumo|Consumption calibration|Étalonnage de la consommation
+Pesos completos de pieza y residuos para ajustar el consumo.|Complete part and waste weights to adjust consumption.|Poids complets de la pièce et des déchets pour ajuster la consommation.
+Pieza (g)|Part (g)|Pièce (g)
+Purgas fuera de la torre (g)|Purges outside the tower (g)|Purges hors de la tour (g)
+Torre completa (g)|Complete tower (g)|Tour complète (g)
+Soportes y otros residuos (g)|Supports and other waste (g)|Supports et autres déchets (g)
+Guardar y evaluar perfil|Save and evaluate profile|Enregistrer et évaluer le profil
+Exportar perfil para instalación|Export installation profile|Exporter le profil d’installation
+Pieza en construcción|Part in progress|Pièce en cours
+Obtener archivo de la impresora|Get file from printer|Obtenir le fichier de l’imprimante
+Seguir trabajo|Follow job|Suivre le travail
+Seleccionar .gcode|Select .gcode|Sélectionner un fichier .gcode
+Sin archivo|No file|Aucun fichier
+Visualiza la pieza|View the part|Visualiser la pièce
+Cargar G-code|Load G-code|Charger le G-code
+PIEZA / G-CODE · SIMULACIÓN|PART / G-CODE · SIMULATION|PIÈCE / G-CODE · SIMULATION
+Demo / volver al seguimiento|Demo / return to tracking|Démo / revenir au suivi
+Abrir vista|Open view|Ouvrir la vue
+Restablecer vista|Reset view|Réinitialiser la vue
+Ver pieza|View part|Voir la pièce
+Excluir zonas IA|Exclude AI areas|Exclure des zones de l’IA
+Configurar cama / cámara|Configure bed / camera|Configurer plateau / caméra
+Calibrar cámara|Calibrate camera|Étalonner la caméra
+Opciones de revisión|Inspection options|Options d’inspection
+Revisión visual por capas|Visual layer inspection|Inspection visuelle par couche
+Descargar diagnóstico de cámara y avisos|Download camera and notice diagnostics|Télécharger le diagnostic caméra et messages
+Comparar cámara directa|Compare direct camera|Comparer la caméra directe
+Comprobar IA con la cámara|Test AI with camera|Tester l’IA avec la caméra
+Sin dato confirmado|No confirmed data|Aucune donnée confirmée
+sin dato confirmado|no confirmed data|aucune donnée confirmée
+Sin total calculable|No calculable total|Total non calculable
+Preparación: esperando evidencia nativa de primera deposición|Preparation: waiting for native deposition evidence|Préparation : attente de preuves natives du premier dépôt
+Espagueti: sin análisis reciente|Spaghetti: no recent analysis|Spaghetti : aucune analyse récente
+Espagueti: IA analizando imágenes|Spaghetti: AI analyzing images|Spaghetti : analyse des images par l’IA
+Esperando datos recientes de una impresión activa|Waiting for recent active-print data|En attente de données récentes d’une impression active
+Temperaturas|Temperatures|Températures
+Elemento|Element|Élément
+Actual|Actual|Actuelle
+Objetivo|Target|Cible
+Cama|Bed|Plateau
+Cabezal T1|Head T1|Tête T1
+Cabezal T2|Head T2|Tête T2
+Cabezal T3|Head T3|Tête T3
+Cabezal T4|Head T4|Tête T4
+Cámara térmica|Heated chamber|Enceinte chauffée
+Manteniendo temperatura|Holding temperature|Maintien en température
+Calentando|Heating|Chauffage
+Enfriando|Cooling|Refroidissement
+Ajustando objetivo|Adjusting target|Ajustement de la cible
+Haz clic en los botones de Objetivo para editar las temperaturas.|Click Target buttons to edit temperatures.|Cliquez sur les boutons Cible pour modifier les températures.
+Ventilación de capa|Part cooling|Refroidissement de la pièce
+Ventilador de capa|Part cooling fan|Ventilateur de refroidissement
+Ventilador de capa · cabezal T1|Part cooling fan · head T1|Ventilateur de refroidissement · tête T1
+Porcentaje reportado; haz clic para editar. El G-code puede volver a cambiarlo.|Reported percentage; click to edit. G-code may change it again.|Pourcentage rapporté ; cliquez pour modifier. Le G-code peut le modifier à nouveau.
+AVANCE DEL TRABAJO|JOB PROGRESS|PROGRESSION DU TRAVAIL
+Transcurrido|Elapsed|Écoulé
+Restante|Remaining|Restant
+Capa|Layer|Couche
+Slot reportado|Reported slot|Emplacement rapporté
+Consumo parcial estimado|Estimated partial consumption|Consommation partielle estimée
+MATERIALES EN LA MÁQUINA|MATERIALS IN PRINTER|MATÉRIAUX DANS L’IMPRIMANTE
+Lectura actual|Current reading|Lecture actuelle
+Última lectura guardada|Last saved reading|Dernière lecture enregistrée
+REPORTADO|REPORTED|RAPPORTÉ
+Consumo parcial · faltan intervalos verificados|Partial consumption · some intervals are unverified|Consommation partielle · certains intervalles ne sont pas vérifiés
+La impresora no reporta un slot seleccionado.|The printer does not report a selected slot.|L’imprimante ne rapporte aucun emplacement sélectionné.
+Ocultar monitoreo|Hide monitoring|Masquer le suivi
+Mostrar monitoreo|Show monitoring|Afficher le suivi
+Alcance de detección y pruebas|Detection scope and tests|Portée de détection et tests
+Vigilancia pendiente|Monitoring pending|Surveillance en attente
+Pausar|Pause|Mettre en pause
+Reanudar|Resume|Reprendre
+Atender alerta|Acknowledge alert|Acquitter l’alerte
+Alerta atendida|Alert acknowledged|Alerte acquittée
+Descargar captura|Download snapshot|Télécharger la capture
+Mostrar captura|Show snapshot|Afficher la capture
+Cerrar captura|Close snapshot|Fermer la capture
+No hay alertas activas|No active alerts|Aucune alerte active
+Sincronía|Synchronization|Synchronisation
+Comparación visual|Visual comparison|Comparaison visuelle
+Dimensiones|Dimensions|Dimensions
+awaiting-viewer|Waiting for the viewer|En attente du visualiseur
+waiting-file|Waiting for the file|En attente du fichier
+unbound-file|File not linked to this job|Fichier non lié à ce travail
+viewer-stale|Viewer report expired|Rapport du visualiseur périmé
+fetching|Retrieving file|Récupération du fichier
+queued|Queued for analysis|Analyse en attente
+parsing|Reading toolpaths|Lecture des trajectoires
+timing|Planning motion timing|Calcul des durées de mouvement
+phase-plan|Identifying print phases|Identification des phases d’impression
+ready|Ready|Prêt
+error|Error|Erreur
+waiting|Waiting|En attente
+registration-pending|Waiting for a visible bed reference|En attente d’une référence visible du plateau
+calibration-required|Calibration required|Étalonnage requis
+monitoring|Monitoring|Surveillance
+confirming|Confirming evidence|Confirmation des preuves
+anomaly|Anomaly|Anomalie
+permission-required|Internet permission required in preferences|Autorisation Internet requise dans les préférences
+reference-available|Official reference available|Référence officielle disponible
+unsupported-source|No verified documentation source|Aucune source de documentation vérifiée
+unavailable|Unavailable|Indisponible
+Consultando versión…|Checking version…|Vérification de la version…
+Es un registro manual; no envía instrucciones a la impresora.|This is a manual record; it sends no instructions to the printer.|Il s’agit d’un enregistrement manuel ; aucune instruction n’est envoyée à l’imprimante.
+con datos recientes|with recent data|avec des données récentes
+en el historial|in history|dans l’historique
+en tu taller|in your workshop|dans votre atelier
+máquinas.|printers.|imprimantes.
+trabajos activos|active jobs|travaux actifs
+. Espera a que termine y abre la aplicación desde su acceso directo.|. Wait for it to finish and open the app using its shortcut.|. Attendez la fin et ouvrez l’application depuis son raccourci.
+Para ver temperaturas, progreso y cámaras reales, abre el panel local en tu PC.|To see live temperatures, progress and cameras, open the local panel on your PC.|Pour voir les températures, la progression et les caméras réelles, ouvrez le panneau local sur votre ordinateur.
+Inicia el registro y envía una impresión normalmente desde Flash Studio en esta PC. Observa archivos temporales durante 120 segundos. Después descarga el informe.|Start recording and send a print normally from Flash Studio on this PC. Temporary files are observed for 120 seconds. Then download the report.|Démarrez l’enregistrement et envoyez normalement une impression depuis Flash Studio sur cet ordinateur. Les fichiers temporaires sont observés pendant 120 secondes. Téléchargez ensuite le rapport.
+El perfil contiene coeficientes y estadísticas compactas, sin el historial de pesajes. Coloca perfil_consumo.json junto a COMPILAR_EXE.bat antes de compilar para otra PC.|The profile contains coefficients and compact statistics, without weighing history. Place perfil_consumo.json beside COMPILAR_EXE.bat before building for another PC.|Le profil contient des coefficients et des statistiques compactes, sans historique des pesées. Placez perfil_consumo.json à côté de COMPILAR_EXE.bat avant de compiler pour un autre ordinateur.
+Exporta tus registros para trasladarlos entre el panel local y el panel en línea. Importar combina los registros por su identificador.|Export records to move them between the local and online panels. Import merges records by their identifier.|Exportez vos données pour les transférer entre les panneaux local et en ligne. L’importation fusionne les enregistrements selon leur identifiant.
+Pesa todo el material del trabajo, una sola vez por categoría, sin carrete. Para mezclas de distintos materiales se guarda la comparación, pero no se aprende un factor por material con pesos agregados.|Weigh all job material once per category, without the spool. For mixed materials the comparison is saved, but combined weights cannot determine a factor for each material.|Pesez tout le matériau du travail une seule fois par catégorie, sans bobine. Pour les mélanges, la comparaison est conservée, mais des poids regroupés ne permettent pas d’établir un facteur par matériau.
+Los datos en vivo se consultan en el panel local. El panel en línea y el local guardan registros separados: usa los respaldos para trasladar trabajos. No hay sincronización automática ni acceso remoto a tus máquinas.|Live data is viewed in the local panel. Local and online panels keep separate records: use backups to transfer jobs. There is no automatic synchronization or remote printer access.|Les données en direct sont consultées dans le panneau local. Les panneaux local et en ligne conservent des données séparées : utilisez les sauvegardes pour transférer les travaux. Il n’y a ni synchronisation automatique ni accès distant aux imprimantes.
+PC e iPhone comparten los mismos datos y cámaras. Mantén Imaquina Print abierto en Windows; puedes minimizarlo. Si Windows solicita acceso de red, permite redes privadas.|PC and iPhone share the same data and cameras. Keep Imaquina Print open on Windows; you can minimize it. If Windows requests network access, allow private networks.|L’ordinateur et l’iPhone partagent les mêmes données et caméras. Gardez Imaquina Print ouvert sous Windows ; vous pouvez le réduire. Si Windows demande un accès réseau, autorisez les réseaux privés.
+Carga el G-code exacto de este trabajo. Se vincula al nombre de la impresión activa al cargarlo. El avance es estimado por porcentaje; en equipos con capas fiables puede seguir la capa reportada. Arrastra para girar. La boquilla animada recorre las trayectorias del archivo. Su posición es simulada: no comprueba la extrusión ni representa la posición real. Usa Reproducir / detener para una demostración local a velocidad ×30.|Load this job’s exact G-code. It is linked to the active print name when loaded. Progress is estimated from percentage; reliable layer telemetry can follow the reported layer. Drag to rotate. The animated nozzle follows file paths. Its position is simulated: it does not verify extrusion or represent exact physical position. Use Play / stop for a local ×30 demonstration.|Chargez le G-code exact de ce travail. Il est lié au nom de l’impression active lors du chargement. La progression est estimée par pourcentage ; une télémétrie fiable peut suivre la couche rapportée. Faites glisser pour tourner. La buse animée suit les trajectoires du fichier. Sa position est simulée : elle ne vérifie pas l’extrusion et ne représente pas une position physique exacte. Utilisez Lecture / arrêt pour une démonstration locale à vitesse ×30.
+La torre previamente observada desapareció de su posición prevista|The previously observed tower disappeared from its expected position|La tour précédemment observée a disparu de sa position prévue
+Material impreso previamente observado desapareció o se desplazó|Previously observed printed material disappeared or moved|Du matériau imprimé précédemment observé a disparu ou s’est déplacé
+Preparación: sin evidencia nativa de primera deposición|Preparation: no native first-deposition evidence|Préparation : aucune preuve native du premier dépôt
+Esperando imagen y capa recientes|Waiting for a recent image and layer reading|En attente d’une image et d’une lecture de couche récentes
+Esperando G-code del trabajo actual|Waiting for the current job’s G-code|En attente du G-code du travail actuel
+Calibra la cámara una vez para comparar las capas|Calibrate the camera once to compare layers|Étalonnez la caméra une fois pour comparer les couches
+La primera capa debe terminar antes de comparar|The first layer must finish before comparison|La première couche doit être terminée avant la comparaison
+Cama parcialmente oculta: se necesitan al menos tres esquinas observables|Bed partly hidden: at least three visible corners are required|Plateau partiellement masqué : au moins trois coins visibles sont nécessaires
+Esperando dos imágenes con una referencia estable de cama|Waiting for two images with a stable bed reference|En attente de deux images avec une référence de plateau stable
+Comparación de capas no disponible; detector original activo|Layer comparison unavailable; original detector active|Comparaison des couches indisponible ; détecteur original actif
+Objeto o material nuevo fuera de las trayectorias previstas en la cama|New object or material outside expected bed paths|Nouvel objet ou matériau hors des trajectoires prévues sur le plateau
+Material desplazado o protuberancia fuera del volumen previsto hasta la capa actual; revisa la zona marcada|Displaced material or protrusion outside the volume expected through the current layer; inspect the marked area|Matériau déplacé ou protubérance hors du volume prévu jusqu’à la couche actuelle ; vérifiez la zone marquée
+Falta un soporte visible previsto en su posición del G-code; puede haberse desprendido o desplazado|An expected visible support is missing from its G-code position; it may have detached or moved|Un support visible prévu est absent de sa position G-code ; il peut s’être décollé ou déplacé
+Capa terminada comparada: sin anomalía visual suficiente|Completed layer compared: insufficient visual evidence of an anomaly|Couche terminée comparée : preuves visuelles insuffisantes d’une anomalie
+Activa acceso LAN / desarrollador y copia la IP. El puerto se comprueba automáticamente; la clave API solo hace falta si el servidor la exige.|Enable LAN / developer access and copy the IP. The port is checked automatically; an API key is needed only if the server requires it.|Activez l’accès LAN / développeur et copiez l’adresse IP. Le port est vérifié automatiquement ; une clé API est nécessaire seulement si le serveur l’exige.
+Conecta el equipo a tu red. Se comprueba su servidor Moonraker. La cámara requiere una URL JPEG / MJPEG local.|Connect the printer to your network. Its Moonraker server is checked. The camera needs a local JPEG / MJPEG URL.|Connectez l’imprimante à votre réseau. Son serveur Moonraker est vérifié. La caméra nécessite une URL JPEG / MJPEG locale.
+Conexión al servidor Klipper / Moonraker de tu instalación. Usa su IP, no una dirección de servicios en la nube.|Connect to your installation’s Klipper / Moonraker server. Use its IP, not a cloud service address.|Connectez-vous au serveur Klipper / Moonraker de votre installation. Utilisez son adresse IP, pas celle d’un service infonuagique.
+Copia IP, número de serie y código LAN. Se conservan las lecturas independientes de cabezales cuando el firmware las reporta.|Copy the IP, serial number and LAN code. Separate head readings are preserved when reported by firmware.|Copiez l’adresse IP, le numéro de série et le code LAN. Les lectures distinctes des têtes sont conservées lorsque le micrologiciel les rapporte.
+Copia IP, número de serie y código de acceso LAN de la pantalla. Cámara opcional según el equipo.|Copy the IP, serial number and LAN access code from the screen. Camera availability depends on the printer.|Copiez l’adresse IP, le numéro de série et le code LAN affichés à l’écran. La caméra est facultative selon l’imprimante.
+El adaptador Bambu LAN todavía no está implementado. Este perfil permite identificar el equipo, sin prometer telemetría o pausa por IA.|The Bambu LAN adapter is not implemented yet. This profile identifies the printer without promising telemetry or AI pause.|L’adaptateur Bambu LAN n’est pas encore implémenté. Ce profil identifie l’imprimante sans promettre de télémétrie ni de pause par IA.
+El protocolo TCP antiguo todavía no está implementado. Este perfil no usa FlashForge HTTP.|The legacy TCP protocol is not implemented yet. This profile does not use FlashForge HTTP.|L’ancien protocole TCP n’est pas encore implémenté. Ce profil n’utilise pas FlashForge HTTP.
+El protocolo nativo SDCP / MQTT todavía no está implementado. Registro sin conexión.|The native SDCP / MQTT protocol is not implemented yet. Offline registration only.|Le protocole natif SDCP / MQTT n’est pas encore implémenté. Enregistrement hors ligne uniquement.
+En la pantalla: Ajustes → Red / modo LAN. Copia IP, número de serie y código de acceso. La cámara se detecta automáticamente.|On the screen: Settings → Network / LAN mode. Copy the IP, serial number and access code. The camera is detected automatically.|À l’écran : Paramètres → Réseau / mode LAN. Copiez l’adresse IP, le numéro de série et le code d’accès. La caméra est détectée automatiquement.
+Monitoreo experimental del firmware original. La conexión y los campos dependen del firmware; no admite pausa automática por IA.|Experimental monitoring of stock firmware. Connection and fields depend on firmware; automatic AI pause is not supported.|Surveillance expérimentale du micrologiciel d’origine. La connexion et les champs dépendent du micrologiciel ; la pause automatique par IA n’est pas prise en charge.
+Para equipos con Moonraker ya habilitado. Esta opción no instala ni modifica firmware.|For printers with Moonraker already enabled. This option does not install or modify firmware.|Pour les imprimantes où Moonraker est déjà activé. Cette option n’installe ni ne modifie le micrologiciel.
+Para una instalación compatible de Moonraker. IP del servidor y clave API si está protegida.|For a compatible Moonraker installation. Use the server IP and an API key if protected.|Pour une installation Moonraker compatible. Utilisez l’adresse IP du serveur et une clé API si l’accès est protégé.
+PrusaLink directo todavía no está implementado en esta versión. Puede registrarse sin conexión o usar un servidor OctoPrint compatible ya instalado.|Direct PrusaLink is not implemented in this version. Register offline or use an existing compatible OctoPrint server.|PrusaLink direct n’est pas implémenté dans cette version. Enregistrez hors ligne ou utilisez un serveur OctoPrint compatible déjà installé.
+Requiere que Moonraker esté disponible en el equipo. Introduce la IP; se comprueban puertos habituales.|Moonraker must be available on the printer. Enter the IP; common ports are checked.|Moonraker doit être disponible sur l’imprimante. Saisissez l’adresse IP ; les ports habituels sont vérifiés.
+Sin conexión de red ni vigilancia automática de impresión.|No network connection or automatic print monitoring.|Sans connexion réseau ni surveillance automatique des impressions.
+Solo con Rinkhals / Moonraker instalado y accesible. El firmware original no usa este adaptador.|Only with Rinkhals / Moonraker installed and accessible. Stock firmware does not use this adapter.|Uniquement avec Rinkhals / Moonraker installé et accessible. Le micrologiciel d’origine n’utilise pas cet adaptateur.
+Solo si el firmware expone Moonraker. La prueba verifica el servicio antes de guardar.|Only if firmware exposes Moonraker. The test verifies the service before saving.|Uniquement si le micrologiciel expose Moonraker. Le test vérifie le service avant l’enregistrement.
+Usa la IP del servidor OctoPrint y su clave API. No es una conexión directa al firmware de todas las impresoras.|Use the OctoPrint server IP and API key. This is not a direct firmware connection for every printer.|Utilisez l’adresse IP du serveur OctoPrint et sa clé API. Ce n’est pas une connexion directe au micrologiciel de toutes les imprimantes.
+Usa la IP del servidor RatOS / Moonraker. La configuración del firmware determina las herramientas disponibles.|Use the RatOS / Moonraker server IP. Firmware configuration determines available tools.|Utilisez l’adresse IP du serveur RatOS / Moonraker. La configuration du micrologiciel détermine les outils disponibles.

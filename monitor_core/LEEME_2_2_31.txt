@@ -1,0 +1,11 @@
+IMAQUINA PRINT 2.2.31 - BASE FUNCIONAL 2.2.28
+
+Corregido: captura de G-code temporal de FlashStudio, separación de máquinas, archivos inválidos y compatibilidad del contador 89/90. No cambia visor, geometría, seguimiento ni cambios de cabezal.
+
+Detector nativo: añade hasta tres revisiones pequeñas de detalle cuando la imagen completa no supera el umbral. Todas deben ser confirmadas por el modelo ONNX, con su caja sobre el detalle propuesto. Conserva umbral, exclusiones y ruta de alertas/pausa. Comprobado con tu imagen: detecta el filamento rojo y respeta su exclusión. Recortes de control de la zona blanca y cama vacía sin alerta; no equivalen a validar todas las impresiones sanas. Esta comprobación no garantiza detectar todas las fallas, colores o posiciones.
+
+VELOCIDAD PENDIENTE: no se encontró otra lectura real confirmada cuando la Creator devuelve currentPrintSpeed=0 mientras imprime. Esta entrega no corrige ese caso y no inventa mm/s a partir del porcentaje o del G-code. La lectura de velocidad conserva el código de 2.2.28.
+
+Actualización: conserva equipos registrados y datos. Cierra Imaquina Print antes de ejecutar el EXE. El EXE abre el instalador gráfico y compila en Windows. Revisa que la aplicación indique 2.2.31. No probado aquí en Windows ni con impresoras físicas.
+
+ALCANCE DE ESTA ENTREGA: los doce puntos conservados enumerados en Registro_de_aprobaciones.md, más captura automática y detalle de espagueti. Se conserva el código aprobado; no equivale a una prueba física nueva de cada función. No incluye recuperación comprobada de velocidad150, cuerpo extraño blanco ni cámara sin retraso.

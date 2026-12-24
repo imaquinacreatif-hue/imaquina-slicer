@@ -1,0 +1,20 @@
+{
+  "version": "2.2.62",
+  "base": "2.2.61",
+  "fullSha256": "e46a25e33ab1d4d6785a02ba75bd4d4a9b983638e7d3de4f2a74560dae7ec6b2",
+  "payloadSha256": "0ca6dbbb77c3c22624b4bbb9f85e0a0a87ce19b595fc88f6ddc815e0ec477de1",
+  "reconstructionVerified": true,
+  "windowsExecutionVerified": false,
+  "files": [
+    {
+      "name": "Imaquina_Print_2_2_62_Instalar.exe",
+      "bytes": 350009589,
+      "sha256": "412dbe459db67b41848bdf951852b30f371dbbb1d078c446d122559285ba3b71"
+    },
+    {
+      "name": "Imaquina_Print_2_2_62_Datos.bin",
+      "bytes": 352835843,
+      "sha256": "a7a6ba40ddf6c04ae7093db48b3ad2907febb93e59fb7f8bb92fc3a91b21a66e"
+    }
+  ]
+}

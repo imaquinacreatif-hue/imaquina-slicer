@@ -1,0 +1,100 @@
+{
+  "version": "2.2.44",
+  "layers": 93,
+  "segments": 73348,
+  "geometryUnchangedFrom43": true,
+  "trueToolChanges": 5,
+  "addedSeconds": 9.999999999998863,
+  "stationarySecondsPerPickup": 2,
+  "internalToolIds": [
+    1,
+    0
+  ],
+  "visibleLabels": [
+    "T2",
+    "T1"
+  ],
+  "changes": [
+    {
+      "from": 1,
+      "to": 0,
+      "start": 1096.2645053500914,
+      "end": 1105.2645053500914,
+      "seconds": 7,
+      "section": 86,
+      "z": 17.85,
+      "source": "gcode-profile",
+      "pickupSeconds": 2,
+      "pickupSource": "user-observed",
+      "pickupStart": 1100.931172016758,
+      "pickupEnd": 1102.931172016758,
+      "purgeEnd": 1111.0574495969538,
+      "layerIndex": 86
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "start": 1113.6627545775048,
+      "end": 1122.6627545775048,
+      "seconds": 7,
+      "section": 87,
+      "z": 18.05,
+      "source": "gcode-profile",
+      "pickupSeconds": 2,
+      "pickupSource": "user-observed",
+      "pickupStart": 1118.3294212441713,
+      "pickupEnd": 1120.3294212441713,
+      "purgeEnd": 1128.5184201653974,
+      "layerIndex": 87
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "start": 1154.2106546625917,
+      "end": 1163.2106546625917,
+      "seconds": 7,
+      "section": 88,
+      "z": 18.25,
+      "source": "gcode-profile",
+      "pickupSeconds": 2,
+      "pickupSource": "user-observed",
+      "pickupStart": 1158.8773213292582,
+      "pickupEnd": 1160.8773213292582,
+      "purgeEnd": 1169.051082733281,
+      "layerIndex": 88
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "start": 1184.9028505912245,
+      "end": 1193.9028505912245,
+      "seconds": 7,
+      "section": 89,
+      "z": 18.45,
+      "source": "gcode-profile",
+      "pickupSeconds": 2,
+      "pickupSource": "user-observed",
+      "pickupStart": 1189.569517257891,
+      "pickupEnd": 1191.569517257891,
+      "purgeEnd": 1199.7414737632973,
+      "layerIndex": 89
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "start": 1215.5853030865178,
+      "end": 1224.5853030865178,
+      "seconds": 7,
+      "section": 90,
+      "z": 18.65,
+      "source": "gcode-profile",
+      "pickupSeconds": 2,
+      "pickupSource": "user-observed",
+      "pickupStart": 1220.2519697531843,
+      "pickupEnd": 1222.2519697531843,
+      "purgeEnd": 1230.3915806667135,
+      "layerIndex": 90
+    }
+  ],
+  "limitations": "Replay of supplied G-code; actual printer not physically exercised"
+}

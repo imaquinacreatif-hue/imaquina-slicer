@@ -1,0 +1,65 @@
+{
+  "base": "0.1.0-alpha.14",
+  "version": "0.1.0-alpha.15",
+  "authorization": "Solicitud expresa: entrega completa con cambios necesarios para seguimiento y cambios de cabezal U1; usar G-code y diagnóstico aportados.",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "b9c587c983b602e20542072eeecc9b2e91c1af8bca825c1500670dff4f4dfc6a",
+      "after": "8791758ba5ea76243ebee0fb85f578d1bf82b3731eae6f71797067c09f2c95f7"
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "24c91d1e770372c2d85550967811e14ee3faef0c5b49170c50d5019b419d354b",
+      "after": "3352fe0a36d4e11baca326826a3a9b6a9310e4ca11a5b4e2642bd39d5d92d86f"
+    },
+    {
+      "path": "machine_scenes.js",
+      "before": "e7ced3fabe9a5a2ad0a37f5e5dda2727d2b6f01df2f6c98646bfe6cd99cdb856",
+      "after": "fcf9e882f56129027e51fa63d4d4a0aeb2c321cc04a1d540aa4899980436eb21"
+    },
+    {
+      "path": "motion_live.js",
+      "before": "4e4bc412e688d98559ca6cb516cf935d577a205f83ae35a821c1c593a1ce07f1",
+      "after": "df8a38c192769eecd677c43c297da233dfb8fc4902ebe6d16864977c2146fa4f"
+    },
+    {
+      "path": "protocol_reference/machine_scenes.js",
+      "before": "e7ced3fabe9a5a2ad0a37f5e5dda2727d2b6f01df2f6c98646bfe6cd99cdb856",
+      "after": "fcf9e882f56129027e51fa63d4d4a0aeb2c321cc04a1d540aa4899980436eb21"
+    },
+    {
+      "path": "protocol_reference/motion_live.js",
+      "before": "4e4bc412e688d98559ca6cb516cf935d577a205f83ae35a821c1c593a1ce07f1",
+      "after": "df8a38c192769eecd677c43c297da233dfb8fc4902ebe6d16864977c2146fa4f"
+    },
+    {
+      "path": "protocol_reference/snapmaker_u1_live.js",
+      "before": "32827e2221a9f25762b635a82e0cd7cc81ba101d9b1a84b31d5f9c1679628d9b",
+      "after": "4573d65ce431d8144a1ce6c7392c4ca33dcc7ca370ae1e623a7a530eec9c3115"
+    },
+    {
+      "path": "protocol_reference/u1_motion_smoothing.js",
+      "before": "7b920281b84f71ef919351c02bfcf8889d719b4b0951fa71fcbe240977cb5c0a",
+      "after": "9e1f63bcad1def77f00e97f62a6a6f57c9c4c47037168ec603b3e46d5a078304"
+    },
+    {
+      "path": "release_info.py",
+      "before": "713ade3025aabb2a358c67c0bdda29d17c33bd8e1662d888e214c3643505d07e",
+      "after": "6c9aa7e855ed2122a5f2a441f3f979e2fb95fa8472200e64537a7f300edc6064"
+    },
+    {
+      "path": "snapmaker_u1_live.js",
+      "before": "32827e2221a9f25762b635a82e0cd7cc81ba101d9b1a84b31d5f9c1679628d9b",
+      "after": "4573d65ce431d8144a1ce6c7392c4ca33dcc7ca370ae1e623a7a530eec9c3115"
+    },
+    {
+      "path": "u1_motion_smoothing.js",
+      "before": "7b920281b84f71ef919351c02bfcf8889d719b4b0951fa71fcbe240977cb5c0a",
+      "after": "9e1f63bcad1def77f00e97f62a6a6f57c9c4c47037168ec603b3e46d5a078304"
+    }
+  ],
+  "newModules": [],
+  "physicalVerified": false,
+  "windowsVerified": false
+}

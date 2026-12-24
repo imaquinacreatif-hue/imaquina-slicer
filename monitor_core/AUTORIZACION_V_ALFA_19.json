@@ -1,0 +1,45 @@
+{
+  "base": "0.1.0-alpha.18",
+  "version": "0.1.0-alpha.19",
+  "authorization": "Reporte del propietario: después de apagar y encender PC, ambas impresoras dejan de conectar; escaneo las encuentra pero obliga a reiniciar/repetir acceso. Debe reconectar al arranque conservando registros.",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "80f9da27272f4eb84c6c692d8c68ac829e0d2cc1109bc3d87c88d179331dbb94",
+      "after": "ebb56076252be624aacfce792755f78b4456b8d6e9fbb6a69f5e8a79420d38f3"
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "d4e87ffe60534725b16ef993626e04c6516fea5f5f065c347355f240f797b77f",
+      "after": "4042f11e49bdeb31fe50ad56bd3867853a7eed6ea933aecc98b57d86475dd75e"
+    },
+    {
+      "path": "network_recovery.py",
+      "before": "342b770e1e74b73a9077e2fd3ea2d4bd401d09186bafa077e6e3a85aabf95349",
+      "after": "afd2070dfaa7810f2240a133ae53e1a9fef412476eceb0e7962ede37e48a3e9c"
+    },
+    {
+      "path": "panel.html",
+      "before": "f8699a781eb6ae67af6974980b63112a1b502dccda9333af6637594de49228d0",
+      "after": "fedaa182479383aa522b7d589cf5704f135d33220b2ad3b3c9764b9ab3dfa743"
+    },
+    {
+      "path": "printer_discovery.py",
+      "before": "c68f33d6bd5185fa08433f72a70c77c648f8b21cb3edfafa56da774d445bd592",
+      "after": "c97e3db4ce6cdf6949553ac8873981917fe541f3985653fbd71b4dcbc377a055"
+    },
+    {
+      "path": "protocol_reference/panel.html",
+      "before": "f8699a781eb6ae67af6974980b63112a1b502dccda9333af6637594de49228d0",
+      "after": "fedaa182479383aa522b7d589cf5704f135d33220b2ad3b3c9764b9ab3dfa743"
+    },
+    {
+      "path": "release_info.py",
+      "before": "e3ff7f1daa71b0a10eaf9f78140a20547f8d378377692e36c453d12bd035a659",
+      "after": "daf5780983a5b336b748d1d419ae8ab03a8da9abac52703d566159410c767e51"
+    }
+  ],
+  "newModules": [],
+  "windowsVerified": false,
+  "physicalVerified": false
+}

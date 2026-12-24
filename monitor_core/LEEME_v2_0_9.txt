@@ -1,0 +1,16 @@
+IMAQUINA PRINT 2.0.9 — PRUEBA SUPERVISADA DE ALERTAS
+
+Compila con COMPILAR_EXE.bat. Instala salida/Imaquina_Print_Setup.exe tras cerrar Imaquina Print. Conserva la configuración y los datos de AppData. No requiere reinstalar el detector Docker.
+
+En Impresoras, abre Alcance de detección y pruebas, debajo de la barra de progreso. Activa el sonido con el botón del panel, por separado en PC e iPhone.
+
+El botón Probar alertas y pausa exige impresión activa, telemetría reciente, IA con análisis reciente y ausencia de una alerta pendiente. Confirma estar físicamente junto a la impresora: la pausa es REAL. Solo afecta a la impresora seleccionada y al trabajo actual.
+
+Prueba 1: inicia y pulsa Atender alerta antes de 9 segundos. Debe continuar imprimiendo.
+Prueba 2: inicia nuevamente y no atiendas. Debe alertar al iniciar, a los 3 y a los 6 segundos; a los 9 segundos solicita una pausa. Espera la confirmación física y el estado pausado. Luego reanuda manualmente.
+
+Las alertas se identifican como PRUEBA SIMULADA. El mismo reloj y adaptador procesan la pausa. Nunca cancela. Cambiar de trabajo o desactivar vigilancia cierra la prueba. Reiniciar el programa borra la prueba temporal; no persiste incidentes de prueba ni modifica calibraciones.
+
+Esta prueba NO evalúa la precisión del modelo, ni los dos análisis de alta confianza previos a una detección real. El detector actual reconoce posibles fallas tipo spaghetti; las demás categorías aún no están validadas.
+
+Validación de desarrollo: pruebas automáticas del reloj, confirmación requerida, bloqueo por datos antiguos, cambio de trabajo y análisis no disponible. No se ha compilado ni ejecutado el EXE en Windows en el entorno de desarrollo. La validación física debe hacerse en el taller.

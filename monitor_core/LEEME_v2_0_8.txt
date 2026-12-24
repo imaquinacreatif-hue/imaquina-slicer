@@ -1,0 +1,27 @@
+IMAQUINA PRINT 2.0.8 — CONEXIÓN Y CONFIGURACIÓN DEL DETECTOR
+
+CORRECCIONES
+- Una configuración incompleta del detector no bloquea Guardar configuración de la impresora. La conexión se guarda, la vigilancia permanece desactivada y se muestra IA pendiente con los datos que faltan.
+- Para activar la vigilancia se requiere servidor de IA, token, cámara habilitada y adaptador compatible con pausa. Que los campos estén completos no demuestra que el detector sea operativo: el indicador solo dice IA analizando imágenes tras una respuesta válida reciente.
+- La lectura /detail usa una petición HTTP directa y nueva a la IP/puerto LAN, sin proxy del sistema ni sesión HTTP retenida para el estado. Una consulta por lectura, sin abrir TCP ni activar la cámara. Se conserva el SDK para interpretar los datos, metadatos y pausa/reanudación.
+- Conserva tarjetas, cámara/3D, consumo y protección ante cortes, alertas y pausa; nunca cancela.
+
+SOBRE EL TIMEOUT REPORTADO
+El JSON recibido indicaba que /detail superó el tiempo de espera, sin lecturas válidas. Esta actualización cambia el transporte de lectura, pero no confirma por sí sola que la impresora vuelva a responder. Verifica IP, puerto HTTP, serie, código LAN y Probar conexión tras instalar. Si continúa, exporta una lectura para identificar el resultado actual. No cambies firmware.
+
+QUÉ DETECTOR SE NECESITA
+Obico ML es un programa de IA adicional que analiza imágenes reales de la cámara. No es una cámara nueva, un sensor físico ni una modificación de la impresora. En este proyecto se ejecuta en Docker con el servicio definido en detector-compose.yml. El EXE del monitor por sí solo no contiene el modelo de IA.
+Preparación:
+1. Docker Desktop debe estar instalado e iniciado con contenedores Linux.
+2. Ejecuta PREPARAR_DETECTOR.bat desde la carpeta descomprimida del paquete. Descarga/compila el servicio y el modelo; puede tardar varios minutos.
+3. Al terminar se crea TOKEN_DETECTOR.txt. En Conexión de la impresora indica http://IP-REAL-DEL-EQUIPO-DEL-DETECTOR:3333, la IP LAN de la PC del monitor y ese token.
+4. Activa la detección y guarda. Comprueba el indicador con una impresión activa. Si falla el servicio o la cámara, no se considera vigilancia activa.
+Las direcciones grises en los campos son ejemplos; no son tus direcciones detectadas. No compartas el token. Monitor e iPhone pueden seguir funcionando sin este componente.
+El detector actual solo reconoce posibles fallas tipo spaghetti; las categorías específicas de primera capa, falta de extrusión, torre caída, soporte roto y pieza en la boquilla aún no están validadas. Tres alertas cada 3 segundos después de confirmar el incidente y solicitud de pausa a los 9 segundos si no se atiende.
+
+ACTUALIZAR
+Descomprime en una carpeta nueva, ejecuta COMPILAR_EXE.bat, cierra Imaquina Print e instala salida\Imaquina_Print_Setup.exe. Conserva configuración e historial. Recarga el iPhone. Guarda la conexión y pulsa Probar conexión.
+
+VALIDACIÓN
+Dos pruebas HTTP de configuración del detector, tres pruebas de lectura FlashForge y metadatos, ocho pruebas de monitoreo/control. Una respuesta real previamente grabada de AD5X se interpretó correctamente con el SDK y el transporte nuevo. Sintaxis Python/JavaScript y prueba DOM de la interfaz.
+La conexión a la impresora, el detector y el instalador requieren comprobación en tu PC. No se ha afirmado que el timeout físico esté resuelto.

@@ -1,0 +1,53 @@
+{
+  "version": "2.2.37",
+  "actualCaptureReplay": [
+    {
+      "capture": "captura_real_20261014",
+      "statistics": {
+        "packets": 1122,
+        "requests": 501,
+        "responses": 621,
+        "/detail": 77,
+        "/uploadGcode": 1,
+        "/gcodeList": 2,
+        "/getThum": 1,
+        "discardedConnections": 21
+      },
+      "events": {
+        "speed": 77,
+        "begin": 1,
+        "upload": 1
+      },
+      "speedValues": {
+        "0": 77
+      },
+      "uploadName": "Llavero le tamal  0.40 letras relieve_Arreglado.3mf",
+      "uploadSHA256": "0121acdb52dbadce18735323057b9939c70b01b0822522a8eb3c3c8f873d4b7e",
+      "uploadBytes": 1636980,
+      "gcodeBytes": 4371696,
+      "gcodeSHA256": "6322435ea6f4ad1aeff439860c5006014e004d118ba637a5fa09645378157967",
+      "automaticBindingReplay": true
+    },
+    {
+      "capture": "captura_real_2_20261014",
+      "statistics": {
+        "packets": 649,
+        "requests": 299,
+        "responses": 350,
+        "/detail": 53,
+        "/gcodeList": 1
+      },
+      "events": {
+        "speed": 53
+      },
+      "speedValues": {
+        "0": 53
+      }
+    }
+  ],
+  "baselineVerified": true,
+  "windowsHelperExecuted": false,
+  "printerHardwareTested": false,
+  "speed150Or9ObservedInActualCaptures": false,
+  "trafficSentByReplay": false
+}

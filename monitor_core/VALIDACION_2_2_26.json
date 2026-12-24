@@ -1,0 +1,83 @@
+{
+  "version": "2.2.26",
+  "tests": [
+    {
+      "test": "test_uncalibrated_spaghetti_26.py",
+      "passed": true,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.024s\n\nOK\n"
+    },
+    {
+      "test": "test_checks_26.py",
+      "passed": true,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "test": "test_creator_update.py",
+      "passed": true,
+      "output": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.037s\n\nOK\n"
+    },
+    {
+      "test": "test_native_notices_18.py",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.014s\n\nOK\n"
+    },
+    {
+      "test": "test_detection_camera_25.py",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.023s\n\nOK\n"
+    },
+    {
+      "test": "test_release_17.py",
+      "passed": true,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.665s\n\nOK\n"
+    },
+    {
+      "test": "test_vision_guard.py",
+      "passed": true,
+      "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 3.163s\n\nOK\n"
+    },
+    {
+      "test": "test_supervised_alert.py",
+      "passed": true,
+      "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.355s\n\nOK\n"
+    },
+    {
+      "test": "test_creator_endpoints.py",
+      "passed": true,
+      "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.528s\n\nOK\n"
+    },
+    {
+      "test": "test_version_19.py",
+      "passed": true,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.517s\n\nOK\n"
+    },
+    {
+      "test": "test_checks_26.cjs",
+      "passed": true,
+      "output": "PASS: native status independent from layer calibration, disabled and stale analysis explicit, actual confidence comparisons and non-actuating test described.\n"
+    },
+    {
+      "test": "test_creator_ui.cjs",
+      "passed": true,
+      "output": "PASS: Creator continuous MJPEG, healthy stream kept, age text absent, short outage retained, hidden stream stopped and reopened, normalized zones, summed heads, escaped floating notice, attending closes notice.\n"
+    },
+    {
+      "test": "test_alert_exclusions_21.cjs",
+      "passed": true,
+      "output": "PASS: alert action, exact capture, acknowledgment before drawing, persistent zones, printer isolation, stale incident and pause race guards, generic machine dock hidden.\n"
+    },
+    {
+      "test": "test_follow_v16.cjs",
+      "passed": true,
+      "output": "PASS: layer telemetry wins over percent, initial purge excluded, animated path bounded to current layer, pause freezes and resumes, 20 state updates never detach live camera, camera/model identities stay separate.\n"
+    },
+    {
+      "test": "test_checks_endpoint_26.py",
+      "passed": true,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.520s\n\nOK\n"
+    }
+  ],
+  "physicalPrinterTest": false,
+  "windowsGuiTest": false,
+  "MLScoreStubUsedInPipelineTests": true
+}

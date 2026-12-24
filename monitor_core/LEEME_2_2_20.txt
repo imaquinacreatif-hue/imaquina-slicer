@@ -1,0 +1,31 @@
+IMAQUINA PRINT 2.2.20 — CORRECCIÓN DEL INSTALADOR Y REGISTRO
+
+La captura de 2.2.19 indica que la instalación no terminó y no creó result.txt.
+Se encontró una marca UTF8 duplicada antes de param en setup_worker.ps1, añadida
+al guardar ese archivo. Se elimina la duplicación. Ver registro antes dependía
+de compilacion.log y no hacía nada si el proceso fallaba antes de crearlo.
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_20_Actualizacion.exe.
+El registro se crea desde que abre el instalador y se muestra en una ventana
+propia. Puedes pulsar Ver registro incluso antes de comenzar la compilación.
+Al terminar el proceso, se conservan su salida normal y errores, incluyendo
+fallos de PowerShell anteriores a la ejecución del bloque de compilación.
+La ventana tiene Actualizar, Copiar registro y Guardar registro.
+El registro también se conserva en LocalAppData/ImaquinaPrint/registros.
+Si la instalación falla, pulsa Ver registro, Guardar registro y comparte el .log.
+Si termina, pulsa Abrir Imaquina Print. La esquina debe mostrar v2.2.20; al pasar
+el ratón por la versión se muestra la comprobación del ejecutable instalado.
+
+Se conservan tus máquinas y datos. El G-code aprobado, las cámaras, la revisión
+auxiliar y la detección mantienen el código de la entrega 2.2.19. Esta corrección
+no representa una nueva resolución del lag o los avisos de la impresora: siguen
+requiriendo el diagnóstico durante una impresión después de instalar correctamente.
+
+VALIDACIÓN
+Se revisan los bytes de ambos scripts: una sola marca UTF8 y param al comienzo
+del worker. Se verifica que se capturen ambas salidas del proceso y que el visor
+interno incluya copia y guardado. Pasan diez pruebas Python de identidad,
+instalación e integridad del G-code y la suite JavaScript de seguimiento aprobado.
+Se verifican el EXE Windows y el ZIP incluido. No se ejecutó el asistente WinForms
+ni Windows PowerShell en este entorno; el archivo .log permitirá conocer cualquier
+otro fallo de tu instalación sin depender de que se genere el registro de compilación.

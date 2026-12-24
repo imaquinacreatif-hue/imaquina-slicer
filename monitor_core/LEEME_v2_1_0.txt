@@ -1,0 +1,27 @@
+IMAQUINA PRINT 2.1.0 — PRIMER MOTOR NATIVO DE IA
+
+UN EXE PARA INSTALAR Y EJECUTAR
+Compila con COMPILAR_EXE.bat usando Python 3.11, 3.12 o 3.13 de 64 bits. El BAT elige automáticamente una de esas versiones instaladas; los paquetes fijados aún no cubren Python 3.14. Instala salida/Imaquina_Print_Setup.exe después de cerrar Imaquina Print. La compilación descarga una vez un modelo ONNX de unos 193 MB y verifica SHA-256. El modelo y ONNX Runtime, OpenCV y NumPy se incluyen en el EXE. En la PC de destino no necesitas Python, Docker, WSL, token ni descargar el modelo. Se conserva la base de datos y la configuración. La ventana de la aplicación sigue dependiendo de Edge WebView2; esta entrega no añade instalación automática de ese componente de Windows.
+
+En Conexiones, elige Nativo integrado y activa vigilancia visual. Es el motor por defecto al actualizar; no usa las direcciones ni tokens anteriores. Conservamos una opción de detector externo para comparar, pero no es necesaria. Puedes cerrar Docker Desktop completamente al usar solo el motor nativo. No se desinstala Docker ni se eliminan sus archivos automáticamente.
+
+MODELO Y UMBRAL
+Usa el modelo Obico ONNX publicado, sin reentrenarlo. La ejecución ONNX no da puntuaciones idénticas a Darknet/Docker. Se verificaron aquí cuatro fotos de espagueti: 27.7%, 39.6%, 56.4%, 66.4%; tres fotos correctas: 0% tras el mismo filtro de reporte de 8% que usa el servidor original. Se fija umbral NATIVO EXPERIMENTAL de 25%; externo conserva 40%. Una muestra pequeña no valida detección de primeros hilos ni todas las impresoras, colores e iluminación.
+
+Dos imágenes distintas >=25% confirman sospecha en nativo. Tras la primera sospecha, programa segunda lectura 3 s después del análisis; en condiciones normales 8 s. Confirma incidente, alerta al iniciar, a los 3 y a los 6 segundos y solicita pausa a los 9 si no se atiende. Nunca cancela. El reloj de alertas es independiente del análisis y conserva el botón flotante.
+
+Un único modelo cargado y una inferencia simultánea para toda la flota. CPU limitada a dos hilos por motor; no abre conexiones adicionales a las cámaras. No existe un límite fijo de impresoras en la interfaz, pero más máquinas o un CPU lento pueden aumentar el intervalo efectivo. No se promete número ilimitado de cámaras a frecuencia constante ni funcionamiento sin fallos.
+
+COMPATIBILIDAD
+La IA procesa imágenes independientemente de la marca; la cámara debe ser HTTP JPEG/MJPEG compatible y accesible. Datos y acciones dependen del protocolo: FlashForge HTTP, Moonraker y OctoPrint mantienen pausa/reanudación; Creality original es experimental y sin pausa validada; otros protocolos siguen pendientes. Esta versión NO convierte cualquier impresora en compatible automáticamente. Sin cámara no se detectan fallas visuales; la simulación 3D no sustituye la cámara. Tampoco confirma slots activos si el firmware no los reporta.
+
+PRUEBA EN WINDOWS
+1. Selecciona Nativo integrado y guarda. Cierra Docker Desktop completamente.
+2. Usa Probar detector con imagen real con fotos correctas y fallidas. Muestra motor y umbral 25%.
+3. Durante una impresión supervisada comprueba IA nativa integrada y repite las dos pruebas de alertas.
+4. Comprueba PC e iPhone simultáneos.
+
+VERIFICACIÓN DE DESARROLLO
+Modelo real con hash verificado, inferencia CPU real sobre siete fotos del usuario, reglas de umbral, errores de archivo/runtime, aislamiento de pruebas JPEG, alertas/pausa y DOM. No se compiló/ejecutó el EXE en Windows aquí; necesita tu validación en el taller. No se han añadido detectores específicos de falta de extrusión, caída de soportes o torre, pieza en boquilla ni primera capa ausente.
+
+Las licencias y procedencia están en THIRD_PARTY_NATIVE.txt y LICENSE_OBICO.txt. El motor nativo es reemplazable; interfaz, cámara, incidentes y adaptadores quedan separados para mejoras posteriores.

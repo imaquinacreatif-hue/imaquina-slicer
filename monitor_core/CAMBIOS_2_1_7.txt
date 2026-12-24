@@ -1,0 +1,4 @@
+Se limpia el modelo vinculado al terminar el trabajo o perder su vinculacion, tambien en Abrir vista. Un fallo imprevisto de importacion ya no termina el trabajador automatico: registra el tipo de error y reintenta. Conserva camara, deteccion nativa y alertas.
+Compile con COMPILAR_EXE.bat e instale el EXE. No elimine la base de datos.
+Para diagnosticar por que no se vinculo su nuevo 3MF: durante la impresion, Conexiones > Exportar lectura. Ese JSON incluye automaticCapture y modelImport. No es necesario volver a exportar G-code ni ejecutar el BAT de diagnostico.
+La causa de la vinculacion fallida en su PC aun no esta confirmada: esta entrega corrige la vista antigua y la recuperacion de errores, no garantiza la captura fisica.

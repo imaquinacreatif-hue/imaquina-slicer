@@ -1,0 +1,14 @@
+IMAQUINA PRINT 2.0.4
+
+Corrección parcial de consumo:
+- Gramos por cabezal calculables cuando todos los materiales utilizados declarados por el archivo son del mismo tipo (por ejemplo, cuatro colores de PLA).
+- Se utiliza el perfil calibrado cuando está validado; en otro caso, densidad nominal y diámetro nominal de 1.75 mm.
+- La interfaz identifica el material y aclara que es una estimación, no peso medido.
+- Mezclas de materiales, metadatos ausentes o materiales contradictorios no reciben una conversión inventada.
+- Se conserva la corrección del desplegable de la versión 2.0.3.
+
+IMPORTANTE: No soluciona todavía el slot activo ni el reparto de consumo por color de AD5X. El JSON aportado durante el uso confirmado del slot 2 mantiene currentSlot y currentLoadSlot en 3 durante 32 muestras (~96 s). Estos candidatos no permiten una atribución fiable en esa captura. Se mantiene el consumo global pendiente de repartir, sin usar proporciones previstas por el laminador.
+
+Comprobaciones realizadas: conversión PLA multicolor; rechazo de mezcla/ausencia/contradicción; perfil calibrado válido; conservación de contadores sin reparto. Validación física de la actualización pendiente.
+
+Compila con COMPILAR_EXE.bat. Cierra la aplicación anterior e instala salida/Imaquina_Print_Setup.exe. Las impresoras registradas permanecen en la carpeta de datos de Windows.

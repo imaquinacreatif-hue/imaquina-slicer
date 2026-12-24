@@ -1,0 +1,22 @@
+Imaquina Print 2.2.33 — actualización sobre base2.2.28
+
+Cambios comprobados en código y pruebas:
+1. Identificación exacta RGB entre miniaturas PNG y BMP cuando la conversión descarta el canal alfa. Conserva validación de modelo, placa, capas y recorrido único; no se utiliza parecido visual ni solo conteo de capas para vincular.
+2. La captura reconoce cabeceras reales del laminador, excluye scripts/archivos del instalador y evita recopiar/copiar su propia salida.
+3. El aviso de vista vacía queda dentro del área del canvas y permite abrir/exportar diagnóstico sin cargar G-code.
+4. Lectura del progreso nativo con sus decimales y tiempo restante directo. El dato real1.875% deja de truncarse a1%.
+5. El diagnóstico exportado obtiene la miniatura actual incluso después de una carga manual, sin guardar ni volver a vincular G-code ni enviar controles.
+6. La velocidad cero no confirmada durante impresión se muestra como «Sin dato confirmado»; una velocidad nativa positiva se muestra en mm/s.
+7. Instalador/runtime/recibo de instalación se identifican como2.2.33. Conserva las impresoras y los registros existentes. Las pruebas y sus fixtures no se extraen con el instalador.
+
+Funciones conservadas: geometría y animación del G-code, simulación de cambios de cabezal, detector de espagueti y exclusiones, avisos de impresora, colores/materiales y transmisión de cámara respecto de32.
+
+Límites que siguen sin verificación física:
+No se ha ejecutado el instalador en Windows ni se ha realizado una impresión real aquí. La identificaciónBMP se reprodujo con una conversión del thumbnail del archivo real, no con el BMP enviado directamente por tu impresora.
+La Creator firmware1.9.4 devuelve currentPrintSpeed=0 en los diagnósticos recibidos. Esta entrega no recupera una velocidad instantánea ausente ni la sustituye por150, por el ajuste100%, o por una predicción del G-code.
+La exclusión del cabezal móvil y la detección de cuerpos extraños sobre la pieza no tienen validación física nueva; la corrección de referencia estable de cama de32 se mantiene, pero no demuestra que todos los falsos positivos estén eliminados.
+No se garantiza ausencia absoluta de fallos ni que los doce puntos estén comprobados físicamente.
+
+Instalación: cerrar Imaquina Print, ejecutar el EXE de actualización y comprobar2.2.33 al abrir. El EXE abre el asistente gráfico, obtiene/verifica el modelo nativo y compila en Windows. El verificador de funciones aprobadas se ejecuta antes de compilar.
+
+Validación final: 50 pruebasPython y4 comprobacionesJavaScript aprobadas. Se ejecutaron3 pruebas de inferenciaONNX real con el modeloSHA256 verificado y la imagen de evidencia. Protección de funciones aprobadas comprobada enPython3.11/3.12/3.13.

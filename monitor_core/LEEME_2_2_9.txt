@@ -1,0 +1,44 @@
+Imaquina Print 2.2.9
+
+SONIDO
+La app de Windows reproduce las alertas mediante Windows, sin clic previo,
+sin depender del navegador y aunque la ficha de impresora esté cerrada.
+Conserva los avisos 1/3, 2/3 y 3/3 del incidente existente, sin cambiar su reloj.
+El botón de sonido permite probarlo. Ganancia de señal .195 (+30% respecto
+a .15); el volumen efectivo depende de Windows, altavoces y silencio del equipo.
+En un navegador normal o iPhone el sistema puede exigir una interacción para
+activar audio. No se puede garantizar sonido con el teléfono bloqueado.
+
+EQUIPOS NUEVOS
+FlashForge compatible, Moonraker y OctoPrint se registran con IA integrada
+activada por defecto; respetamos una desactivación elegida explícitamente.
+Al editar impresoras existentes se conservan sus opciones de vigilancia.
+No copiamos IP, credenciales, cámara, alertas o G-code de otra impresora.
+Cada ID tiene su propio trabajo, cámara, captura y modelo. El visor y la
+captura automática del laminador ya se ejecutan para cada equipo registrado.
+El motor de inferencia aprobado es compartido y procesa las imágenes por
+turnos; la frecuencia efectiva depende del número de equipos y potencia del PC.
+No hay un límite fijo de impresoras en el registro; la capacidad del PC es finita.
+La cámara necesita HTTP JPEG/MJPEG en la misma IP y la pausa un adaptador
+compatible. Agregar una marca no habilita por sí solo su protocolo.
+
+BAMBU LAB
+Catálogo: A1 mini, A1, A2L, P1P, P1S, P2S, X1, X1 Carbon, X1E, X2D,
+H2S, H2D, H2D Pro y H2C. Combo utiliza el perfil del modelo base.
+Se mantienen como registro manual: el adaptador Bambu LAN NO está integrado.
+No hay detección ni pausa automática ni captura automática del trabajo para
+estos perfiles. Una vista previa de G-code importado no sustituye esa conexión.
+La integración completa requiere verificar acceso a cámara, telemetría,
+archivo activo y pausa en el modelo y firmware correspondiente. Bambu Connect
+y Developer Mode tienen condiciones diferentes según modelo/firmware.
+No se modificó firmware ni se solicitó acceso a una cuenta Bambu.
+
+La detección aprobada, sus umbrales, modelo, rearme, cámara compartida y
+pausa automática están idénticos a 2.2.8. No se mide altura física.
+Se conservan los cambios del visor/cámara/captura de 2.2.8 y los datos guardados.
+Compilar en Windows mediante COMPILAR_EXE.bat. Instalar el EXE de salida.
+
+Referencias de catálogo y acceso:
+https://blog.bambulab.com/xcellence-made-simple-bambu-lab-presents-the-x2d/
+https://blog.bambulab.com/bambu-lab-a2l-creative-playground-extra-large/
+https://blog.bambulab.com/updates-and-third-party-integration-with-bambu-connect/

@@ -1,0 +1,64 @@
+IMAQUINA PRINT 2.2.18 — ACTUALIZACIÓN
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_18_Actualizacion.exe.
+El asistente de Windows compila e instala, conserva las máquinas registradas y
+respalda los datos existentes. Puede necesitar Internet para descargar componentes.
+
+G-CODE APROBADO
+Se conservan exactamente los archivos y funciones aprobados de 2.2.16.
+La carga, vinculación, parser, visualización, animación y seguimiento no se cambian.
+Las huellas originales y la regla permanente se mantienen sin regenerarlas.
+
+CÁMARA: CAMBIO DEL VISOR
+El flujo JPEG se recibe y decodifica en un Web Worker separado de la interfaz.
+Solo se conserva el JPEG más reciente y un bitmap pendiente de dibujo. Si la
+pantalla se retrasa, los fotogramas intermedios se descartan: no se reproducen
+como una cola de video atrasado. No se recodifica el video ni se sondean capturas.
+Se mantiene una conexión con cada cámara y su asignación a la máquina correcta.
+Si la impresora cambia la dirección reportada de su cámara, se sustituye el
+lector almacenado en memoria para usar la nueva dirección.
+Las imágenes para vigilancia se toman directamente de la cámara compartida,
+independientemente del dibujo de la pantalla.
+El indicador muestra la frecuencia recibida de la fuente y el tiempo entre
+recepción en la PC y dibujo. Ese tiempo NO mide retrasos internos del firmware:
+la cámara no proporciona en este flujo la hora física de captura del fotograma.
+
+REVISIÓN DE OBJETOS
+Se corrige un bloqueo del análisis auxiliar: antes esperaba el análisis de
+espagueti y podía rechazar por antigüedad la imagen que quería comparar.
+Ahora cada máquina tiene una revisión auxiliar con una imagen reciente, sin
+esperar a ese análisis. El detector de espagueti y el reloj de pausa aprobados
+permanecen intactos. Se conserva la confirmación del mismo objeto si cambia
+la capa, y se reinicia la evidencia si cambia la calibración o las exclusiones.
+La revisión continúa necesitando la referencia de cama vacía y el G-code del
+trabajo. Su estado visible indica si espera configuración, imagen o primera capa.
+Estos cambios se aplican a las máquinas registradas y a las nuevas compatibles.
+
+AVISOS
+Los mensajes recibidos aparecen dentro de la ventana de alerta de IA cuando
+esta ya está abierta. Así no quedan ocultos esperando el cierre de esa ventana.
+También se actualizan mientras se edita un campo que detiene el redibujado del
+panel. Se retiene la respuesta nativa para diagnóstico incluso si el adaptador
+no consigue interpretarla, sin incluir claves ni números de serie configurados.
+No se ha confirmado todavía qué campo contiene los mensajes de tu firmware,
+ni si transmite por LAN el mismo texto que muestra su pantalla.
+
+DIAGNÓSTICO NECESARIO
+Durante una impresión con movimiento y con el aviso visible en la pantalla de
+la impresora, pulsa «Descargar diagnóstico de cámara y avisos» junto a la cámara.
+Comparte ese JSON y una foto o el texto exacto del aviso de la máquina.
+El archivo incluye frecuencia recibida, imágenes distintas, reinicios de
+conexión, datos del visor, duración del análisis y campos nativos de /detail.
+Si la revisión indica que requiere calibración, configura la cama vacía una vez.
+No uses una cama que ya contiene el objeto extraño para guardar la referencia.
+
+VALIDACIÓN
+Pasan 75 pruebas Python y siete suites JavaScript. Incluyen 100 fotogramas
+recibidos durante una detención de pantalla (solo se conserva el más reciente),
+cabeceras multipart fragmentadas, dibujo y liberación de imágenes, aislamiento
+por máquina, revisión mientras el detector está ocupado, cambio de capa,
+avisos durante alertas, fallo del parser y privacidad, y G-code intacto.
+El código fuente y las pruebas están incluidos en el EXE instalador.
+Este entorno no permite ejecutar Windows/WebView2 ni probar una impresora
+física. Las pruebas no demuestran que los tres fallos hayan desaparecido en tu
+equipo; eso requiere la comprobación y el diagnóstico indicados arriba.

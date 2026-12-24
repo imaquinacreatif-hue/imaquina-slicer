@@ -1,0 +1,58 @@
+IMAQUINA PRINT v2.0.2 — CORRECCION DE ATRIBUCION Y DIAGNOSTICO DE SLOTS
+
+IMPORTANTE: esta versión todavía NO identifica de forma verificada el slot en uso
+ni los cambios durante la purga de esta AD5X. Corrige una atribución incorrecta y
+recoge los datos nativos necesarios para resolverla. No presenta un selector no
+validado como consumo confirmado ni reparte gramos según el plan del laminador.
+
+EVIDENCIA
+La lectura entregada mientras la máquina usaba slot 1 decía activeSlot=3.
+El adaptador lo obtenía de matl_station_info.current_slot. La exportación incluía
+el contador global cumulativeMeters, pero no contadores independientes por slot.
+No basta para concluir que el firmware nunca los publique: necesitamos la respuesta
+nativa y su evolución durante la purga y los cambios. La exportación anterior solo
+incluía la interpretación de nuestro adaptador.
+Elapsed=608 segundos, restante=1951.78 segundos: los tiempos globales sí estaban
+llegando. Ahora se muestran como HH:MM:SS, en lugar de redondear a horas/minutos.
+
+CAMBIOS
+- El selector current_slot de FlashForge queda como reportedSlot, sin confirmar.
+  No enciende un slot como ACTIVO ni alimenta su contador a partir de ese selector.
+- Se conserva la longitud global real entre lecturas y la estimación global de
+  gramos cuando se puede calcular con los materiales conocidos.
+- La longitud de trabajos FlashForge multicolor asignada con la lógica anterior
+  pasa a pendiente de repartir. Se conserva una copia interna de la atribución
+  previa, el contador global y los tiempos; no se redistribuye inventando valores.
+- Las tarjetas indican “Sin reparto confirmado” cuando corresponde; no muestran
+  0 como si probara que una bobina no se utilizó.
+- El tiempo por slot solo se suma entre lecturas con el mismo selector confirmado.
+  En la AD5X de este caso seguirá sin confirmar; no hay un tiempo exacto recuperable
+  para los cambios pasados con esta exportación.
+- El endpoint /detail se sigue consultando una sola vez. Se conserva su información
+  nativa de materiales antes de normalizarla con la biblioteca, con claves privadas
+  eliminadas. No se solicita un endpoint adicional para este diagnóstico.
+- “Exportar lectura” incluye las últimas 32 observaciones de materiales en memoria.
+  Aproximadamente 96 segundos a un intervalo de 3 s; no se escribe video ni imágenes.
+- La versión no cambia filamentos, firmware, parámetros ni controles de impresión.
+  Se mantienen pausa/reanudación, cámara compartida y conector IA experimental.
+
+INSTALAR
+1. Descomprime el ZIP. Conserva perfil_consumo.json si lo utilizas.
+2. Ejecuta COMPILAR_EXE.bat y luego salida\Imaquina_Print_Setup.exe.
+3. Abre la aplicación. Se conservan conexiones y datos locales.
+El ZIP tiene fuente; pendiente compilación y prueba en Windows.
+
+SIGUIENTE DIAGNOSTICO
+Deja la aplicación abierta durante un cambio de color, incluyendo su purga.
+Después, en Conexiones, pulsa Exportar lectura y comparte el JSON generado.
+Indica qué slot estaba usando físicamente al exportarlo. El archivo contendrá
+varias observaciones nativas, en vez de otra instantánea del selector normalizado.
+Esto es necesario antes de afirmar que se pueden seguir los cambios automáticamente.
+
+VALIDACION
+Pasan 8 pruebas de monitoreo y controles y 4 pruebas nuevas: eliminación de claves
+privadas, historial limitado, conversión idempotente de asignaciones anteriores,
+conservación del total y del tiempo, contador multicolor sin atribución falsa,
+y tiempo observado solo cuando el slot está confirmado.
+Comprobaciones de sintaxis Python/JavaScript. No se ha probado con la máquina real
+ni compilado el EXE aquí. No se declara solucionada aún la selección en vivo.

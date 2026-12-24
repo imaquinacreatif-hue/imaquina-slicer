@@ -1,0 +1,8 @@
+IMAQUINA PRINT 2.0.3
+
+Corrección: Material previsto por el archivo conserva su estado abierto/cerrado durante las actualizaciones. Cada impresora y cada vista conserva su propio desplegable.
+
+El slot activo y el consumo por color de FlashForge siguen pendientes de verificación con la respuesta nativa. Esta versión no inventa un reparto ni recupera consumos anteriores por color.
+Exporta la lectura durante un cambio de slot, después de 30 segundos de seguimiento. Incluye el historial nativo redactado, sin solicitudes adicionales a la impresora.
+
+Compila con COMPILAR_EXE.bat; instala salida/Imaquina_Print_Setup.exe después de cerrar la versión anterior. No requiere volver a registrar impresoras.

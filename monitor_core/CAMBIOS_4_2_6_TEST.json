@@ -1,0 +1,80 @@
+{
+  "version": "4.2.6-test",
+  "predecessor": "4.2.5-test",
+  "changedExistingFiles": [
+    "AGENTS.md",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "connection_assistant.py",
+    "fleet_protocol_manifest.json",
+    "offline_manifest.json",
+    "protocol_reference/translations.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "translations.json"
+  ],
+  "unchangedExistingFiles": 1213,
+  "changedOrAddedFunctions": [
+    "apply",
+    "confirm",
+    "probe",
+    "probe_moon",
+    "probe_stock",
+    "stock_candidate",
+    "stock_identity",
+    "tick"
+  ],
+  "explicitlyVerifiedUnchanged": [
+    "bridge.py",
+    "moonraker_transport.py",
+    "network_recovery.py",
+    "network_discovery.py",
+    "camera.py",
+    "moonraker_camera.py",
+    "creator_camera.py",
+    "creator_live.js",
+    "panel.js",
+    "creator_inspection.js",
+    "models.js",
+    "gcode_timing.js",
+    "parse_worker.js",
+    "auto_gcode.py",
+    "recovery_engine.py",
+    "vision.py",
+    "native_detector.py",
+    "alerts.py",
+    "layer_inspection.py",
+    "layer_runner.py",
+    "monitoring.py",
+    "recording_destinations.py",
+    "temperature_control.py",
+    "fan_control.py",
+    "requirements-offline.lock"
+  ],
+  "automaticDirections": [
+    "flashforge-to-moonraker",
+    "moonraker-to-flashforge"
+  ],
+  "identityRules": [
+    "Known unique local MAC plus native verified telemetry",
+    "For FlashForge: fresh unique native UDP serial plus authenticated detail and matching catalog profile when configured"
+  ],
+  "protectedData": [
+    "original printer ID",
+    "both connection routes and credentials",
+    "history records",
+    "hardware dimensions/profile",
+    "optical calibration data",
+    "explicit camera/controls preferences"
+  ],
+  "notChanged": [
+    "printer firmware",
+    "G-code timing/parser/acquisition",
+    "camera readers",
+    "AI",
+    "tutorials",
+    "offline dependencies"
+  ],
+  "physicalPrinterVerified": false,
+  "windowsExecuted": false
+}

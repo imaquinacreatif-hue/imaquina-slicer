@@ -1,0 +1,20 @@
+{
+  "base": "3.1.1",
+  "version": "3.1.2",
+  "functionalChanges": [
+    "motion_supervisor.js"
+  ],
+  "associatedChanges": [
+    "protocol_reference/motion_supervisor.js",
+    "fleet_protocol_manifest.json",
+    "release_info.py",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "translations.json",
+    "installer_translations.json",
+    "offline_manifest.json",
+    "protocol_reference/translations.json",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "AGENTS.md"
+  ]
+}

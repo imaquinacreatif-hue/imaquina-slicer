@@ -1,0 +1,49 @@
+IMAQUINA PRINT 2.2.17 — ACTUALIZACIÓN
+
+Ejecuta Imaquina_Print_2_2_17_Actualizacion.exe en Windows con el programa cerrado.
+El asistente muestra ventanas y progreso, compila e instala el programa.
+Conserva las máquinas registradas y respalda los datos existentes.
+La instalación puede necesitar Internet para descargar Python y dependencias.
+
+G-CODE APROBADO
+La visualización, animación, carga y seguimiento de 2.2.16 se mantienen.
+Los archivos y funciones protegidos tienen una prueba de integridad y una regla
+persistente en AGENTS.md. No modificarlos en futuras entregas sin autorización.
+
+CÁMARA
+Todas las cámaras usan un flujo JPEG continuo compartido por impresora.
+Se elimina del transporte predeterminado la recodificación WebRTC y el sondeo
+de capturas. No se reinicia una conexión sana en cada actualización del panel.
+El programa muestra la frecuencia recibida de la fuente y la antigüedad.
+Esto no puede aumentar los fotogramas que entrega la cámara física ni eliminar
+la latencia propia de la red o del firmware.
+
+AVISOS Y OBJETOS
+Se reciben también los avisos del sobre completo de respuesta de la impresora,
+los errores de API y más nombres de campos de mensaje. Los eventos recibidos
+siguen apareciendo en la ventana emergente por máquina.
+Se mejora la revisión de pequeños objetos de alto contraste frente a la cama
+calibrada, manteniendo las exclusiones y confirmación en dos imágenes.
+El detector de espagueti aprobado no se cambia.
+La revisión necesita una referencia de cama vacía y un G-code asociado al trabajo;
+la cámara muestra si falta configuración o si la revisión está esperando.
+Usa «Configurar cama / cámara» para calibrar cada máquina con la cama vacía.
+No calibrar con el cuerpo extraño presente, pues pasaría a formar parte de la
+referencia. No se promete reconocer cualquier objeto o texto de firmware.
+
+COMPROBACIÓN EN TU GRANJA
+En la sección de cámara aparece «Descargar diagnóstico de cámara y avisos».
+Descárgalo mientras el extrusor se mueve y la pantalla de la impresora muestra
+el aviso que no aparece en el programa. Contiene frecuencia, estado de revisión
+y campos nativos; las claves y números de serie configurados se ocultan.
+Comparte el JSON para identificar mensajes que el firmware no haya enviado
+por la API y confirmar la frecuencia real de la cámara.
+
+VALIDACIÓN
+69 pruebas Python y cuatro suites JavaScript pasan, incluyendo flujo multipart
+con varios fotogramas, fuente JPEG local continua, descarga de diagnóstico,
+privacidad, asignación de cámara y G-code intacto.
+El EXE contiene el código fuente y estas pruebas. Se verifican estructura PE,
+integridad del ZIP y huellas del G-code aprobado.
+No se ha ejecutado el instalador en Windows ni probado una impresora física
+en este entorno; cámara, avisos y objetos requieren comprobación en tu equipo.

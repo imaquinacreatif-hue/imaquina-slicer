@@ -1,0 +1,44 @@
+{
+  "version": "2.2.53",
+  "base": "2.2.52",
+  "changedFunctionalFunctions": [
+    "layer_playback_clock.js:layerPlaybackAnchor"
+  ],
+  "realReading": {
+    "nativeLayers": 148,
+    "parsedLayers": 148,
+    "nativeLayer": 2,
+    "nativeElapsed": 47,
+    "initialLayer": 0,
+    "lastReset": "layer-regression",
+    "anchorReady": false,
+    "clock": null,
+    "physicalVisualHead": 4
+  },
+  "testsPassed": [
+    "test_preparation_start_53.cjs",
+    "test_short_layer_continuity_52.cjs",
+    "test_single_tool_assignment_51.cjs",
+    "test_monotonic_start_50.cjs",
+    "test_tool_pattern_pacing_49.cjs",
+    "test_join_running_46.cjs",
+    "test_active_head_45.cjs",
+    "test_pickup_pause_44.cjs",
+    "test_layer_playback_40.cjs"
+  ],
+  "preserved": [
+    "layerPlaybackTime and creatorLayerPaceKey exact52",
+    "panel.js/models.js/parser/geometry/XY/duration exact",
+    "T4 assignment51",
+    "all functional Python/backend exact",
+    "late join still observes fresh native boundary; mid-print resets cannot replay as trusted first start"
+  ],
+  "validation": "controlled preparation0->1->3 elapsed0 then layer2 elapsed1;52 premature activation/regression reproduced;53 starts only on positive native print time; full modelProgress148-layer fixture advances; other9 suites pass",
+  "limitations": [
+    "Exact intermediate preparation samples were not included in reading6; controlled sequence is not captured physical history",
+    "148-layer geometry is a controlled panel fixture; actual previous102/50 files used for unchanged regressions",
+    "No Windows/printer execution; start follows native positive-time poll, not exact observed extrusion instant",
+    "Intra-layer XY stays estimated"
+  ],
+  "backendTests": "146 passed on49; functional backend unchanged; not rerun on53"
+}

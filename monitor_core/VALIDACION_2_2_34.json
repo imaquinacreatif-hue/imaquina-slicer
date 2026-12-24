@@ -1,0 +1,48 @@
+{
+  "version": "2.2.34",
+  "base": "2.2.28",
+  "previous": "2.2.33",
+  "pythonTestsPassed": 55,
+  "javascriptChecksPassed": 6,
+  "realONNXTests": 3,
+  "hardwareVerified": false,
+  "windowsInstallerExecuted": false,
+  "actualCase": {
+    "gcode": "lock_ring_inner_2_PLA_23m28s.gcode",
+    "layers": 35,
+    "plannedGrams": 12.76,
+    "embeddedThumbnail": [
+      140,
+      110
+    ],
+    "nativeThumbnail": [
+      110,
+      110
+    ],
+    "nativeThumbnailSHA256": "e4dae261facaafe0e06e0b45cdd459e2293715a37ce77c9821f2455a8707a291",
+    "oldRejectionReproduced": true,
+    "automaticBindingReplayPassed": true,
+    "ambiguityBlocked": true
+  },
+  "consumptionFix": {
+    "firstAbsoluteCounter": "baseline-only",
+    "legacyConsumption": "preserved-as-unverified-evidence",
+    "positiveIncrementsOnly": true
+  },
+  "noticesFix": "new preparation job cannot inherit attended flag from other filename",
+  "limitations": [
+    "Native speed is0 in current diagnostic; historical150 source not recovered",
+    "No live Windows/printer execution",
+    "Layer comparison still requires valid existing calibration",
+    "No new moving-head recognition or camera changes"
+  ],
+  "preserved": [
+    "G-code geometry/visualization/animation",
+    "tool-change simulation",
+    "spaghetti detector",
+    "exclusions",
+    "camera transport",
+    "AD5X adapter and accounting",
+    "dependencies"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": "2.2.56",
+  "base": "2.2.55",
+  "tests": [
+    {
+      "test": "first_boundary_56",
+      "passed": true,
+      "output": "PASS56: captured98->21->1->2 startup and actual first-layer end281.961s reproduce55 prefill at13s;56 keeps first path continuous with native2 unchanged; no early prefill, pacing training or stale packet bypass; full first-path playback before boundary; new-job index isolated.98-layer XY geometry not attached; physical timing not verified."
+    },
+    {
+      "test": "file_origin_55",
+      "passed": true,
+      "output": "PASS55: actual optimized Mazapan49 file; captured startup poll values/spacing; file starts0 including16.85s prefix; no first-layer prefill; local2->1 mapping; native input immutable; prefix1:1; pause/stale/reconnect/elapsed reset/new job/late join/AD5X guards; original parsed model exact. Physical timing remains estimated."
+    },
+    {
+      "test": "native_counter_validation_54",
+      "passed": true,
+      "output": "PASS54: exact captured49->27->2->4->2 values validated; false initial counters and isolated4 do not move confirmed layer or reset clock; normal consecutive progress immediate; confirmed jumps accepted; raw data immutable; stale/count/elapsed safeguards; compressed integration remains tracking. Actual mazapan geometry/continuous physical timing not provided."
+    },
+    {
+      "test": "preparation_start_53",
+      "passed": true,
+      "output": "PASS53: controlled preparation sequence reproduces52 premature start then regression wait;53 starts on positive native print time even layer2 after higher prep counter; layer0/elapsed0 latch; late-join/short-layer/rollback guards; no mid-print zero-counter replay. Exact physical intermediate trace unavailable."
+    },
+    {
+      "test": "short_layer_continuity_52",
+      "passed": true,
+      "output": "PASS52: real lavadero102 geometry; controlled skipped-poll trace reproduces51 repeated waits and52 keeps current-layer playback; real layer41-45 ranges at controlled4.6s duration complete and train; partial/skipped layers never train; generic clock unchanged; bounded reset reasons. Physical timing trace not available."
+    },
+    {
+      "test": "single_tool_assignment_51",
+      "passed": true,
+      "output": "PASS51: real lavadero T2 and102 layers; two fresh corroborated polls map to physicalT4/grey; repeated/stale/contradictory/multitool data rejected; same XY/timing/parser/geometry; one activeT4 + parkedT1/T2/T3; correct completed/current color; diagnostic export includes mapping."
+    },
+    {
+      "test": "monotonic_start_50",
+      "passed": true,
+      "output": "PASS50: reproduces49 repeated wait using corrected-time jitter; fresh layer boundary starts Creator animation; monotonic movement unaffected by offset updates; pause/stale gates preserved; AD5X/default clock identical. Reading3/273 is real; jitter/preceding trace/model geometry are controlled."
+    },
+    {
+      "test": "tool_pattern_pacing_49",
+      "passed": true,
+      "output": "{\"pass\":true,\"layers\":50,\"changes\":22,\"controlledReplay\":true,\"oldEightSecondFreezes\":7,\"oldTruncatedLayers\":7,\"newTrainedLayers\":15,\"physicalTimingVerified\":false}"
+    },
+    {
+      "test": "join_running_46",
+      "passed": true,
+      "output": "PASS46: late start/load hides unknown partial layer; fresh observed boundary starts correct current tool change; normal preparation-to-first-layer; stale/reconnect/new job/reset invalidate;52 forward skip follows current layer; pause/resume; layer count guard; completed geometry only; AD5X unaffected."
+    },
+    {
+      "test": "active_head_45",
+      "passed": true,
+      "output": "PASS45: reproduces44 overlay with stale/default T1; fixes pickup/return/purge/extrusion for all4 tools; one active glyph +3 parked, correct color/label, repeated frames; entire parser output/timing unchanged; AD5X/native telemetry untouched."
+    },
+    {
+      "test": "pickup_pause_44",
+      "passed": true,
+      "output": "PASS44: stationary pickup exactly2s per true Creator change; T0-T3; duration grows2s/change; explicit immediate G4 reused; later purge wait preserved; fixed clock .25/1/3 rates; measured-pose hold; no geometry/scene/AD5X changes."
+    },
+    {
+      "test": "layer_playback_40",
+      "passed": true,
+      "output": "PASS: native ETA pacing, measured consecutive layers, no training partial layers, per-printer/job state, pause/resume, clock reset, skipped/regressing layers, stale freeze, unchanged geometry."
+    }
+  ],
+  "baseline": "Funciones aprobadas de base 2.2.28: verificadas",
+  "evidence": {
+    "nativeLayers": 98,
+    "firstLayerEnd": 281.96135188946215,
+    "nativeFirst": 1,
+    "firstElapsed": 10,
+    "nativeSecond": 2,
+    "secondElapsed": 13,
+    "oldClockStart": 281.96135188946215
+  },
+  "preserved": [
+    "models.js byte-identical",
+    "original55 clock/anchor/validator bodies unchanged; origin helper only",
+    "panel modelProgress/renderer unchanged; diagnostic fields only",
+    "all functional Python/backend exact",
+    "native readings and IA layer counter unchanged"
+  ],
+  "testHarnessChanges": [
+    "55 actual49 regression now requires pending first path completed before accepting next native boundary; parsed-model invariants preserved"
+  ],
+  "limitations": [
+    "98-layer G-code was not attached; first range/poll values are real but98-layer XY fixture controlled",
+    "49-layer actual G-code remains covered in regression",
+    "No Windows or physical printer run here",
+    "First-layer playback duration remains estimated; waiting for local path completion prevents wholesale skip but does not establish physical deposition time",
+    "Existing later-layer pacing/native offset behavior unchanged"
+  ],
+  "backendTests": "146 passed on49; functional backend unchanged; not rerun on56"
+}

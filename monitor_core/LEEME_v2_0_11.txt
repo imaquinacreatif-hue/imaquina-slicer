@@ -1,0 +1,15 @@
+IMAQUINA PRINT 2.0.11 — SENSIBILIDAD EXPERIMENTAL DE ESPAGUETI
+
+Compila con COMPILAR_EXE.bat e instala salida/Imaquina_Print_Setup.exe después de cerrar el programa. No reinstales Docker. Conserva datos y configuración.
+
+Se reduce el umbral de 90% a 40%. En las capturas aportadas, las piezas correctas dieron 0% y los ejemplos de espagueti 46.5%, 52%, 53.1% y 62.3%. Esta muestra pequeña orienta un ajuste experimental, no valida el rendimiento en todos los casos ni demuestra detección de los primeros hilos.
+
+La puntuación del modelo NO es porcentaje de espagueti, ni porcentaje de pieza dañada, ni avance del trabajo. El análisis no espera un porcentaje de progreso: funciona desde que la impresora reporta impresión activa y se dispone de una imagen reciente.
+
+Tras una primera puntuación >=40%, la siguiente imagen se programa 3 segundos después del análisis, en vez de 8. Dos imágenes distintas >=40% confirman la sospecha. Los 3 segundos son programación de análisis: el tiempo de respuesta de Docker y la cantidad de impresoras pueden añadir demora. Se conserva una sola inferencia global simultánea y la cámara compartida. Un fallo de cámara o detector reinicia la confirmación.
+
+Una vez confirmado, alerta al iniciar, a los 3 y a los 6 segundos; solicita pausa a los 9 si no se atiende. Nunca cancela. El botón flotante permanece sobre cualquier módulo. Para cerrar un incidente atendido se requieren tres análisis <20%, evitando reactivaciones inmediatas.
+
+Repite las fotos correctas y las de espagueti con Probar detector con imagen real: muestra umbral 40%, consulta realmente Docker y no genera controles por la foto. La vigilancia habitual en vivo permanece activa por separado. Comprueba falsos positivos durante impresiones supervisadas, diferentes colores, iluminación y fases. Para validar detección temprana necesitamos secuencias de una falla desde sus primeros hilos, no solo imágenes de acumulaciones grandes. No se promete detectar una cantidad de espagueti del 1%.
+
+Este cambio ajusta la regla de decisión; NO reentrena el modelo ni añade las categorías de falta de extrusión, torre/soportes caídos, pieza en boquilla o primera capa ausente.

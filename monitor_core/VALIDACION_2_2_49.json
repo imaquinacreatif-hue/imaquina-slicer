@@ -1,0 +1,32 @@
+{
+  "version": "2.2.49",
+  "base": "2.2.48",
+  "testsRun": 146,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "changedFunctionalFiles": [
+    "layer_playback_clock.js",
+    "panel.js: one modelProgress argument"
+  ],
+  "inputSha256": "af1c274dd12896d52af0aab5a640e66947e65969bc0b52a11b64f7951f78a287",
+  "realFileLayers": 50,
+  "realFileToolChanges": 22,
+  "controlledTimingReplay": {
+    "oldEightSecondFreezes": 7,
+    "oldTruncatedLayers": 7,
+    "newTrainedLayersComplete": 15,
+    "measuredPrinterTimings": false
+  },
+  "limitations": [
+    "Physical printer/Windows execution not tested",
+    "No continuous native layer timing trace from incident; replay intervals are controlled",
+    "First comparable complete layer still required; remaining ETA fallback unchanged",
+    "Native XY/activeTool unavailable; intra-layer animation remains an estimate"
+  ],
+  "supersededHistoricalTests": {
+    "test_release_17.test_approved_gcode_and_automatic_pause_unchanged": "compares obsolete16; current verify_baseline enforced",
+    "test_creator_playback_43.cjs": "same assertion fails on immutable48: expected timing prior to authorized44 pickup addition; test_pickup_pause_44 supersedes"
+  },
+  "allOtherApplicationFilesByteIdentical": true
+}

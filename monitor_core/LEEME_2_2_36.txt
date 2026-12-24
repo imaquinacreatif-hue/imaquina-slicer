@@ -1,0 +1,32 @@
+IMAQUINA PRINT 2.2.36 — RECEPCION LAN Y VELOCIDAD NATIVA
+
+ACTUALIZACION: ejecuta el EXE, pulsa Instalar / actualizar y abre el acceso directo.
+Conserva tus impresoras, historial y ajustes. No es una instalación limpia.
+
+G-CODE AUTOMATICO
+1. Abre Imaquina Print ANTES de enviar el siguiente trabajo desde Flash Studio en esta misma PC.
+2. Acepta el permiso de Windows para el receptor auxiliar. El programa principal conserva su ejecución normal.
+3. En el panel del modelo, el botón de recepción muestra el estado. Espera «Recepción LAN activa».
+   «Receptor abierto; esperando tráfico LAN» significa que todavía no se ha observado comunicación en ambos sentidos.
+4. Envía el trabajo mediante la conexión LAN HABITUAL de Flash Studio. No cambies su IP ni agregues un receptor localhost.
+5. El archivo se guarda solo tras la respuesta de aceptación de la impresora. Se vincula al trabajo confirmado por nombre, capas, integridad y sesión.
+   La recepción se aplica a las FlashForge HTTP8898 registradas ahora y posteriormente. Los otros protocolos conservan su lector.
+   No recupera retroactivamente archivos enviados con el receptor cerrado. Los 3MF con varias placas se rechazan ante ambigüedad.
+   La impresión enviada desde otra PC, teléfono o nube no atraviesa esta PC y no puede recuperarse por esta ruta.
+
+VELOCIDAD
+Se integran la consulta nativa y las respuestas LAN observadas. Solo se muestran mm/s recientes de la impresora.
+La ventana de recepción identifica origen y estado; el porcentaje de ajuste se mantiene separado.
+Una respuesta cero durante impresión significa velocidad de movimiento sin confirmar. Nunca se sustituye por150, por un valor anterior ni por F del G-code.
+IMPORTANTE: las dos capturas aportadas contienen130 respuestas con currentPrintSpeed=0. No se ha confirmado una fuente positiva alternativa de velocidad real para este firmware. Esta entrega no demuestra que la impresora vaya a empezar a reportarla.
+
+VALIDACION
+30 pruebas Python nuevas,42 regresiones Python,7 archivos de pruebas JavaScript y protección de funciones aprobadas.
+Reproducción local de ambas capturas: recuperación del3MF exacto y carga automática del G-code4371696 bytes, idéntico al transmitido.
+El auxiliar de recepción utiliza Winsock SIO_RCVALL_IPLEVEL en Windows, sin instalar controladores ni modificar Flash Studio.
+La reconstrucción y vinculación fueron verificadas localmente; la ejecución del nuevo receptor y del instalador en Windows, y la prueba con la impresora, siguen pendientes de comprobación física.
+Se conservan sin cambios el visor/animación/seguimiento, cambios de cabezal, IA, exclusiones, cámara, mensajes y consumo de la versión anterior con base28 protegida.
+
+Si el receptor deja de responder, abre su ventana y pulsa Reintentar recepción LAN.
+Puedes desactivarlo desde esa ventana. Windows solicitará permiso nuevamente al abrir una sesión nueva del receptor.
+El diagnóstico existente incluye estado de recepción, archivos aceptados y origen/antigüedad de la velocidad aunque no se haya cargado G-code.

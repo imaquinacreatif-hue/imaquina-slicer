@@ -1,0 +1,49 @@
+IMAQUINA PRINT 2.2.35 — RECEPTOR DE FLASH STUDIO (ENTREGA DE PRUEBA)
+Base funcional: 2.2.28 y correcciones autorizadas hasta2.2.34.
+
+CAMBIO DE ESTA ENTREGA
+Recepción por máquina del archivo exacto enviado a través del receptor local.
+Reenvía el contenido y las opciones de Flash Studio sin generar ni repetir
+órdenes. Conserva el archivo solo tras respuesta nativa code=0 y espera
+el inicio aceptado y el trabajo correspondiente. No busca G-code en carpetas
+para la máquina que tiene receptor habilitado.
+
+USO
+1. Instala la actualización y abre Imaquina Print en la PC que usa Flash Studio.
+2. En el panel PIEZA / G-CODE pulsa Recepción desde Flash Studio y Activar receptor.
+3. El diálogo muestra una IP local127.77.x.x, puerto8898. Agrega esa conexión
+   LAN en Flash Studio con el número de serie y código LAN de tu impresora.
+   La impresora permanece registrada con su IP real en Imaquina Print.
+4. Selecciona esa conexión local en Flash Studio y envía el siguiente trabajo.
+   Es necesario enviar a través del receptor; la conexión original lo omite.
+5. El receptor espera aceptación del envío/inicio e identificación del nuevo
+   trabajo. En preparación puede cargarse antes de la primera capa.
+6. Si Flash Studio no acepta la IP local, vuelve a la conexión original.
+   Esa compatibilidad todavía requiere prueba en tu Windows/Flash Studio.
+   No cambies el firmware ni el modo de red para esta prueba.
+
+VELOCIDAD: NO RESUELTA
+Se localizó el lector nativo en2.2.26: read_speed usa currentPrintSpeed y separa
+printSpeedAdjust. La función es idéntica en26,27,28 y entregas siguientes.
+Tu confirmación de150mm/s existe, pero su versión exacta no se recuperó.
+Los diagnósticos9/10 reportan0 mientras imprime. No se inventó velocidad a
+partir de G-code, ajuste porcentual o lecturas antiguas.
+El diagnóstico del laminador incluye ahora flashStudioTransfers y la velocidad
+nativa que recibió Flash Studio por el receptor, cuando consulta /detail.
+La prueba sintética150 demuestra conservación/lectura del valor, no prueba
+que tu impresora esté entregándolo en vivo.
+
+PRESERVADO
+Geometría, visor, animación, seguimiento y simulación de cabezales; IA,
+exclusiones, cámara, avisos, consumo y adaptadores de otras impresoras sin cambios.
+El receptor puede activarse por separado en las FlashForge HTTP actuales o
+futuras, incluida AD5X. Es opcional; sus adaptadores/lecturas no se modifican.
+Los demás protocolos conservan su descarga directa o mecanismo existente.
+Las máquinas registradas y los datos se conservan al actualizar.
+
+VALIDACIÓN Y LÍMITES
+13 pruebas nuevas del receptor,52 regresiones Python,3 pruebasONNX reales,
+7 verificaciones JavaScript. ModeloONNX completo verificado porSHA256.
+No se ejecutó el instalador en Windows ni se probó una impresora física.
+Esta entrega permite probar recepción; no se presenta como solución completa
+ni como recuperación confirmada de la velocidad.

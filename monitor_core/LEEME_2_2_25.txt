@@ -1,0 +1,39 @@
+IMAQUINA PRINT 2.2.25 — RESTAURAR ENTRADA DE CÁMARA PARA LA DETECCIÓN
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_25_Actualizacion.exe.
+Conserva tus impresoras, datos y exclusiones. No cambia detector, umbrales,
+pausa automática, G-code, seguimiento, color/spool ni revisión de estructuras.
+
+Se revierten los cambios de recepción y presentación de cámara de 2.2.24:
+camera.py, creator_camera.py, camera_stream_worker.js y creator_live.js
+recuperan exactamente sus archivos de 2.2.23. Los endpoints de cámara
+recuperan también esa implementación. Se conserva el lector original AD5X.
+
+MOTIVO
+El usuario reportó pérdida de detección de espagueti después de instalar 2.2.24.
+La nueva exigencia de imágenes menores de 0.5 segundos puede rechazar muestras
+que la ruta aprobada aceptaba. Un fallo de snapshot hace que vision.worker
+espere 30 segundos antes de analizar otra vez. Esa ruta aprobada no se modifica;
+se elimina el cambio de cámara que puede provocar ese fallo.
+No se ha confirmado que ese mecanismo explique por sí solo la prueba física.
+
+El diagnóstico de cámara ahora incluye visionState: estado real del análisis,
+última confianza, fecha y motivo de indisponibilidad cuando corresponda.
+Permite distinguir tener cámara visible de tener el detector analizando.
+
+VALIDACIÓN
+Se usa la rutina de vigilancia existente con un JPEG recibido hace 1.2 segundos:
+vuelve a llegar a la función de inferencia y un resultado alto simulado genera
+el incidente normal. Este caso podía quedar bloqueado por el lector de 2.2.24.
+La prueba usa una puntuación de inferencia controlada; no valida reconocimiento
+de espagueti real ni reemplaza una prueba física. También se revisan los guardas
+de seguridad, alertas supervisadas, identidades, G-code y conservación de datos.
+Los tests específicos de la política de 500 ms se retiran al revertir esa política.
+
+LAG PENDIENTE
+El usuario también comprobó retraso en Flash Studio. El JSON de 2.2.24 registró
+1.21 imágenes/s recibidas, 6 ms hasta el visor, cero descartes por antigüedad
+y una apertura del flujo. Eso no mide el tiempo entre captura física y recepción.
+Restaurar la entrada para la IA no elimina un retraso previo a la recepción.
+No se afirma que el video fluido o la detección física estén resueltos.
+No se modifica firmware ni se envían órdenes nuevas a la impresora.

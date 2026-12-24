@@ -1,0 +1,97 @@
+[
+  {
+    "test": "test_release_17.py",
+    "exit": 0,
+    "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.632s\n\nOK\n"
+  },
+  {
+    "test": "test_review_18.py",
+    "exit": 0,
+    "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.026s\n\nOK\n"
+  },
+  {
+    "test": "test_camera_binding_reset.py",
+    "exit": 0,
+    "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "test": "test_creator_endpoints.py",
+    "exit": 0,
+    "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.526s\n\nOK\n"
+  },
+  {
+    "test": "test_creator_update.py",
+    "exit": 0,
+    "output": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.029s\n\nOK\n"
+  },
+  {
+    "test": "test_creator_live.py",
+    "exit": 0,
+    "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.521s\n\nOK\n"
+  },
+  {
+    "test": "test_creator_layer_pipeline.py",
+    "exit": 0,
+    "output": "...........\n----------------------------------------------------------------------\nRan 11 tests in 1.488s\n\nOK\n"
+  },
+  {
+    "test": "test_early_detection.py",
+    "exit": 0,
+    "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 2.604s\n\nOK\n"
+  },
+  {
+    "test": "test_head_mass.py",
+    "exit": 0,
+    "output": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "test": "test_manual_cancel.py",
+    "exit": 0,
+    "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "test": "test_fleet_v16.py",
+    "exit": 0,
+    "output": "................\n----------------------------------------------------------------------\nRan 16 tests in 1.341s\n\nOK\n"
+  },
+  {
+    "test": "test_camera_worker_18.cjs",
+    "exit": 0,
+    "output": "PASS: split multipart headers and bodies, continuous reading while UI stalls, 100 queued source frames reduced to the newest, one bitmap in flight, no decoder queue.\n"
+  },
+  {
+    "test": "test_notices_ui_18.cjs",
+    "exit": 0,
+    "output": "PASS: machine messages remain visible inside the active AI alert, get their own popup afterward, refresh while the panel has an active input, and close after attendance.\n"
+  },
+  {
+    "test": "test_follow_v16.cjs",
+    "exit": 0,
+    "output": "PASS: layer telemetry wins over percent, initial purge excluded, animated path bounded to current layer, pause freezes and resumes, 20 state updates never detach live camera, camera/model identities stay separate.\n"
+  },
+  {
+    "test": "test_creator_ui.cjs",
+    "exit": 0,
+    "output": "PASS: Creator continuous MJPEG, healthy stream kept, age text absent, short outage retained, hidden stream stopped and reopened, normalized zones, summed heads, escaped floating notice, attending closes notice.\n"
+  },
+  {
+    "test": "test_gcode_animation.cjs",
+    "exit": 0,
+    "output": "PASS: travel, extrusion, interpolation, tool changes and arcs\n"
+  },
+  {
+    "test": "test_native_notices_18.py",
+    "exit": 0,
+    "output": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.019s\n\nOK\n"
+  },
+  {
+    "test": "test_camera_surface_18.cjs",
+    "exit": 0,
+    "output": "PASS: worker canvas displays frames and measured latency, healthy checks keep connection, old workers discarded, every bitmap released, hidden surface stopped; G-code DOM untouched.\n"
+  },
+  {
+    "test": "test_live_17.cjs",
+    "exit": 0,
+    "output": "PASS: one continuous JPEG connection, 20 checks preserve stream, measured source FPS, stale source labeled, failure reconnects, hidden camera stops, printer ownership retained; no WebRTC or snapshot polling.\n"
+  }
+]

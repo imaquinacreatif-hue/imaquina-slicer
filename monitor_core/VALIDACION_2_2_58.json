@@ -1,0 +1,49 @@
+{
+  "version": "2.2.58",
+  "base": "2.2.57",
+  "offlineAudit": {
+    "passed": true,
+    "wheels": 57,
+    "windowsDependencyClosure": true,
+    "sha256Files": 63,
+    "pinnedModel": true,
+    "fullSignedContainerInstallers": [
+      "python-3.13.13-amd64.exe",
+      "MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
+      "VC_redist.x64.exe",
+      "dotnet48-offline.exe"
+    ],
+    "networkDownloadCommands": false,
+    "physicalWindowsExecuted": false
+  },
+  "noIndexResolver": {
+    "packages": 57,
+    "allLocal": true,
+    "target": "Windows AMD64 CPython3.13",
+    "mode": "pip dry-run; Windows marker closure checked independently"
+  },
+  "regressionSuitesPassed": [
+    "background_lead_57",
+    "first_boundary_56",
+    "file_origin_55",
+    "native_counter_validation_54",
+    "preparation_start_53",
+    "short_layer_continuity_52",
+    "single_tool_assignment_51",
+    "monotonic_start_50",
+    "tool_pattern_pacing_49",
+    "join_running_46",
+    "active_head_45",
+    "pickup_pause_44",
+    "layer_playback_40"
+  ],
+  "baseline": "Funciones aprobadas de base 2.2.28: verificadas",
+  "functionalChanges": "None; only release_info identification; all prior application code byte-identical",
+  "limitations": [
+    "No native Windows installer execution here; VC/.NET/WebView registry and elevation flows statically reviewed only",
+    "Compilation remains automatic on user Windows, using included resources; not precompiled Windows application delivery",
+    "Windows components may request administrator permission or restart if missing; existing compatible installations are detected",
+    "Source ZIP excludes large redistributable binaries; complete EXE includes them"
+  ],
+  "packageContentBytes": 719825095
+}

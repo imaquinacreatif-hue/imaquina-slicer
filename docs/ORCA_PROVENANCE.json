@@ -1,0 +1,32 @@
+{
+  "engine": "OrcaSlicer",
+  "version": "v2.5.3",
+  "officialRelease": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3",
+  "source": "https://github.com/OrcaSlicer/OrcaSlicer/tree/v2.5.3",
+  "sourceArchive": "https://github.com/OrcaSlicer/OrcaSlicer/archive/refs/tags/v2.5.3.tar.gz",
+  "license": "AGPL-3.0",
+  "unmodifiedEngine": true,
+  "assets": [
+    {
+      "name": "motor.zip",
+      "bytes": 202093883,
+      "sha256": "b584b648c650e317fa506490317a57f38d1cf9b71d94656c717ce8ed395ea5e2"
+    },
+    {
+      "name": "catalog.zip",
+      "bytes": 1183551,
+      "sha256": "6e2141b5b90251cdcb1ca872c8928909726839a08435486648abfe4ec5bb3170"
+    },
+    {
+      "name": "orca-source-v2.5.3.tar.gz",
+      "bytes": 129951787,
+      "sha256": "f926750c3f784c957d96681892ecc748725cbfa6b5c91c4d38c437fecdca6e26"
+    }
+  ],
+  "additionalProfiles": {
+    "vendor": "Flashforge",
+    "addedFiles": 676,
+    "sourceArchiveSha256": "f926750c3f784c957d96681892ecc748725cbfa6b5c91c4d38c437fecdca6e26",
+    "existingFilesOverwritten": false
+  }
+}

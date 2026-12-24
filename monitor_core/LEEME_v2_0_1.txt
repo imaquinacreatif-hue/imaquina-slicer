@@ -1,0 +1,52 @@
+IMAQUINA PRINT v2.0.1 — CORRECCION DE LECTURAS FLASHFORGE
+
+Compila con COMPILAR_EXE.bat e instala salida\Imaquina_Print_Setup.exe.
+Se conservan los datos y perfiles; no hay que registrar bobinas otra vez.
+El ZIP contiene fuente, no un EXE compilado en Windows.
+
+DIAGNOSTICO DEL CASO
+La exportación de la AD5X mostró timeout en el servicio de datos. En ese momento
+la cámara funcionaba pero los slots procedían de una lectura guardada anterior.
+Un timeout no demuestra si el origen está en Wi-Fi, firmware o conexiones concurrentes.
+
+CAMBIOS
+- Una sola consulta /detail por lectura, que autentica y obtiene el estado.
+  Antes, un cliente nuevo hacía una consulta en initialize() y otra para leer;
+  si la segunda se demoraba, se descartaba la primera y se repetía el ciclo.
+- El plan del archivo se consulta por separado, bajo el mismo bloqueo de impresora,
+  con máximo 2 s por intento y una consulta por minuto. No descarta el estado válido
+  ni retrasa su publicación al panel.
+- Un timeout aislado conserva el cliente HTTP. Se reinicia después de tres fallos
+  consecutivos para no abrir/cerrar la conexión en cada retraso.
+- La exportación identifica la operación /detail cuando falla FlashForge.
+- Aviso visible cuando hay materiales guardados sin confirmación actual.
+- Los gramos del último trabajo indican el material y color históricos, para no
+  presentarlos como consumo de la bobina nueva cargada en ese slot.
+- Un cambio a PLA blanco recibido de la máquina actualiza la lectura y su caché;
+  no cambia los datos históricos del PETG anterior.
+
+LIMITES / PRUEBA DE CONEXION
+Esta corrección reduce consultas innecesarias; no garantiza solucionar un servicio
+que deja de responder también al laminador. No modifica firmware ni ajustes de red.
+1. Cierra por completo Imaquina Print y deja solo Flash Studio, primero sin cámara.
+2. Observa varios minutos. Luego activa solo su cámara y repite.
+3. Abre la versión nueva del monitor y compara. Esto ayuda a localizar conflictos.
+4. Si hay cortes aun sin monitor, revisa IP de la pantalla y red de la impresora.
+   En Windows puedes observar: ping -n 30 192.168.0.28
+   Si nunca responde a ping, puede bloquear ICMP: no demuestra por sí solo una caída.
+   Si la impresora responde habitualmente pero pierde respuestas durante el corte,
+   es una pista de red/impresora. Ping estable no garantiza que /detail funcione.
+5. Si usa Wi-Fi, una prueba temporal por Ethernet ayuda a aislar la conexión inalámbrica.
+   LAN Only es el modo de acceso, no indica si el enlace es inalámbrico o por cable.
+6. No reinicies ni cambies firmware durante una impresión.
+
+VALIDACION
+Tres pruebas nuevas: una sola lectura por ciclo, cambio PETG negro a PLA blanco y
+persistencia automática, consulta de archivos bloqueada sin perder datos vivos,
+y recuperación del cliente HTTP ante timeouts. También pasan las ocho pruebas v2.
+Se usaron respuestas simuladas y la biblioteca FlashForge 1.6.0; pendiente prueba
+con la AD5X real y compilación/instalación en Windows.
+
+Se conservan la interfaz, calibración, cámara compartida, pausa/reanudación y
+conector IA local de v2.0.0. Para configurar la IA consulta LEEME_v2_0_0.txt.
+La IA continúa experimental; necesita servicio local operativo y validación física.

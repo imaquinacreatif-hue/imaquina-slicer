@@ -1,0 +1,102 @@
+{
+  "version": "2.2.62",
+  "base": "2.2.61",
+  "tests": [
+    {
+      "test": "background_lead_57",
+      "passed": true,
+      "output": "PASS57:56 offscreen/hidden render gap reproduced; loaded Creator clocks continue independently of canvas/navigation, same-layer return immediate; pause/stale/binding/new-model/demo/AD5X guards; per-machine isolation;3.5s display-only lead at rates.25/1/3 and fixed2s pickup, prefix1:1, no timing-bank mutation or cumulative lead. Browser suspension/network loss still governed by freshness.\n"
+    },
+    {
+      "test": "first_boundary_56",
+      "passed": true,
+      "output": "PASS56: captured98->21->1->2 startup and actual first-layer end281.961s reproduce55 prefill at13s;56 keeps first path continuous with native2 unchanged; no early prefill, pacing training or stale packet bypass; full first-path playback before boundary; new-job index isolated.98-layer XY geometry not attached; physical timing not verified.\n"
+    },
+    {
+      "test": "file_origin_55",
+      "passed": true,
+      "output": "PASS55: actual optimized Mazapan49 file; captured startup poll values/spacing; file starts0 including16.85s prefix; no first-layer prefill; local2->1 mapping; native input immutable; prefix1:1; pause/stale/reconnect/elapsed reset/new job/late join/AD5X guards; original parsed model exact. Physical timing remains estimated.\n"
+    },
+    {
+      "test": "native_counter_validation_54",
+      "passed": true,
+      "output": "PASS54: exact captured49->27->2->4->2 values validated; false initial counters and isolated4 do not move confirmed layer or reset clock; normal consecutive progress immediate; confirmed jumps accepted; raw data immutable; stale/count/elapsed safeguards; compressed integration remains tracking. Actual mazapan geometry/continuous physical timing not provided.\n"
+    },
+    {
+      "test": "preparation_start_53",
+      "passed": true,
+      "output": "PASS53: controlled preparation sequence reproduces52 premature start then regression wait;53 starts on positive native print time even layer2 after higher prep counter; layer0/elapsed0 latch; late-join/short-layer/rollback guards; no mid-print zero-counter replay. Exact physical intermediate trace unavailable.\n"
+    },
+    {
+      "test": "short_layer_continuity_52",
+      "passed": true,
+      "output": "PASS52: real lavadero102 geometry; controlled skipped-poll trace reproduces51 repeated waits and52 keeps current-layer playback; real layer41-45 ranges at controlled4.6s duration complete and train; partial/skipped layers never train; generic clock unchanged; bounded reset reasons. Physical timing trace not available.\n"
+    },
+    {
+      "test": "single_tool_assignment_51",
+      "passed": true,
+      "output": "PASS51: real lavadero T2 and102 layers; two fresh corroborated polls map to physicalT4/grey; repeated/stale/contradictory/multitool data rejected; same XY/timing/parser/geometry; one activeT4 + parkedT1/T2/T3; correct completed/current color; diagnostic export includes mapping.\n"
+    },
+    {
+      "test": "monotonic_start_50",
+      "passed": true,
+      "output": "PASS50: reproduces49 repeated wait using corrected-time jitter; fresh layer boundary starts Creator animation; monotonic movement unaffected by offset updates; pause/stale gates preserved; AD5X/default clock identical. Reading3/273 is real; jitter/preceding trace/model geometry are controlled.\n"
+    },
+    {
+      "test": "tool_pattern_pacing_49",
+      "passed": true,
+      "output": "{\"pass\":true,\"layers\":50,\"changes\":22,\"controlledReplay\":true,\"oldEightSecondFreezes\":7,\"oldTruncatedLayers\":7,\"newTrainedLayers\":15,\"physicalTimingVerified\":false}\n"
+    },
+    {
+      "test": "join_running_46",
+      "passed": true,
+      "output": "PASS46: late start/load hides unknown partial layer; fresh observed boundary starts correct current tool change; normal preparation-to-first-layer; stale/reconnect/new job/reset invalidate;52 forward skip follows current layer; pause/resume; layer count guard; completed geometry only; AD5X unaffected.\n"
+    },
+    {
+      "test": "active_head_45",
+      "passed": true,
+      "output": "PASS45: reproduces44 overlay with stale/default T1; fixes pickup/return/purge/extrusion for all4 tools; one active glyph +3 parked, correct color/label, repeated frames; entire parser output/timing unchanged; AD5X/native telemetry untouched.\n"
+    },
+    {
+      "test": "pickup_pause_44",
+      "passed": true,
+      "output": "PASS44: stationary pickup exactly2s per true Creator change; T0-T3; duration grows2s/change; explicit immediate G4 reused; later purge wait preserved; fixed clock .25/1/3 rates; measured-pose hold; no geometry/scene/AD5X changes.\n"
+    },
+    {
+      "test": "layer_playback_40",
+      "passed": true,
+      "output": "PASS: native ETA pacing, measured consecutive layers, no training partial layers, per-printer/job state, pause/resume, clock reset, skipped/regressing layers, stale freeze, unchanged geometry.\n"
+    },
+    {
+      "test": "command_timing_60",
+      "passed": true,
+      "output": "{\"passed\":true,\"realFiles\":[{\"file\":\"optimized_mazapan_49_55.gcode.gz\",\"layers\":49,\"oldSeconds\":1087.828486672055,\"newSeconds\":1635.2602113619166,\"accelerationCommands\":1931,\"unmeasuredThermalWaits\":7},{\"file\":\"top_50_layers_49.gcode.gz\",\"layers\":50,\"oldSeconds\":1643.9613503691028,\"newSeconds\":3346.859967803837,\"accelerationCommands\":9929,\"unmeasuredThermalWaits\":24},{\"file\":\"lavadero_102_51.gcode.gz\",\"layers\":102,\"oldSeconds\":1539.601486675017,\"newSeconds\":2439.9827835387064,\"accelerationCommands\":6936,\"unmeasuredThermalWaits\":2}],\"physicalExecutionVerified\":false}\n"
+    },
+    {
+      "test": "fleet_61",
+      "passed": true,
+      "output": "PASS: shared options, one physical AD5X head, Creator four heads, no early layers, 96-second resume wait, connections only Home, head glyph rendering\n"
+    },
+    {
+      "test": "shared_start_61",
+      "passed": true,
+      "output": "PASS: actual AD5X zero-percent trace, no early fake layers, late signal anchors current layer, exact Creator clock parity, camera-less new machine, common topology and view policy\nPASS: camera-less percentage-only compatible adapter, honest estimated mode, 0% empty bed and pause/resume evidence\n"
+    },
+    {
+      "test": "ad5x_native_62",
+      "passed": true,
+      "output": "PASS: real AD5X elapsed0->3->28 trace with frozen percent/odometer, no prefilled first layer, reported XYZ head while waiting, fresh/range guards, canvas pose invalidation and one physical T1\n"
+    },
+    {
+      "test": "creator_preserved_62",
+      "passed": true,
+      "output": "PASS: full real Creator49 parsed object equality, exact head poses, 180 clock states including pause/reheat/resume, and unchanged Creator progress presentation\n"
+    }
+  ],
+  "unchangedComparedFiles": 443,
+  "nativeDetectorAndAlertsUnchanged": true,
+  "creatorClockAndModelParityWith61": true,
+  "windowsExecutionVerified": false,
+  "physicalExecutionVerified": false,
+  "browserExecutionVerified": false
+}

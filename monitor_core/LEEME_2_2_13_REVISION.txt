@@ -1,0 +1,32 @@
+IMAQUINA PRINT 2.2.13 — CANDIDATA DE REVISIÓN, BASE 2.2.9
+
+Esta entrega contiene código fuente y COMPILAR_EXE.bat. No incluye un EXE compilado ni validación física de la impresora o Safari/iPhone.
+No se presenta como cumplimiento completo de las 12 mejoras.
+
+Cambios implementados para Creator 5 Pro:
+- Mantiene el detector nativo, umbrales, reloj de alertas, pausa y motor de animación de 2.2.9. No cambia ff_materials ni la clase de cámara de AD5X.
+- Espera durante preparación cuando la máquina informa capa cero y avance cero; la falta de capa no desactiva indefinidamente el detector que funcionaba.
+- Editor de zonas rectangulares excluidas: permanente por máquina o solo el trabajo actual. La configuración temporal caduca al cambiar el trabajo. No modifica la imagen original guardada.
+- Región de cabezales configurable en el editor. Empieza desactivada para no ocultar la pieza. NO identifica automáticamente cabezales móviles; selecciona solo zonas que no cubran la pieza.
+- Localiza la región probable mediante sensibilidad del detector y dibuja un círculo rojo en la captura original. La ventana y descarga se actualizan cuando termina la localización; el reloj de alerta no espera este proceso. Si no hay evidencia localizada, muestra esa limitación y conserva la captura sin inventar una marca.
+- Video continuo MJPEG, procesamiento de la imagen completa más reciente y sin texto intermitente de antigüedad. MJPEG es la transmisión JPEG multipart de la cámara, no un nuevo códec MPEG. Reconexión sin reiniciar la impresora. La mejora real de retraso requiere prueba en tu red e iPhone.
+- Verifica el identificador de máquina al reutilizar cámaras y recuperar modelos; descarta respuestas de G-code que quedaron obsoletas.
+- Creator admite G-code hasta 100 MB y conserva archivos locales del laminador grandes, incluso archivos G-code con nombres distintos vinculados por miniatura exacta y número de capas. AD5X conserva límites y ruta anterior. El archivo debe existir en la PC que ejecuta la app o en una carpeta accesible; no se implementa una descarga desde un endpoint desconocido de la Creator. Nunca elige solo por parecido del nombre o por cantidad de capas.
+- Mantiene carga manual y protege un vínculo válido del trabajo contra sobreescritura automática. Corrige carga de modelos con el visor abierto sin modificar cálculo de velocidades, recorrido ni sincronización original.
+- Avisos recibidos de la máquina en ventana flotante, con Atender y reanudar cuando está pausada. Atender registra que se vio el aviso: no equivale a pulsar Aceptar en la pantalla de la impresora. Si el firmware no transmite el texto, indica el estado disponible.
+- Contador total continuo y reparto estimado por cabezal usando selector y temperaturas corroborados. Cambios ambiguos quedan sin asignar y se incluyen en el total. No fabrica consumos previos que no fueron observados.
+- Exportación identificada por máquina incluye lectura, vigilancia y vínculo del trabajo.
+
+MEJORA 12 — PENDIENTE
+Se lee la capa real reportada por la impresora y la altura prevista del G-code. Eso NO es medición de altura real ni comparación geométrica de extrusión. No se activa una alerta de altura/falta de extrusión basándose en esta predicción. Falta un método calibrado de relación cámara/pieza y validación con fallas reales para implementar esa comparación sin falsos positivos.
+La muestra HULA tiene 90 capas; la lectura correcta informa 16/90, avance 33 %. La capa 16 tiene Z previsto 3.25 mm y espesor previsto 0.20 mm. No se interpreta el 33 % de tiempo como 33 % de capas.
+
+VERIFICACIÓN
+Pasan pruebas de contadores, selección de filamentos, detección temprana, flota, atención/pausa, límites de imagen, vínculos G-code, captura del laminador, zonas, consumo Creator, MJPEG y avisos por HTTP. Pasan controles de sintaxis Python/JavaScript y animación de viajes, extrusión, interpolación, cambios de herramienta y arcos.
+Prueba adicional con tu HULA: archivo mayor de 15 MB conservado y vinculado mediante su miniatura; contexto correcto de capa 16. No demuestra igualdad de bytes con el archivo enviado a la máquina; esa validación depende de la copia local del laminador.
+Se verificaron archivos idénticos a 2.2.9: alerts.py, native_detector.py, ff_materials.py y models.js. También se verificaron estructuras idénticas de bridge.control, vision.infer y CameraHub de AD5X.
+El test histórico que exige huellas idénticas de vision.py/camera.py falla por las modificaciones autorizadas de envoltura y cámara Creator. deteccion_aprobada.json permanece sin cambios; no se reescribieron huellas para ocultarlo.
+No se ejecutó inferencia ONNX real en este entorno ni se compiló Windows. No se midió latencia real ni se comprobó detección por capas.
+
+COMPILACIÓN
+Descomprime y ejecuta COMPILAR_EXE.bat en Windows. Descarga dependencias y prepara el modelo nativo aprobado; verifica integridad antes de compilar. Resultado: salida\Imaquina_Print_Setup.exe.

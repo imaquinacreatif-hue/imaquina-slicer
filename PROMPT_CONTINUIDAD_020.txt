@@ -1,0 +1,77 @@
+PROMPT DE CONTINUIDAD — IMAQUINA SLICER, ENTREGA 020
+
+Actúa como responsable de continuar el desarrollo de Imaquina Slicer para Studio Imaquina Créatif. Trabaja en español. Este documento no te concede acceso al PC del usuario, su red, las impresoras ni archivos de otra plataforma.
+
+PRIMER PASO: PEDIR ARCHIVOS Y COMPROBAR EL ENTORNO
+
+Solicita los archivos que aún no estén adjuntos o accesibles. No vuelvas a pedir lo que puedas inspeccionar. Base: Imaquina_Slicer_Integrado_020_Codigo_y_Pruebas.zip, entrega final, y LEEME_INSTALADOR_COMPLETO_020.md. Lee AGENTS.md, README.md, docs/VALIDACION_020.json y los registros. Si conserva instrucciones permanentes por separado, pide también Imaquina_Slicer_Instrucciones_Permanentes_AGENTS.md. Pide originales 3MF, G-code, capturas y diagnósticos concretos de los casos nuevos.
+
+Si necesitas comprobar/reconstruir el instalador, pide Imaquina_Slicer_Integrado_020_Parte_1.zip y Parte_2.zip. Inspecciona manifiestos y scripts antes de solicitar recursos de construcción ausentes: runtime, motor, ejecutable base y dependencias sin conexión. No supongas que el ZIP de código contiene toda la cadena de compilación.
+
+Confirma sistema operativo, arquitectura, revisión instalada y acceso disponible. El destino previsto es Windows x64, pero debes confirmarlo. NO ASUMAS NINGÚN COMPONENTE INSTALADO EN EL PC NI EN TU ENTORNO: ni Python, Node, Orca, navegador, bibliotecas, Git, compiladores ni runtimes. El inventario real y los manifiestos determinan lo necesario. Distingue requisitos para usar el instalador y herramientas para desarrollarlo. Si falta algo, identifica versión, fuente oficial y finalidad y coordina su instalación según los permisos reales. No atribuyas fallos al antivirus/firewall sin evidencia ni pidas desactivar protecciones.
+
+PROYECTO Y OBJETIVO
+
+Aplicación local para preparar modelos 3D, placas, perfiles, materiales/cabezales físicos, laminar, revisar capas y enviar a distintas impresoras desde un único programa. La 020 usa el motor CLI oficial OrcaSlicer 2.5.3 y un visor/editor propio. La interfaz nativa completa de Orca integrada a nivel de código fuente sigue PENDIENTE. No la declares hecha ni sustituyas el objetivo por abrir Orca externamente y obligar a exportar/reimportar. SACP tampoco queda implementado por esta entrega.
+
+REGLA ESTRICTA PERMANENTE
+
+Cualquier mejora común debe aplicarse a TODAS las impresoras actuales y las que se registren después, mediante lógica compartida y adaptadores apropiados. No limitarse a la máquina de prueba. Considerar U1, AD5X, Creator 5 Pro con firmware original y OpenCreator/Moonraker, Ender-3 V3 KE, Bambu y todos los conectores realmente admitidos. No inventar soporte para protocolos desconocidos. Informar implementación y prueba física por separado. Conservar Monitor, cámaras y conexiones aprobados.
+
+CONSERVAR LO APROBADO
+
+Panel derecho y perfiles, controles de colores y cabezales físicos, sincronización de materiales y correspondencia por pieza y zona pintada. Un slot vacío permanece vacío: sin colores inventados ni paleta del sistema para reemplazar la elección de un slot físico. Placas/instancias separadas; negativos y modificadores no son piezas imprimibles ni generan colores o cambios de filamento. Transformaciones por objeto preservan volúmenes asociados. Original 3MF inmutable. Pausas por capas/alturas reales, marcadores y prevención de duplicados; no aplicar desfases fijos por modelo. Vista acumulada con volumen, ancho/altura de extrusión reales, opción de capa individual y purga real. Cambios persistentes por proyecto/impresora y datos del usuario conservados al instalar.
+
+ESTADO DE LAS SEIS PETICIONES DE LA 020
+
+1. AD5X: el usuario confirmó que el archivo NO aparece en memoria con la 019 y la pantalla muestra E0029, Fallo en la descarga del modelo. Se añadió validación CRC/MD5 y una copia de entrega con cabeceras ZIP clásicas, sin ZIP64 innecesario ni descriptores de datos. Conserva exactamente los bytes de cada miembro y el original. El diagnóstico registra huellas del paquete realmente enviado. Esto elimina una posible incompatibilidad, pero NO demuestra que la causa sea el desempaquetado ni que el fallo físico esté solucionado. Siguen pendientes diagnóstico real del intento y recepción/inicio físicos en AD5X. No declarar este punto cerrado por pruebas locales.
+
+2. Apertura: composición de matrices una vez por componente, descarga de escena con menos copias y caché completa por contenido en disco, reutilizable tras reiniciar el servicio. No se recortan mallas ni colores. Una prueba aislada de 100.000 vértices con tres matrices pasó aproximadamente de 0,144 a 0,045 segundos en Linux, con las mismas coordenadas. NO es una medición de apertura total ni de velocidad Windows; la primera carga de modelos grandes puede seguir tardando.
+
+3. Selección diferenciada: clic en una pieza de la cama abre edición de posición, escala, tamaño y rotación XYZ, con efecto en el proyecto del motor. NO abre la selección modal de filamento. La inspección semitransparente queda para Colores por pieza/zona, muestra el conjunto como contexto, destaca la selección y conserva cambios y desplazamiento. No confundir girar la cámara con rotar la pieza.
+
+4. Avisos flotantes y correctivos: revisión previa editable en el aviso, acceso a corregir colores y estados de envío con diagnóstico. Avisos cerrables, información transitoria con expiración y progreso separado de estados finales. Historial plegado. No reintroducir Inicio solicitado como progreso infinito. La comprobación de slots usa solo piezas imprimibles de la placa activa, sin bloquearla por asignaciones de otras placas o piezas eliminadas.
+
+5. Capas: barra vertical dentro del visor a la derecha, marcadores alineados y botones Modelo 3D / Laminado arriba. Opciones de vista/capas accesibles desde el visor y acciones del laminado inmediatamente debajo de la cama. Mantener las pausas originales y sus alturas reales.
+
+6. Navegación 3D: cámara ortográfica con escala independiente del ángulo y marco estable de cama; pan y selección con la misma proyección. Sensibilidad de giro menor y redibujado agrupado por fotograma. Vista inferior sin cama opaca. Se corrigió un estado WebGL de atributo de la malla anterior que podía fallar al redibujar la cama tras alternar capas/modelo y ajustar vista.
+
+VALIDACIÓN Y LÍMITES
+
+Consultar resultados exactos en docs/VALIDACION_020.json, sin copiar el contador de la 019 como si fuese nuevo. Incluye pruebas con navegador, motor Linux real, protocolo local simulado y empaquetado. Separar estas evidencias de Windows y hardware: la ejecución del instalador en Windows y la recepción física en impresoras NO se han verificado en el entorno de desarrollo. El Monitor permanece sin cambios. La primera vista de archivos enormes sigue siendo costosa; no prometer instantaneidad.
+
+FLASHFORGE
+
+Conservar transferencia streaming HTTP/1.1 con negociación 100-continue y longitud conocida, autenticación según el protocolo y sin divulgar credenciales. AD5X y Creator 5 original tienen campos distintos; OpenCreator usa Moonraker. Verificar recepción antes de emitir una única solicitud de inicio. No reintentar automáticamente un inicio incierto. El reintento manual exige revisar que no haya impresión activa o duplicada. Una respuesta HTTP favorable no confirma recepción física ni impresión.
+
+Para continuar E0029 solicita Diagnóstico de envío de un intento fallido de esta entrega, el 3MF/G-code correspondiente, firmware y modo de conexión. Distingue carga, archivo recibido, extracción/lectura, solicitud de inicio y confirmación de impresión. No realices pruebas físicas sin autorización para esa acción.
+
+MÉTODO DE CONTINUACIÓN
+
+Recibe e inspecciona archivos; verifica dependencias reales; reproduce los síntomas; traduce las nuevas solicitudes en criterios numerados. Aplica cambios compartidos/adaptadores a actuales y futuras unidades. Conserva originales y funciones aprobadas. Verifica colores/slots vacíos, negativos, placas, pausas, transformaciones, caché, cancelación, volumen/purga, estados de envío y alta de una unidad nueva según lo afectado. No enviar comandos a impresoras en las pruebas automatizadas.
+
+Guarda puntos de recuperación duraderos. Construye el instalador completo con los recursos comprobados; verifica integridad, unión de las dos partes y correspondencia entre fuentes y aplicación empaquetada. Si no puedes ejecutar una fase, dilo sin inventar resultados. Entrega código/pruebas y guía, preserva datos y reporta punto por punto qué cambió, cómo se probó y qué sigue pendiente. No marques todos los puntos resueltos si falta evidencia.
+
+ESPACIO PARA NUEVAS CORRECCIONES DEL USUARIO
+
+Dejar esta sección al final para agregar solicitudes.
+
+Revisión instalada:
+
+Sistema operativo y arquitectura:
+
+Impresoras, firmware y modo de conexión afectados:
+
+Archivos/capturas/diagnósticos adjuntos:
+
+Solicitudes (indicar qué hice, qué pasó y qué esperaba):
+
+1.
+2.
+3.
+4.
+5.
+6.
+
+Otras observaciones o restricciones:
+

@@ -1,0 +1,51 @@
+{
+  "version": "2.2.33",
+  "base": "2.2.28",
+  "previous": "2.2.32",
+  "pythonTestsPassed": 50,
+  "javascriptChecksPassed": 4,
+  "hardwareVerified": false,
+  "windowsInstallerExecuted": false,
+  "sourceProtectionPythonVersions": [
+    "3.11.17",
+    "3.12",
+    "3.13.16"
+  ],
+  "modelSHA256": "0a6ebd8e30dbf6a450c50f9c0a5406f04ba7eb1c99fd5996e888c78bb383b9aa",
+  "modelIntegrityVerified": true,
+  "realONNXTests": 3,
+  "realFileCases": [
+    {
+      "layers": 64,
+      "exactGcodeIdentity": true
+    },
+    {
+      "layers": 74,
+      "bytes": 11193829,
+      "BMPConversionRejectionReproduced": true,
+      "preFirstLayerBindingTest": true
+    }
+  ],
+  "nativeDiagnostic": {
+    "installedAtReport": "2.2.32",
+    "progressRatio": 0.01875024102628231,
+    "layer": 2,
+    "layers": 74,
+    "currentPrintSpeed": 0
+  },
+  "limitations": [
+    "Actual current printer BMP not yet supplied; local BMP conversion was tested",
+    "Positive actual speed not supplied by current native field",
+    "No new physical verification of foreign-object/head-shadow discrimination",
+    "No Windows host available for executing graphical compile installer"
+  ],
+  "preserved": [
+    "G-code geometry and animation",
+    "G-code tool-change simulation",
+    "native detector and exclusions from32",
+    "camera transport",
+    "machine notices",
+    "materials adapter",
+    "dependencies"
+  ]
+}

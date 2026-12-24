@@ -1,0 +1,116 @@
+IMAQUINA PRINT v2.0.0 — INTERFAZ Y DETECCION LOCAL (EXPERIMENTAL)
+
+INSTALAR / ACTUALIZAR EN WINDOWS
+1. Descomprime este paquete. Si tienes perfil_consumo.json, colócalo en esta carpeta.
+2. Ejecuta COMPILAR_EXE.bat con Python 3.11+ x64 instalado.
+3. Ejecuta salida\Imaquina_Print_Setup.exe. Usa el acceso directo instalado.
+El instalador conserva los datos locales y crea respaldo al actualizar.
+No necesita Inno Setup. Este ZIP contiene código fuente, no un EXE ya compilado.
+La compilación y ejecución del EXE en Windows requieren validación en tu PC.
+
+INTERFAZ
+Todas las impresoras comparten la misma ficha. Selecciona una o varias; usa × para
+ocultar cada ficha. “Desplegar cámara y datos” muestra el panel completo.
+La columna izquierda contiene avance, capa, tiempos y cámara/modelo. La derecha,
+temperaturas y slots. Los objetivos térmicos son lecturas, nunca campos editables.
+La vista Cámaras muestra los equipos registrados. Sin imagen disponible no hay IA.
+Temperaturas no reportadas, potencia, flujo y otros campos desconocidos muestran —.
+No se deduce que cuatro slots sean cuatro cabezales.
+PC e iPhone usan el mismo servidor y una sola conexión a cada cámara.
+
+CONTROL
+Solo pausa y reanudación para adaptadores FlashForge HTTP, Moonraker y OctoPrint.
+No se permite cancelar, modificar temperaturas o configurar filamentos, ni mediante
+una solicitud manual al servidor. Creality original sigue siendo experimental y
+sin comandos de control hasta verificar su protocolo en el firmware concreto.
+Un comando aceptado es “solicitud enviada”; el estado posterior confirma la pausa.
+Datos con más de 15 segundos, estado incompatible o un trabajo cambiado bloquean
+la orden. Hay protección contra solicitudes duplicadas en cinco segundos.
+Compatibilidad con la pausa de cada máquina requiere prueba física supervisada.
+
+CONSUMO
+Longitud: contador de la impresora. Gramos: cálculo nominal según material o perfil
+calibrado de las versiones anteriores; no son lecturas de una báscula.
+El ritmo m/min y g/min es un promedio entre consultas de un contador disponible,
+no un sensor instantáneo de extrusión ni de peso. No funciona con contadores ausentes.
+El consumo por cabezal solo se acumula cuando el cabezal está informado en ambas
+lecturas y es el mismo. Un cambio entre consultas queda sin atribuir a un cabezal.
+El consumo por slot conserva la atribución aproximada de las versiones anteriores.
+Si un firmware no informa slot/cabezal/material, no se inventa ni se usa el plan del
+laminador como consumo real. Para resolver un dato faltante necesitamos una lectura
+exportada de esa impresora y verificar lo que realmente entrega su protocolo.
+Los gramos por cabezal son nominales y pueden quedar desconocidos si falta material.
+El aprendizaje por pesaje y los perfiles portátiles siguen disponibles.
+
+DETECTOR LOCAL OPCIONAL
+El monitor funciona sin detector. La detección usa el servicio ML de Obico para
+posibles fallos tipo spaghetti; no detecta todos los defectos de una pieza.
+No sustituye supervisión, puede tener falsos positivos o pasar por alto fallos.
+Se entrega un conector real al protocolo /p/?img=..., no imágenes simuladas ni una
+regla de diferencia de píxeles que afirme detectar fallos.
+
+Preparación del servicio (Windows x64):
+1. Instala/inicia Docker Desktop con contenedores Linux en el equipo del detector.
+2. Ejecuta PREPARAR_DETECTOR.bat. Descarga una versión fijada del código oficial
+   de Obico y compila su servicio ML; los modelos se descargan durante la compilación.
+   Solo se inicia el servicio ML, no los componentes web/Redis de Obico.
+3. Espera su arranque: docker compose -f detector-compose.yml ps
+   Diagnóstico: docker compose -f detector-compose.yml logs --tail 100 detector
+4. En Imaquina Print > Conexión de cada impresora:
+   Servidor: http://IP-LAN-DEL-DETECTOR:3333
+   IP LAN de esta PC: IP de la computadora que ejecuta Imaquina Print.
+   Token: contenido de TOKEN_DETECTOR.txt, creado por el preparador.
+   Habilita “Detectar spaghetti...”. Guarda configuración.
+5. Permite tráfico privado 3333 al detector y 8765 al monitor según tu firewall.
+   No publiques esos puertos en Internet. Usa el enlace de acceso de la app en iPhone.
+6. Antes de operar sin atención, prueba cámara, conectividad del detector y pausa
+   manual con una impresión de prueba, supervisada. El estado debe indicar IA local
+   activa y una hora de análisis reciente. “Sin análisis válido” significa que la
+   protección visual NO está funcionando. La instalación del modelo y su precisión
+   aún no se han probado con tus cámaras ni este EXE en Windows.
+
+Si Docker está en esta misma PC usa su IP LAN, no 127.0.0.1 como IP de retorno:
+localhost dentro del contenedor se refiere al contenedor, no al monitor de Windows.
+El servidor ML puede residir en otro equipo de la LAN. El monitor y el detector
+necesitan permanecer encendidos. Se limita el contenedor a 2 CPU y 2 GB; una sola
+inferencia simultánea, intervalo mínimo 8 s por impresora, reparto por turnos.
+La velocidad efectiva dependerá del modelo, equipo y número de impresoras.
+El ciclo de alertas corre por separado del análisis para evitar que una inferencia
+lenta retrase alertas de una incidencia ya confirmada.
+Detener servicio: docker compose -f detector-compose.yml stop
+Reiniciar: docker compose -f detector-compose.yml up -d
+No borres .env ni TOKEN_DETECTOR.txt para conservar el token del detector.
+
+ALERTAS Y PAUSA AUTOMATICA
+Dos imágenes nuevas consecutivas con confianza >=90% inician una incidencia.
+Este umbral no significa una exactitud del 90% y necesita validación con cada cámara.
+Primera alerta t=0; segunda t=3 s; tercera t=6 s; solicitud de pausa t=9 s, si no
+se atendió. Así se dejan tres segundos para atender la tercera alerta.
+“Atender alerta · mantener impresión” detiene esa secuencia en PC e iPhone.
+No reanuda una impresión pausada. Para reanudar, usa el botón de esa impresora.
+Una alerta atendida no se repite por el mismo fallo hasta observar tres análisis
+con confianza inferior a 40%, o un trabajo nuevo.
+Una pérdida de datos no se interpreta como fallo visual. No se usan fotogramas
+viejos para confirmar un fallo. Si la conexión se pierde tras detectar una
+incidencia, el intento de pausa será bloqueado sin datos recientes y se mostrará
+el error. No se puede garantizar una pausa con la impresora desconectada.
+Solo se solicita pausa una vez; jamás cancelación. Los avisos y reconocimientos
+se comparten entre clientes. El sonido requiere pulsar “Activar sonido de alertas”.
+En iPhone el aviso visual/sonoro necesita la página abierta; no hay push con Safari
+cerrado ni garantía de audio con el teléfono bloqueado. La pausa sigue en el servidor.
+La IA comparte el fotograma ya recibido; no abre otra conexión a la cámara.
+No guarda imágenes en el historial. Para el detector se usa un enlace temporal
+que solo permite leer un JPEG durante hasta 25 s; no incluye la clave del taller.
+Las incidencias activas se mantienen en memoria; al reiniciar se vuelven a analizar
+imágenes nuevas antes de generar otra secuencia de alertas.
+
+VALIDACION REALIZADA EN DESARROLLO
+Pruebas de reloj de incidentes y atención, rechazo de cancelación/edición,
+restricción a LAN, caducidad de imagen temporal, controles con adaptadores simulados,
+y atribución de consumo entre lecturas. Prueba del reloj real del servidor a 3/6/9 s.
+No equivale a prueba del modelo real ni del firmware de tus cuatro impresoras.
+
+FUENTE DEL DETECTOR
+https://github.com/TheSpaghettiDetective/obico-server
+Commit fijado: 6f938964c63892df2b6d5b68d99ea783fc1a7c78
+La descarga mantiene los avisos y licencias del proyecto original.

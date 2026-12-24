@@ -1,0 +1,62 @@
+{
+  "base": "0.1.0-alpha.17",
+  "version": "0.1.0-alpha.18",
+  "authorization": "Reporte del propietario y captura UI17: se volvió a congelar, no puede navegar; se congela todo, incluida cámara y animación. Corregir bloqueo conservando seguimiento Gcode16 aprobado.",
+  "changes": [
+    {
+      "path": "FUNCIONES_APROBADAS_BASE_28.json",
+      "before": "7403c8568cc30e3ffff6fb8b1708ceb9dba3adc31a79f79e55205b479fe64c60",
+      "after": "80f9da27272f4eb84c6c692d8c68ac829e0d2cc1109bc3d87c88d179331dbb94"
+    },
+    {
+      "path": "ImaquinaPrint.spec",
+      "before": "ff278da8fa527b328336aee726d3fce4dc2f7bed87be759e598f8273a5c3d9ca",
+      "after": "699e97d1d7a2a94d9cf334ea210947bbfe0cf2cb8bfee22b59c817fa75bd63a8"
+    },
+    {
+      "path": "bridge.py",
+      "before": "ba16e3f648c36931fe17ff02d3b39a5c8956d9fcf4dabe6bd6e60cea0f7f0400",
+      "after": "8230fb4e1a546bb1242dba53b9456b0e6e051254f46746d8995807e59585c14e"
+    },
+    {
+      "path": "fleet_protocol_manifest.json",
+      "before": "58767cfe56401e0339e111cf5b87421e521e83acdce7fcc54c4013e2c8b4923b",
+      "after": "d4e87ffe60534725b16ef993626e04c6516fea5f5f065c347355f240f797b77f"
+    },
+    {
+      "path": "panel.html",
+      "before": "0684b430f18ce65286050e2a7b7fde1d91733018d810d61ff77ad1e67845edba",
+      "after": "f8699a781eb6ae67af6974980b63112a1b502dccda9333af6637594de49228d0"
+    },
+    {
+      "path": "protocol_reference/panel.html",
+      "before": "0684b430f18ce65286050e2a7b7fde1d91733018d810d61ff77ad1e67845edba",
+      "after": "f8699a781eb6ae67af6974980b63112a1b502dccda9333af6637594de49228d0"
+    },
+    {
+      "path": "release_info.py",
+      "before": "fb5355b540d6b54e9fabf876ca47eec183b8d4eee6f8bdf1b87ec43517a53601",
+      "after": "e3ff7f1daa71b0a10eaf9f78140a20547f8d378377692e36c453d12bd035a659"
+    }
+  ],
+  "newModules": [
+    {
+      "path": "protocol_reference/surface_raster.js",
+      "sha256": "a46b49eddeb456cee6ff45bd73f61adae3815190af7a85bb886a906ddb9b7458"
+    },
+    {
+      "path": "protocol_reference/surface_raster_worker.js",
+      "sha256": "1b0481be26401881a4c4cb2c463b079d95df50560b649b47513a7139b1c419c5"
+    },
+    {
+      "path": "surface_raster.js",
+      "sha256": "a46b49eddeb456cee6ff45bd73f61adae3815190af7a85bb886a906ddb9b7458"
+    },
+    {
+      "path": "surface_raster_worker.js",
+      "sha256": "1b0481be26401881a4c4cb2c463b079d95df50560b649b47513a7139b1c419c5"
+    }
+  ],
+  "windowsVerified": false,
+  "physicalVerified": false
+}

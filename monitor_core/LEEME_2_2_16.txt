@@ -1,0 +1,71 @@
+IMAQUINA PRINT 2.2.16 — ACTUALIZACIÓN DE LA GRANJA
+
+INSTALACIÓN
+1. Cierra Imaquina Print.
+2. Ejecuta Imaquina_Print_2_2_16_Actualizacion.exe.
+3. Pulsa Instalar / actualizar. La ventana muestra las etapas y el progreso.
+4. Al finalizar, pulsa Abrir Imaquina Print.
+Se conservan las máquinas, trabajos, calibraciones y registros actuales.
+Antes de instalar se guarda una copia de la base de datos existente.
+En una primera instalación sin base de datos continúa normalmente.
+Necesita internet para descargar Python y las dependencias y compilar la app.
+
+CAMBIOS
+- Cámaras: conserva el elemento de video mientras llegan lecturas de estado.
+  Video WebRTC y alternativa de imagen reciente para todas las cámaras LAN
+  compatibles, sin colas de capturas. Mantiene la última imagen durante
+  reconexiones y la identifica como imagen retenida, en lugar de parpadear.
+  Comprueba la identidad del equipo antes de mostrar sus imágenes.
+- G-code: procesamiento en segundo plano para no bloquear el video.
+  Dibuja trayectorias completas, conserva las piezas y excluye la purga
+  anterior a los marcadores de capa. Caché del fondo para animar sin
+  volver a dibujar todas las capas en cada actualización.
+  Prioriza la capa reportada cuando coincide con el archivo vinculado.
+  El cabezal dentro de la capa es una estimación, salvo posición reportada.
+  Se congela al pausar; no adelanta la simulación más allá de la capa actual.
+- Captura automática: conserva el nombre original de los archivos temporales
+  y busca por miniatura o nombre exacto con metadatos de placa compatibles.
+  No sobrescribe un archivo cargado manualmente para el trabajo actual.
+  Cargas manuales y descarga local admiten hasta 100 MB en todos los equipos.
+  FlashForge requiere que el archivo del laminador exista o haya sido
+  capturado en esta PC; no se inventa una descarga que su firmware no ofrezca.
+- Objetos/material ajeno: comprobación visual separada del modelo de
+  espagueti. Busca cambios nuevos en la cama fuera de las trayectorias
+  previstas, compara con la referencia registrada y exige dos imágenes
+  concordantes. Respeta las exclusiones manuales y los cabezales reconocidos.
+- Descargar captura: archivo JPEG servido por la aplicación, compatible
+  con las descargas de la ventana de Windows y con capturas anotadas.
+- Avisos: recoge varios textos/códigos, mensajes anidados y listas para
+  FlashForge, Moonraker/Klipper, OctoPrint y telemetría recibida de Creality.
+  Muestra nombre de máquina, texto/código y hora en ventana emergente.
+  Guarda todos los mensajes pendientes hasta marcarlos como vistos.
+  Un aviso repetido activo no se duplica; si reaparece después de resolverse,
+  se registra como un aviso nuevo. Atender es una acción local: una petición
+  de Aceptar en la impresora debe atenderse también en su pantalla.
+  Las alertas de falla con cuenta regresiva tienen prioridad sobre avisos.
+- Funciones comunes disponibles para máquinas registradas y futuras.
+  El reconocimiento automático de cuerpos de cabezales sigue especializado
+  en Creator; para otros modelos usa las exclusiones manuales.
+
+CALIBRAR OBJETOS / CAPAS
+En la ficha de cada máquina pulsa Calibrar cámara. Con la cama despejada,
+marca cuatro esquinas en el orden indicado y comprueba ancho y fondo reales.
+Basta esa referencia para buscar material ajeno. La referencia vertical es
+opcional y solo añade estimación visual de altura.
+La revisión requiere G-code vinculado, capa reportada y cama observable.
+Una cámara monocular no garantiza distinguir cuerpos ocultos, transparencias,
+objetos con poco contraste ni cambios menores que su resolución.
+Si la detección informa espera de calibración o G-code, revisa esos pasos.
+Si no se vincula automáticamente, abre Diagnóstico y configura la carpeta
+donde el laminador exporta los archivos enviados a esa impresora.
+
+VALIDACIÓN
+Pruebas automatizadas de mensajes concurrentes y anidados, deduplicación,
+reaparición, retención, adaptadores, descarga autenticada, objeto nuevo frente
+a marcas permanentes, exclusiones, camas rectangulares, geometría, seguimiento
+por capa, pausa/reanudación, preservación de nodos de cámara y vinculación.
+Se conservaron sin cambios alerts.py, native_detector.py y bridge.control.
+El cambio de vision.py/camera.py responde a las correcciones solicitadas para
+toda la granja; no se reescribieron las huellas de aprobación anteriores.
+No se pudo ejecutar Windows ni comprobar las cámaras físicas en este entorno.
+La frecuencia y latencia efectivas dependen también de la cámara, red y PC.

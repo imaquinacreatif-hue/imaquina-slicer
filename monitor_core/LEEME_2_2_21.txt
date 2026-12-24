@@ -1,0 +1,43 @@
+IMAQUINA PRINT 2.2.21 — EXCLUSIONES DESDE LA ALERTA
+
+Cierra Imaquina Print y ejecuta Imaquina_Print_2_2_21_Actualizacion.exe.
+Se conservan las máquinas, registros y configuración. El G-code aprobado
+de 2.2.16 conserva sus archivos y funciones, sin modificaciones.
+
+En una alerta real aparece Atender y excluir zona / elemento. Ese botón
+atiende únicamente esa alerta antes de abrir el editor: detiene su cuenta
+regresiva y no reanuda una impresión ya pausada. Si la pausa ya se solicitó,
+el programa lo informa; no oculta ese fallo. Desde una captura conservada
+también se pueden editar exclusiones.
+
+El editor utiliza la imagen exacta de la alerta, no una imagen posterior.
+Arrastra para delimitar solo el cuerpo del cabezal. Selecciona Permanente
+para esta máquina o Solo esta impresión. Las zonas son fijas; no siguen
+al extrusor. No excluyas el recorrido completo ni las piezas. Mantén
+la superficie de impresión visible para la vigilancia. La exclusión
+genérica de cabezales estacionados aparece solamente en equipos Creator.
+La función está disponible para todos los equipos con alertas de cámara,
+actuales y nuevos. Cada máquina conserva su propia geometría de exclusión.
+
+DIAGNÓSTICO REAL RECIBIDO
+La instalación 2.2.20 estaba verificada. La fuente entregó 1.25 imágenes/s;
+el visor recibió y dibujó las 408 imágenes sin descarte, con 2 ms desde
+recepción a pantalla. Esto no mide la antigüedad de captura ni establece
+que la impresora entregue una imagen sin retraso. No se promete que esta
+entrega cambie la velocidad de captura del firmware. No se cambia firmware.
+La conexión solicita no usar caché y conserva una sola imagen reciente.
+El visor indica explícitamente si la fuente entrega pocas imágenes.
+
+Pulsa Comparar cámara directa desde la cámara. Abre el flujo LAN en otra
+ventana para comparar movimiento y demora. Si tampoco es fluido ahí,
+hay que revisar la cámara, su servidor/firmware y la red antes de atribuir
+el problema al visor. El enlace solo apunta al host de esa impresora.
+
+El diagnóstico también indicó calibration-required: la revisión de cuerpos
+extraños no estaba habilitada por falta de calibración. Configurar cama /
+cámara debe realizarse con la cama vacía entre trabajos. El G-code de la
+impresión sigue siendo el aprobado; no se modifica su seguimiento.
+
+Los tests locales comprueban exclusiones, aislamiento entre equipos,
+integridad del G-code, transmisión sintética y conservación de datos.
+No sustituyen una prueba física de cámara o detección en tu granja.

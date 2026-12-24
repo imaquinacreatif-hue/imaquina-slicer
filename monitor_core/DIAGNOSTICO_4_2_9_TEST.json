@@ -1,0 +1,25 @@
+{
+  "version": "4.2.9-test",
+  "previous": "4.2.8-test",
+  "reportSha256": "cdcf3959e6013a8240f01990ab7dea63d0075f2a8c7d1b72439d7b1ed2758814",
+  "installed": {
+    "version": "4.2.8-test",
+    "build": "2026-11-06-v4.2.8-test-commanded-reference",
+    "frozen": true,
+    "copyVerified": true,
+    "executable": "C:\\Users\\Public\\AppData\\Local\\Programs\\ImaquinaPrint\\ImaquinaPrint.exe",
+    "receiptVersion": "4.2.8-test"
+  },
+  "file": "BINGOSPOOL_ALL+PARTS_NESTED_v1_PLA_4h46m.gcode",
+  "nativeLayer": 47,
+  "phaseHeld": false,
+  "reportedIntervalMs": 3277,
+  "displayTime": 11557.405900880445,
+  "acceptedTargetTime": 11557.405900880445,
+  "rootConditionReproduced": "Display is clamped at last accepted programmed target between sparse telemetry polls. The display can be stationary even while the printer moves.",
+  "fix": "Bounded continuous visual traversal of accepted G-code intervals; no physical extrapolation.",
+  "cameraRecoverySource": "User observation; no frame/reconnection history in supplied report",
+  "cameraCodeModified": false,
+  "physicalPrinterVerified": false,
+  "windowsInstallationVerified": false
+}

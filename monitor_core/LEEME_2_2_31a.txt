@@ -1,0 +1,1 @@
+Corrección 2.2.31a: compatibilidad de comprobación de funciones protegidas con Python 3.11/3.12/3.13. No cambia código de cámara, G-code, detector, avisos, materiales, alertas ni datos respecto a 2.2.31. Conserva las limitaciones documentadas de 2.2.31. Cierra Imaquina Print y ejecuta el instalador corregido. Debe mostrar 2.2.31a.

@@ -1,0 +1,13 @@
+IMAQUINA PRINT 2.1.9
+
+Compile con COMPILAR_EXE.bat como en las entregas anteriores e instale el EXE generado. Conserve la configuracion y base de datos existentes.
+
+Abra Imaquina Print ANTES de laminar y enviar el siguiente trabajo desde Flash Studio. El programa vigila automaticamente la carpeta temporal orca-flashforge/slice y conserva los 3MF laminados. No requiere exportar el G-code ni ejecutar el BAT de diagnostico durante el uso.
+
+Para FlashForge se comprueban modelo, placa, capas, filamentos previstos y miniatura entregada por la impresora. Si la miniatura no coincide exactamente o hay ambiguedad, no se vincula el archivo: revise Diagnostico y descargue la lectura. Esta comprobacion requiere validacion en su impresora; las pruebas locales usan respuestas simuladas.
+
+Se conserva el detector nativo, las alertas y pausa, las camaras y los adaptadores anteriores. La captura temporal nueva corresponde a Flash Studio; otras marcas usan sus adaptadores existentes, no se garantiza descarga universal.
+
+En AD5X el movimiento del modelo sigue siendo una estimacion por progreso: esta version no obtiene coordenadas reales ni confirma el slot activo mediante la simulacion.
+
+La cache se limita a 200 MB y 64 archivos. No cambia el firmware ni envia archivos a la impresora. No elimina historiales, configuraciones ni calibraciones.

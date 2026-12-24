@@ -1,0 +1,56 @@
+{
+  "version": "2.2.46",
+  "base": "2.2.45",
+  "testsRun": 110,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "protectedVerified": true,
+  "unchangedSha256": {
+    "vision.py": "3253525a3cbb02ee008e64eb08d68f950efc439d59b47cde5153f390d7c7bd94",
+    "native_detector.py": "b85a2c434cc9828582f55d3961de9a7893f0a60b45a58bfc08392b7b1bc6b39f",
+    "spaghetti_detail.py": "d3cb527c4286e8dbcf353c94dedb9273206fec8fc2de9dafe85051b3bfa580a1",
+    "alerts.py": "4e8321238de97e36a8551000bb720424db4acba834339fa677459d3ab346f701",
+    "camera.py": "5428abac96919cd4a319b6f7ff87185eb54c6fbb2b23466279238630f8614082",
+    "creator_camera.py": "21db57290d30b1a6c8099ed2d135ac2ac549844336100da6f2070bfbb2a56aca",
+    "creator_inference.py": "7a1e6655f52c058cd55bdeb2b136fa2fe4985b6862301ec5ab6c9cf569d8f44a",
+    "creator_heads.py": "06761c3c10755ec6d92e90bb85f4406b9086703a835aa4db89599f8c0772f499",
+    "vision_regions.py": "25aa1535401e12220ffbc338b1b34b94ad3fe6a6966160a31272080038c17c42",
+    "creator_gcode.py": "0098c249e60526acc842d64563138b091855590865005776cf8afb1ff06117ac",
+    "auto_gcode.py": "4ee5d1e9db095b7f73509858999c1eba634a544baa98231d0c3b02be21994b36",
+    "slicer_capture.py": "98b267db669f6095f36c8fd9df2ab197eb87d163f620f351dc1b408689b23105",
+    "slicer_cache.py": "c62475b4263f71c562ed853dfe83c2126beef89f89b89c0906a9a5b8ae3847c3",
+    "lan_reception.py": "4abb3ae2ab0441c92c151ecad4a475f164df96b7d2ad32ce99b842ec933f88af",
+    "lan_capture_helper.py": "24b4cd4018e06c2c65f6d9fbd6e43d20452d79cdc76697d5d38f99781846faa1",
+    "lan_files.py": "c6ae96183a84ca3ac000bec8681a92a50c2b273320be170ba4c5bee5e041563c",
+    "lan_stream.py": "f10ec65b40173bb38958197a8dabb81cab2702313b6fe6fb51e834d3bf8d884e",
+    "lan_protocol.py": "503a132c5a0e2e1c93bcd3fee9293b8c7f48ecee5a8676ddc97c18ed8a4814e1",
+    "layer_geometry.py": "32d5c5d2477895ad3b5b26d8ac3abcced7c351e5d599bed3dab39df06f3dd2da",
+    "parse_worker.js": "126bcae7b1975c4947cef7f8acdd0d97486882c90c997002de897d440e1b6e2c",
+    "creator_consumption.py": "2234555537fc37f921ce260128a81915b3c52c868d4f5d5b12f4851d7bf51234",
+    "creator_support.py": "8e4620e9f0fbf62bc99c7c16de9986fc58b289e385043645e752c62a46b55e13",
+    "deteccion_aprobada.json": "a0dcd1dc71f8d3bc14d1197a048e9e877c339422f4c6d5503923006e89d88e1b",
+    "gcode_aprobado_2_2_16.json": "acbbc688e0205a9cc0bef0a1195bddaf92c2d125d58766fc41c0c7ad7e841f0d"
+  },
+  "modifiedFiles": [
+    "AGENTS.md",
+    "panel.js",
+    "FUNCIONES_APROBADAS_BASE_28.json",
+    "setup_windows.ps1",
+    "setup_worker.ps1",
+    "release_info.py",
+    "layer_playback_clock.js"
+  ],
+  "addedFiles": [
+    "VALIDACION_JS_46.json",
+    "VALIDACION_NAVEGADOR_46.json",
+    "tests/test_join_running_46.cjs"
+  ],
+  "limitations": [
+    "LAN discovery tested with protocol fixtures and mocked sockets; actual Windows LAN discovery is not yet physically validated.",
+    "Synthetic object and missing structure tests do not prove physical camera detection.",
+    "No native Windows build or physical printer execution performed here.",
+    "Spaghetti ONNX detector, thresholds and controls remain byte-identical to 2.2.38."
+  ],
+  "excludedHistoricalAssertion": "test_release_17.test_approved_gcode_and_automatic_pause_unchanged compares to 2.2.16 and already fails on 2.2.37; current verify_baseline passes on Python3.12/3.13"
+}
