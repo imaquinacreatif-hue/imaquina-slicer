@@ -241,6 +241,10 @@ La primera vez que ejecutes el instalador, Windows puede mostrar una pantalla az
 2. Pulsa **Ejecutar de todas formas**.
 3. Acepta el aviso de **Control de cuentas de usuario (UAC)** y la instalación continúa.
 
+<p align="center">
+  <img src="assets/smartscreen.png" alt="Cómo pasar el aviso de Windows SmartScreen: Más información, luego Ejecutar de todas formas, luego aceptar UAC." width="820" />
+</p>
+
 > Solo lo verás en el primer arranque. Si tu antivirus también marca un editor desconocido, permite Alebrije Slicer de la misma forma.
 
 ---

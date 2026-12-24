@@ -241,6 +241,10 @@ Au premier lancement du programme d'installation, Windows peut afficher un écra
 2. Cliquez sur **Exécuter quand même**.
 3. Acceptez l'invite du **Contrôle de compte d'utilisateur (UAC)** et l'installation se poursuit.
 
+<p align="center">
+  <img src="assets/smartscreen.png" alt="Passer l'avertissement Windows SmartScreen : Informations complémentaires, puis Exécuter quand même, puis accepter l'UAC." width="820" />
+</p>
+
 > Vous ne verrez cet écran qu'au premier lancement. Si votre antivirus signale aussi un éditeur inconnu, autorisez Alebrije Slicer de la même manière.
 
 ---

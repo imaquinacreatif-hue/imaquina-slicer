@@ -241,6 +241,10 @@ The first time you run the installer, Windows may show a blue **"Windows protect
 2. Click **Run anyway**.
 3. Accept the **User Account Control (UAC)** prompt and the installation continues.
 
+<p align="center">
+  <img src="assets/smartscreen.png" alt="Getting past the Windows SmartScreen warning: click More info, then Run anyway, then accept UAC." width="820" />
+</p>
+
 > You only see this on the first launch. If your antivirus also flags an unknown publisher, allow Alebrije Slicer the same way.
 
 ## Credits & acknowledgements
