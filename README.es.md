@@ -233,6 +233,16 @@ El instalador es **todo en uno y funciona sin conexión**: no necesitas descarga
 
 > ℹ️ Si es la primera vez que tu PC instala **.NET**, Windows puede pedirte reiniciar. Vuelve a ejecutar el instalador después y continuará.
 
+### ▶️ Primer arranque — «Windows protegió tu PC»
+
+La primera vez que ejecutes el instalador, Windows puede mostrar una pantalla azul **«Windows protegió tu PC»**. Es normal: aparece porque el instalador aún no tiene firma digital, **no porque sea peligroso**. Para continuar:
+
+1. Haz clic en **Más información**.
+2. Pulsa **Ejecutar de todas formas**.
+3. Acepta el aviso de **Control de cuentas de usuario (UAC)** y la instalación continúa.
+
+> Solo lo verás en el primer arranque. Si tu antivirus también marca un editor desconocido, permite Alebrije Slicer de la misma forma.
+
 ---
 
 <p align="center"><sub>Alebrije Slicer · Snapmaker U1 · Windows · AGPL-3.0</sub></p>

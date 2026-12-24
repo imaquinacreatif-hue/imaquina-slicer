@@ -233,6 +233,16 @@ Le programme d'installation est **tout-en-un et fonctionne hors ligne** : rien d
 
 > ℹ️ Si votre PC installe **.NET** pour la première fois, Windows peut demander un redémarrage. Relancez ensuite le programme d'installation et il continuera.
 
+### ▶️ Premier lancement — « Windows a protégé votre ordinateur »
+
+Au premier lancement du programme d'installation, Windows peut afficher un écran bleu **« Windows a protégé votre ordinateur »**. C'est normal : cela vient du fait que le programme n'est pas encore signé numériquement, **et non d'un danger**. Pour continuer :
+
+1. Cliquez sur **Informations complémentaires**.
+2. Cliquez sur **Exécuter quand même**.
+3. Acceptez l'invite du **Contrôle de compte d'utilisateur (UAC)** et l'installation se poursuit.
+
+> Vous ne verrez cet écran qu'au premier lancement. Si votre antivirus signale aussi un éditeur inconnu, autorisez Alebrije Slicer de la même manière.
+
 ---
 
 <p align="center"><sub>Alebrije Slicer · Snapmaker U1 · Windows · AGPL-3.0</sub></p>

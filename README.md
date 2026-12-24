@@ -233,6 +233,16 @@ The installer is **all-in-one and works offline** — you don't need to download
 
 > ℹ️ If your PC is installing **.NET** for the first time, Windows may ask you to restart. Run the installer again afterwards and it will continue.
 
+### ▶️ First launch — "Windows protected your PC"
+
+The first time you run the installer, Windows may show a blue **"Windows protected your PC"** screen. This is normal: it appears because the installer isn't code-signed yet, **not because it's unsafe**. To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+3. Accept the **User Account Control (UAC)** prompt and the installation continues.
+
+> You only see this on the first launch. If your antivirus also flags an unknown publisher, allow Alebrije Slicer the same way.
+
 ## Credits & acknowledgements
 
 Alebrije Slicer builds on and interoperates with great open-source work:
